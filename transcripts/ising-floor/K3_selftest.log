@@ -1,0 +1,12 @@
+N= 1 exact 0.14799813781166978877  L~-exact +1.111e-17  E 5.977e-15  |L~-exact|/E 1.86e-03  endpoint<=exact True  float-model - exact +5.55e-17  PASS
+N= 2 exact 0.25739241522670969209  L~-exact -6.693e-17  E 1.760e-14  |L~-exact|/E 3.80e-03  endpoint<=exact True  float-model - exact +5.55e-17  PASS
+N= 3 exact 0.26050704421989706594  L~-exact -5.075e-18  E 3.099e-14  |L~-exact|/E 1.64e-04  endpoint<=exact True  float-model - exact +5.55e-17  PASS
+N= 4 exact 0.27141923652735916450  L~-exact -1.107e-16  E 4.617e-14  |L~-exact|/E 2.40e-03  endpoint<=exact True  float-model - exact +1.67e-16  PASS
+N= 5 exact 0.27850247177204384696  L~-exact -4.027e-16  E 6.311e-14  |L~-exact|/E 6.38e-03  endpoint<=exact True  float-model - exact -1.67e-16  PASS
+N= 6 exact 0.27961027463629650747  L~-exact -1.942e-16  E 8.184e-14  |L~-exact|/E 2.37e-03  endpoint<=exact True  float-model - exact -2.22e-16  PASS
+N= 7 exact 0.28064637026315364388  L~-exact +1.649e-16  E 1.023e-13  |L~-exact|/E 1.61e-03  endpoint<=exact True  float-model - exact -2.22e-16  PASS
+N= 8 exact 0.28133819772649026891  L~-exact +1.262e-16  E 1.246e-13  |L~-exact|/E 1.01e-03  endpoint<=exact True  float-model - exact -1.11e-16  PASS
+N= 9 exact 0.28153118298417351140  L~-exact +4.616e-16  E 1.487e-13  |L~-exact|/E 3.10e-03  endpoint<=exact True  float-model - exact -1.67e-16  PASS
+N=10 exact 0.28168440363753116662  L~-exact +1.498e-16  E 1.745e-13  |L~-exact|/E 8.58e-04  endpoint<=exact True  float-model - exact +5.55e-17  PASS
+ALL PASS
+memcap: exit 0, peak 0.42 GB of 7.00 GB cap

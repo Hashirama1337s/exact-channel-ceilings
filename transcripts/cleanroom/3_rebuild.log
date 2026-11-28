@@ -1,0 +1,132 @@
+$ python xexact3.py ising 3 ../runs/ising_k3.json --dig 600,3000 --dmax 64
+[ising k=3] float U = 0.547993471940; pairs 32, support 20, candidate tight 20, unvisited contexts 0
+   Newton: 50 unknowns, rank defect 0 (masses frozen), 7 iterations, last step 1e-660, residual 1e-659, components 1  t=0.1s
+   primitive-element candidates, degrees: [25]  t=0.3s
+   field K = Q(theta): degree 25; all 16 entries of T recognised in K  t=0.3s
+   (P) primal law over K: 31 equations, 20 unknowns, rank A 20, rank [A|b] 20  t=0.4s
+   (I) 7 circulations on 20 tight pairs; common mean reward: True;  a^8 = X_0 in K  t=0.4s
+   (D) 12 pairs outside the tight set, all certified strictly below rho: True; largest ('0010>1', -0.06982919260695808)  t=0.4s
+   => U_3(ising) = 0.54799347194017627798296235185364195769  certified_exact = True  a in Q(T): True  t=0.5s
+status: EXACT | certificate: ising_k3_cert.json
+exit code: 0
+$ python replay_x3.py ../runs/ising_k3_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: ising
+  k: 3
+  field_degree: 25
+  M: 8
+  circulations: 7
+  contexts: 8
+  min_mass: 0.01417130439
+  strict_pairs: 12
+  largest_strict_residual: ('0010>1', -0.06982919260695808, '[-0.069829193 +/- 3.94e-10]')
+  U_replay: [0.547993471940176277982962351853641957691428478887115219142225 +/- 1.44e-61]
+  stopped_at: None
+REPLAY PASS ising_k3_cert.json
+exit code: 0
+$ python xexact3.py trapdoor 3 ../runs/trapdoor_k3.json --dig 3000 --dmax 64
+[trapdoor k=3] float U = 0.578638550260; pairs 32, support 20, candidate tight 20, unvisited contexts 0
+   Newton: 48 unknowns, rank defect 2 (masses frozen), 9 iterations, last step 1e-3059, residual 1e-3060, components 1  t=1.7s
+   primitive-element candidates, degrees: [44]  t=8.0s
+   field K = Q(theta): degree 44; all 16 entries of T recognised in K  t=8.0s
+   (P) primal law over K: 29 equations, 20 unknowns, rank A 18, rank [A|b] 18  t=9.0s
+   (I) 9 circulations on 20 tight pairs; common mean reward: True;  a^8 = X_0 in K  t=11.3s
+   (D) 12 pairs outside the tight set, all certified strictly below rho: True; largest ('1101>1', -0.029269335539372214)  t=11.3s
+   => U_3(trapdoor) = 0.57863855025968848348046685586379830142  certified_exact = True  a in Q(T): True  t=14.2s
+status: EXACT | certificate: trapdoor_k3_cert.json
+exit code: 0
+$ python replay_x3.py ../runs/trapdoor_k3_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: trapdoor
+  k: 3
+  field_degree: 44
+  M: 8
+  circulations: 9
+  contexts: 8
+  min_mass: 0.005593985455
+  strict_pairs: 12
+  largest_strict_residual: ('1101>1', -0.029269335539372214, '[-0.029269336 +/- 4.61e-10]')
+  U_replay: [0.578638550259688483480466855863798301427393991948788734158549 +/- 2.22e-61]
+  stopped_at: None
+REPLAY PASS trapdoor_k3_cert.json
+exit code: 0
+$ python xexact3.py rllbec:1/2 3 ../runs/rllbec_1-2_k3.json --dig 6000 --dmax 128 --wall 780
+<CLEANROOM>\code\xfloat.py:40: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  dprob.solve(solver=cp.CLARABEL, tol_gap_abs=1e-13, tol_gap_rel=1e-13, tol_feas=1e-13, max_iter=500)
+[rllbec:1/2 k=3] float U = 0.393221956279; pairs 13, support 13, candidate tight 13, unvisited contexts 0
+   Newton: 81 unknowns, rank defect 2 (masses frozen), 10 iterations, last step 1e-6059, residual 1e-6060, components 1  t=5.9s
+   primitive-element candidates, degrees: [59]  t=71.4s
+   field K = Q(theta): degree 59; all 60 entries of T recognised in K  t=71.4s
+   (P) primal law over K: 69 equations, 13 unknowns, rank A 11, rank [A|b] 11  t=72.6s
+   (I) 6 circulations on 13 tight pairs; common mean reward: True;  a^16 = X_0 in K  t=72.8s
+   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=72.8s
+   minimal polynomial of a = 2^-U: degree 944 (g(x^16) has 1 irreducible factors; exactly one vanishes at a)
+   => U_3(rllbec:1/2) = 0.39322195627877708643292183445866678461  certified_exact = True  a in Q(T): False  t=103.9s
+status: EXACT | certificate: rllbec_1-2_k3_cert.json
+exit code: 0
+$ python replay_x3.py ../runs/rllbec_1-2_k3_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: rllbec:1/2
+  k: 3
+  field_degree: 59
+  M: 16
+  circulations: 6
+  contexts: 22
+  min_mass: 0.02996815671
+  strict_pairs: 0
+  largest_strict_residual: None
+  U_replay: [0.393221956278777086432921834458666784615479851587184748988890 +/- 3.42e-63]
+  stopped_at: None
+REPLAY PASS rllbec_1-2_k3_cert.json
+exit code: 0

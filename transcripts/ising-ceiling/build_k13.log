@@ -1,0 +1,5 @@
+<LAB-WIN>\ising\ub\cert_ising_ub.py:57: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob.solve(solver=cp.CLARABEL, tol_gap_abs=1e-13, tol_gap_rel=1e-13, tol_feas=1e-13, tol_ktratio=1e-10, max_iter=500)
+  dual solve: rho_float = 0.544571164712 status=optimal_inaccurate nnz(Mu)=9565938 (1643.5s)
+k=13 D=2^40 Tsrc=dual perturb=None: VI 136 its bracket [0.5445711519423, 0.5445711519424]; exact rho = 0.544571151942372 (rounded up); tail T(1|1^k) = 0.6855951687, 2^-rho = 0.6855951687; wrote v_closedform/run_k13/cert_ising_k13_D40.json (1644.3s)
+memcap: exit 0, peak 8.19 GB of 12.00 GB cap

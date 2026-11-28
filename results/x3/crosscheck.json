@@ -1,0 +1,59 @@
+{
+ "cells": {
+  "ising k=2": {
+   "pairs": 16,
+   "equal": true
+  },
+  "trapdoor k=2": {
+   "pairs": 16,
+   "equal": true
+  },
+  "trapdoor k=3": {
+   "pairs": 32,
+   "equal": true
+  },
+  "dec:1/2 k=2": {
+   "pairs": 16,
+   "equal": true
+  },
+  "rllbsc:1/4 k=2": {
+   "pairs": 8,
+   "equal": true
+  },
+  "rllbec:1/2 k=3": {
+   "pairs": 13,
+   "equal": true
+  },
+  "dec:3/7 k=1": {
+   "pairs": 8,
+   "equal": true
+  },
+  "dec:1/10 k=1": {
+   "pairs": 8,
+   "equal": true
+  },
+  "dec:5/8 k=1": {
+   "pairs": 8,
+   "equal": true
+  },
+  "rll12bec:1/2 k=1": {
+   "pairs": 4,
+   "equal": true
+  },
+  "ising k=3": {
+   "pairs": 32,
+   "equal": true
+  },
+  "trapdoor k=4": {
+   "pairs": 64,
+   "equal": true
+  },
+  "rll12bec:1/2 k=3": {
+   "pairs": 7,
+   "equal": true
+  }
+ },
+ "all_equal": true,
+ "replay_sha256": "1cd43a6527f07ab64e4b0a9eeae1c6e71e8f0b03d180e8c260d76502100289f1",
+ "xmodel3_sha256": "181243de55191e4cd1ef5447f34808951ebcf396722c8945bf53682d24ba6281"
+}

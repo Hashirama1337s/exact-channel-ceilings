@@ -1,0 +1,37 @@
+{
+ "spec": "rllbsc:1/4",
+ "k": 3,
+ "dig": 3000,
+ "instrument_sha256": "fd3e4a8d092459c4f0e4e25a4c59b13c3668f5e696c6e47b37c37440c5f78842",
+ "xmodel_sha256": "e7c43998ca45ce9d7df575355b87cb7d63b25de739af2fd65035661d3cfd29c5",
+ "tamper_T": false,
+ "fake_tight": false,
+ "n_pairs": 13,
+ "support": [
+  "0001>0",
+  "0010>0",
+  "0010>1",
+  "0100>0",
+  "0100>1",
+  "0101>0",
+  "1000>1",
+  "1001>0",
+  "1010>0",
+  "1010>1"
+ ],
+ "float_U": 0.16112501142740587,
+ "unvisited_contexts": 0,
+ "U_newton": "0.161125011427449981005218791010260220271866359762909497288103",
+ "a_newton": "0.894327403776316688159064600710124699400068080450161890688383",
+ "distinct_T_values": 16,
+ "status": "INCONCLUSIVE: no integer polynomial of degree <= 64 at 2900 digits for the primitive-element candidate",
+ "primitive_chain_degrees": [],
+ "log": [
+  "[rllbsc:1/4 k=3] float U = 0.161125011427; pairs 13, support 10, candidate tight 10, unvisited contexts 0",
+  "   Newton: 33 unknowns, 7 iterations, last step 1e-669, components 1, singular KKT matrix: True  t=0.2s",
+  "   recognition: no integer polynomial of degree <= 64 at 500 digits (trial 0 )",
+  "[rllbsc:1/4 k=3] float U = 0.161125011427; pairs 13, support 10, candidate tight 10, unvisited contexts 0",
+  "   Newton: 33 unknowns, 10 iterations, last step 1e-3069, components 1, singular KKT matrix: True  t=3.5s",
+  "   recognition: no integer polynomial of degree <= 64 at 2900 digits (trial 0 )"
+ ]
+}

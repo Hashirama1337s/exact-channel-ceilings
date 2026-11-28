@@ -1,0 +1,800 @@
+{
+ "note": "sha256 of the lab file each shipped copy was made from. For a path-patched file (PATCHES.md) the pin is the sha256 of the restored original. Where the lab ledger or a seat report recorded the hash, its prefix was checked when the package was built. tools/check_pins.py verifies every pin.",
+ "pins": [
+  {
+   "path": "code/replay_x3.py",
+   "sha256": "1cd43a6527f07ab64e4b0a9eeae1c6e71e8f0b03d180e8c260d76502100289f1",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix 1cd43a6527f07ab6 checked at build)"
+  },
+  {
+   "path": "code/formula_x3.py",
+   "sha256": "40435adb94e63e82e4b9bfd30166b4706094f2d5be1e8462217012eda9f11d0f",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix 40435adb94e63e82 checked at build)"
+  },
+  {
+   "path": "code/channel_spec.py",
+   "sha256": "f613b2a91fcc569e2fc3b22e91d5707d285f59fc3d4ed71e86023b8067218a33",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/ising/verify_ising.py",
+   "sha256": "4aed429134808cd37685fa4fb75a3fd1c0f44f986907e104794079146707c3b7",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/ising/cert_backward2.py",
+   "sha256": "a7a0ae2477ec8807eebdd6e579a65878796b3eee9e64616d1f19fb0058cd87dd",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix a7a0ae24 checked at build)"
+  },
+  {
+   "path": "code/ising/trapcommon.py",
+   "sha256": "0146463961db72fabbc6758e86129fcc08376b1b1e073fecb6cc7163e1691023",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "floors/m10a.txt",
+   "sha256": "6368574420b047f4276131d63869d077e480c69718061b94ac8d1f8b080a525f",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix 63685744 checked at build)"
+  },
+  {
+   "path": "certificates/dec_1-10_k1_cert.json",
+   "sha256": "f720a8aabd28662d0f38a50751f4864226cdccdd830aa106701c4df6e365bd9e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "certificates/dec_2-9_k1_cert.json",
+   "sha256": "2f611ba9934480cd8076f6c4b71414686b5a11404b59a3b46453462181ad427c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "certificates/dec_3-7_k1_cert.json",
+   "sha256": "bd92a9683842055a37075a96134977a1451527f83efd64e0ef669175f6ef4f96",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "certificates/dec_5-8_k1_cert.json",
+   "sha256": "237f139a8d6f47392432649a2541cde43aacb0fd9277758bcfb2c9d0a9c4c610",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "certificates/ising_k1_cert.json",
+   "sha256": "eece7ca48d3b5a476d1cc70d0fc57fde14233f5d51d6557a01a5f0fd3610885f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "certificates/ising_k2_cert.json",
+   "sha256": "f77d5dc0b5d210cfa706a799802f3bf9a7eb2002e63dd0b6850959726fbc50ce",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "certificates/rll12bec_1-2_k1_cert.json",
+   "sha256": "43f6a0f668ebfe58ca700d7d796515b4ba7d4a8f7d3a8388ba418e0e35dae2a5",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "certificates/trapdoor_k2_cert.json",
+   "sha256": "cb1ebc012e9e2248abe65351785d6f9ebb892b2d5058c02604906847cca38c0d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/crosscheck.json",
+   "sha256": "626bdf499160dc04571b68476a9b61dc02946177a3121fab437a5cd978559be9",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/dec_1-10_k1.json",
+   "sha256": "dfe01a2c5c8beb55886c63b6f6ea7039f3bdbf9b7298ed8f2c90a56b7d86db2c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/dec_1-2_k2.json",
+   "sha256": "8fbec168d82c43c373c6ded1e252d11877f64107307c99febaf53d64d0acf151",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/dec_2-9_k1.json",
+   "sha256": "7782ae9fed8856b62a06ecb824eff7df067b919d8cf1670f871a013e879ae595",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/dec_3-7_k1.json",
+   "sha256": "f2a7f49e48dfdf4e611099b59fdb8351f949d4091302e1bbed64ff13620f9ef5",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/dec_5-8_k1.json",
+   "sha256": "57755cef5662feca1b0343e3192b253e40a0a3d17c58203544998cfb83267d48",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/formula.json",
+   "sha256": "b78b1375342c7f4cec6699e1777178ea851450ecc1bd48295c97a646e9a277f4",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/ising_k1.json",
+   "sha256": "693348803df72743c909990808355b3ee66d099a73395964f410d743ac2c2029",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/ising_k2.json",
+   "sha256": "1aff3d0157d28e8783044225bfdfcad7eb9d49ec4801c7cd0d5fd55ebd535443",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/replay_dec_1-10_k1.json",
+   "sha256": "493d3f70d5a4f6ccd5fea118356600647f694680183a5c08406221f27391927f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/replay_dec_1-2_k2.json",
+   "sha256": "6ab5e35afbb8caa5d6ecf53db780230d3e5b6910ab65d193c6e22fe60e37c15f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/replay_dec_2-9_k1.json",
+   "sha256": "cbe2a90a61a45bad247820f9997f1dc7e074555dc53ea163dd56e77346ec2941",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/replay_dec_3-7_k1.json",
+   "sha256": "b78c7c92bae265bfb2010d56f24c182c8cbfacbf8a6178201b4765b5fdc22371",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/replay_dec_5-8_k1.json",
+   "sha256": "1c841d118dd37fce8bc6132ddba3abeb1640b12543ff04139d3cbacdc5b723e0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/replay_ising_k1.json",
+   "sha256": "9c3c6f7705c34e1ed468e3387b571a534201b50ad754c1c484c30c23882e0155",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/replay_ising_k2.json",
+   "sha256": "0dd4c4d8f91d4b9bdb567aecc2c195c00e1360863bb79c969b7d1c6adce03f80",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/replay_rll12bec_1-2_k1.json",
+   "sha256": "9d5124ed51ba2a2deea535451e1cd0344cf69aad69224cf25d419f0064216945",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/replay_rllbec_1-2_k3.json",
+   "sha256": "ae0c219c2e7d638572a571f4907252c9909cb6bcfd9b33eaacf54423ffd82f67",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/replay_rllbsc_1-4_k2.json",
+   "sha256": "8b668dddbf5323874b53aac4353b873fbdd2e7a100aeb40e310282061e278797",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/replay_trapdoor_k2.json",
+   "sha256": "098ecdde4842b68048c0f3127885de390864422e897054936084982326adf633",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/replay_trapdoor_k3.json",
+   "sha256": "02423a25853ccbea97bccea7e58a6a5be3d777639d408137cf53c5a0071761f3",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/rll12bec_1-2_k1.json",
+   "sha256": "fbf0d6005610f1ab684bd6cfa90749e5ae1b33e2f3bab613a5f8f3d59efd6dc3",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/rllbec_1-2_k3.json",
+   "sha256": "5f3cc13d99954a8bf3dd66569fa05f36cfaffa2b1f256d4d8b626192083d492c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/rllbsc_1-4_k2.json",
+   "sha256": "5e14401b66820a4c186150433a0deed2369554b3b29de10240f627e3e9b80666",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/tamper_ising_k2.json",
+   "sha256": "2dbfe32bec7ec31e99e5f349b3bf4c377ca118fcbdd2b5c09de32d488e47ab42",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/tamper_trapdoor_k2.json",
+   "sha256": "f22aae50adb06cc8709caf1ab6bc2220301c2a8777728b169754fbac3ed5d5b5",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/trapdoor_k2.json",
+   "sha256": "a9f831851355c4b1e518e785d176872bc24e503c304e09f99e04655772432bed",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/trapdoor_k2_faketight.json",
+   "sha256": "48ca093d0c1fa81fd4828f5cdf8f333f393f44a8756bbab418141d120e86da13",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/trapdoor_k2_powerfirst.json",
+   "sha256": "9fba0aee685aed5833b7ee11ccf1feb536baa7a72feba6617af6ba3090c2e2d8",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/trapdoor_k2_tamperT.json",
+   "sha256": "187d73225c310290c38d6f74889b93bdb4fd144edfcd520ff941374c08f4a23f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/trapdoor_k3.json",
+   "sha256": "bfcdf70da7a4865afa110699122de7a97a2293c601b27888732b2f1ac0e434d1",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/verdict_x3.json",
+   "sha256": "3aa3f663a1527934daa7bd78d5dff377c94234571b1f4d9a4a01d79eea6ba968",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/x3/formula_predictions.json",
+   "sha256": "39cc781cb6720f93774a644cb73c3925e6135015a8cdbe25bea1a3a979f5852e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/dec_1-2_k1.json",
+   "sha256": "cb65d887017c4793179d59bd15d0ba8fc35b01dc3b9a3442d1906c0d7ef87aea",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/dec_1-2_k1_tamperT.json",
+   "sha256": "a297f0a6b7d30f106bb5d281b5e9e4a9d3e69795916a29864ec7a986f8755477",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/dec_1-2_k2.json",
+   "sha256": "55d6fffa68f9aec29ab3e0b62285bab8ba123c6965c5c6f296cddfa9e9c95cce",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/dec_1-2_k3.json",
+   "sha256": "674c9fb8cdbd2c564c520cdf044625505b1503410999c6ec0bdc386c3fa92478",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/ising_k1.json",
+   "sha256": "c5385e627e1771be90aef9e472c7e3625fc79ca6f660730aed61a0a01f3d9c18",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/ising_k2.json",
+   "sha256": "bf878caf6ca39ef1accd1d640d6860ccd57e1832a4d7c4de25a5f753805dcdbd",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/ising_k3.json",
+   "sha256": "1031a214b543d30e8ce2e1ec24424435af4c94d473b9dad20ea1b772eedafe66",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/ising_k4.json",
+   "sha256": "b82a1e728aeb820b5647ed8f7bcc1306548b29d53bf7f7c27995d0cfbc3ccfc6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/isingp_1-4_k2.json",
+   "sha256": "f5c212f86c78b040726f420e07eccbce74dd2d93530299bfc6d573c2569c29cb",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/rllbec_1-2_k1.json",
+   "sha256": "0de42ae58e6abf2e5e01e3642c67e87909309f3b931dc047b5b4473e9bf82e3f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/rllbec_1-2_k2.json",
+   "sha256": "cc279a1714a805d00c38edfac407f23de811859798c84a9f8b522b1f67183b71",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/rllbec_1-2_k3.json",
+   "sha256": "18d905f4591a2b8dce536f79feb27ea389b5a0d1f676637efef28506dca6f0a0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/rllbec_1-4_k1.json",
+   "sha256": "d0bdc744e1a18616904c7098b31b15ede8d93a971a52215ce8caf1ead2555d9a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/rllbsc_1-4_k1.json",
+   "sha256": "6d90a8363c0bf4dfc4b2a76b7d6c187c403e2082b3b1a7de706be01b637b71b9",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/rllbsc_1-4_k2.json",
+   "sha256": "fabef8913385ff9a8f118bab06c3147a01f92d04dbeb570a9a179abbf7507eb2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/rllbsc_1-4_k3.json",
+   "sha256": "678eb2f43b52687e3f1336c76669ad06d361d1d624990e357be33a203e2a9d83",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/rllbsc_1-4_k3_faketight.json",
+   "sha256": "20e177411174609edf596f4b8d3af68bb8edce3e09f2b7c1645e780e0d909314",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/rllbsc_1-5_k1.json",
+   "sha256": "2605ecb231232f23647d4d50ed7af46bd74aea7d4391e5e3e32bf8fc49ea1477",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/rllbsc_1-5_k2.json",
+   "sha256": "785e10c67eb08ea96ec03b78b7fdb13d673c930e4e7d9e4589393cd99b363855",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/trapdoor_k1.json",
+   "sha256": "90af03abb13ea32d083d573b066ba04dd2bac33dc4ea142998edfc86fbcba6bd",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/trapdoor_k2.json",
+   "sha256": "3443ea32579c56bc8b76535e277a50943b45abee9c1608009deee4126bf02a51",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/trapdoor_k2_faketight.json",
+   "sha256": "ca7859d4eeb3fb8e8ba02c7a827a09e8dc5d7510ff03fa9e7a8ec61b2be8fa48",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/trapdoor_k3.json",
+   "sha256": "edb2a2e313626fb0fe47a95e90727bc1a653931e5e819c244509c9857cb0f6df",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/trapdoor_k3_faketight.json",
+   "sha256": "edb2a2e313626fb0fe47a95e90727bc1a653931e5e819c244509c9857cb0f6df",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/trapdoor_k3_tamperT.json",
+   "sha256": "edb2a2e313626fb0fe47a95e90727bc1a653931e5e819c244509c9857cb0f6df",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/trapdoor_k4.json",
+   "sha256": "e9cf4ceb621cde317318b47b8e15313543432286a10d5f1b1bad46483784a61f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x2/ising_k3.json",
+   "sha256": "2cbe76a9d3612eb7382d80f775f86694a7381f3b71bebf3c3791153651c70227",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x2/ising_k3_faketight.json",
+   "sha256": "bf8bb4d87e9feaafc6406773d5dd1a5c5e336792bde720445f8ea908683ea29a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x2/rllbec_0_k2.json",
+   "sha256": "a8e983eaee6be62d3057d4248390402948ff92f110e2d8565ffe688febcdcf60",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x2/trapdoor_k2.json",
+   "sha256": "04def96f73841d141cc3ffdae726fd7325405bd1031e40e054f0cec1a016efbe",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x2/trapdoor_k2_faketight.json",
+   "sha256": "23bea23972e9e45d2139e817b79a38da18d3689597b7658ec32248cd296e94bb",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x2/trapdoor_k2_tamperT.json",
+   "sha256": "7c7f22601f6d1229cdfd69057261513a0d5f157d8ad0a6790820fb70730c1781",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x2/trapdoor_k3.json",
+   "sha256": "52f7fbefbeff021b75bfa095cd503b0b8e0a460b74cb21c23b5f0e1a61456900",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x2/trapdoor_k3_faketight.json",
+   "sha256": "64aa0e7c0eb2a5751acbcf3e1b701bad5da540558db36a0e9dc2b37f86ffd774",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x2/trapdoor_k3_tamperT.json",
+   "sha256": "3a1999477b96bc5c79792f5683ece5319d20a20b6d5e609db7035bb63ed95604",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/posthoc/dec_1-2_k2.json",
+   "sha256": "c133bb1e1848446be74db5fad1195c05609a3de699392ee60075be1cd75c7ed8",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/posthoc/ising_k3_check.json",
+   "sha256": "686116bbd5b956d34d587a3cd645dcf753346fa2e181f89e302ea94146816cde",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/posthoc/isingp_1-4_k2.json",
+   "sha256": "72cadf4f152e9d0ee28a97530beef8c351a2ae6c2ad26d8e4ae8a5f0856bb48d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/posthoc/rllbec_1-2_k3.json",
+   "sha256": "1fd805eb2dd556829e4a22930d7fe15567c9000a40d5d35e1176cd8c5cda8916",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/posthoc/rllbsc_1-4_k2.json",
+   "sha256": "88f95907e9cfc726aa7e9456cdd8ac525d68d70ab96a8b3745374f798db0d537",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/posthoc/rllbsc_1-4_k3.json",
+   "sha256": "a3041157ff33daebf4b0653be8f54ba3607a0742b782251472cfe5cfeabfa1fe",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/posthoc/rllbsc_1-5_k2.json",
+   "sha256": "3e15a33986783ff94abd2dd15c7aeea425aa2fcad04eb966a8ed6d86629ec86f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/posthoc/trapdoor_k3.json",
+   "sha256": "4f15c199e283b13518fe7081a8263dc96af659a926be044bfa0dc20d6c6d680c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/posthoc/trapdoor_k3_faketight.json",
+   "sha256": "b59381c974895e2215eb7978bce47917ab87c47f79e7439d8ff1c3297a5a26c6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/posthoc/trapdoor_k3_tamperT.json",
+   "sha256": "f97829affcf4752020007ff63025fc3401f7ad202adaa3a849c8b56d00707b75",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x/verdict_x.json",
+   "sha256": "a2a4de5a28cf515848b0fc9a6e94031ef95ae364d8023faf711207cd74aca049",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/bar-x2/verdict_x2.json",
+   "sha256": "dfdda8b5ae418cecf8a4c589ccce2e6c7e6bd9d91c3dd17ee42f34d8719a092f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/icf/result_icf_main.json",
+   "sha256": "3779062dca9cd742b0eb09feba84df78d09c92503586b8e0bd6e3fddf87ad995",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix 3779062d checked at build)"
+  },
+  {
+   "path": "results/icf/result_icf_toys.json",
+   "sha256": "28ad867f4bff04fc24856cdf149ad9a796923c2e43694452febed7376a01b038",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/icf/posthoc_minpoly.json",
+   "sha256": "d0c8f5d8cf790f23567e857af64c4ef65ef5eaf1a45d6f9dc2455d2c13dc1be4",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/x3/runs_controls.log",
+   "sha256": "6415a0be282e92745a6cef0c17572647da56735e286404a9a3bc952831a58c4f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/x3/runs_main.log",
+   "sha256": "6661055b1480780b02b1f044472bf60dd9850c325d72354f576e96de582b3fac",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/bar-x/run_main.log",
+   "sha256": "34f4092e134c77db3f326e76369e6cf918f447f4c51f6d0997ea6dde52f3d8f4",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/bar-x/verdict_x.out",
+   "sha256": "617a0410630fea72ada9eabe8bb63212ccc4772d62d066785ccfde683c6ae9ab",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/bar-x2/verdict_x2.out",
+   "sha256": "757805baacd30448aebe4943f8d1119381b316da16c93923ada651a8f750119d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/posthoc/posthoc_batch.log",
+   "sha256": "d3fe1fa2b3eda44334a3a2d4c3754013b0815f815bb23aac0a685382c0a5565a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/icf/run_main.log",
+   "sha256": "5d8672d6821fd6d4eee91ac85092b4be581232eaae0ea1312665a2c669e1c46f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/ising-ceiling/build_k13.log",
+   "sha256": "313927d930ff55b04fa0bec6e9f0ef9d85ecd47aaf32d5d334e43c4df123fb8a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/ising-ceiling/verify_k13.log",
+   "sha256": "686606c1b5c2df4fb1ec886626c4f6947f486924356192bf5b0aa10bd04040e4",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/ising-ceiling/verify_orders_2-12.log",
+   "sha256": "cdc70916cf0b27854dae734ddb80670abde0d12d8ead1032b03ffe80e74b7d70",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/ising-ceiling/verify_orders_1-3-9-11.log",
+   "sha256": "2a845c39e00b58fbc66160b3a5fdc8edbb0e0202fd33d118ac4328217eacc016",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/ising-floor/K1_N16.log",
+   "sha256": "e624a61940930291ffe8526b75807c703d994709ab6ffd7b75b87799ba79d758",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/ising-floor/K2_N20_nb15.log",
+   "sha256": "962676cccd4937f3ae5a7f08fabac1c4f511a4104a8b5dce5e5f895da4326108",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/ising-floor/K3_selftest.log",
+   "sha256": "1f8fe8bf33eda247484a0d01f8cc60ea42785dc48eaf2a97e502b2256fc9de5a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/ising-floor/K4_null.log",
+   "sha256": "d49cb7bb9270ff97d48554e7c4c32cc177291511a3b0041ff37b00bf29492e76",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/ising-floor/P1_N24.log",
+   "sha256": "40e286a19120ec0cb2b874bb1fd22ab1b16c32a8d3df663c6211911a0e6fce01",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "bars/BAR-X.md",
+   "sha256": "71337399407d53a5d07c237742cb482044a42868c521e16c24adb104444cb24a",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix 71337399407d53a5 checked at build)"
+  },
+  {
+   "path": "bars/verdict_x.py",
+   "sha256": "7564dddfbe9a7bfdd83f31d5515392199a6d18b9ae14d8ba27aca508a85daf50",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix 7564dddfbe9a7bfd checked at build)"
+  },
+  {
+   "path": "bars/RESULT-X.md",
+   "sha256": "111cb74e0930a86019aa0d23bbedfb8ffa7fd2e766b4996d40bb0ed1b707618d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "bars/BAR-X2.md",
+   "sha256": "a0b8db1b4da6ff08ced03841f9df1b269e846093bee4ca5865db273462ba2954",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix a0b8db1b4da6ff08 checked at build)"
+  },
+  {
+   "path": "bars/verdict_x2.py",
+   "sha256": "05f95472a3b0257deb67e912bfa2c39176e0ecc3fc7485377da63a7fe990c063",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix 05f95472a3b0257d checked at build)"
+  },
+  {
+   "path": "bars/BAR-X3.md",
+   "sha256": "bb1f1c65637fcacc11af304a503a6231318a22122af932005832ef67bfc675db",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix bb1f1c65637fcacc checked at build)"
+  },
+  {
+   "path": "bars/verdict_x3.py",
+   "sha256": "e0daafbcf198c46861519421bccace8e86dc1da2ed3618550d5ede2240ab7a1f",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix e0daafbcf198c468 checked at build)"
+  },
+  {
+   "path": "bars/REPORT-X3.md",
+   "sha256": "c77ea8169a08abc51d73a6d59397f932fcc376399ea7d3c3d423a0073babf964",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "bars/run_x3.sh",
+   "sha256": "49916d3c72a55366d74a47ec8252517f960f62163a4849ccd9740be08dce81e2",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix 49916d3c72a55366 checked at build)"
+  },
+  {
+   "path": "bars/RETRACT-X-1.md",
+   "sha256": "8850541d21ba4ee1db2b4fa21bb5cfd88fd24301ca0a940c2d28461cc6b3abb5",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix 8850541d checked at build)"
+  },
+  {
+   "path": "bars/BAR-ICF.md",
+   "sha256": "c6ba956fe5a6d40109b2abc625a2c06c1fe6cefb069bed8d297d2c34ca3df719",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix c6ba956f checked at build)"
+  },
+  {
+   "path": "bars/verdict_icf.py",
+   "sha256": "db13175f1e03d4bf66ebaae608c88971a05008ed428faab94c5447a9f9619475",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix db13175f checked at build)"
+  },
+  {
+   "path": "bars/BAR-ICF-amend1.md",
+   "sha256": "540ae23bc5392e7e02fa97e0f84a3c927415a2bb9cfbcc4023865f183b5c58bf",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "bars/NOTE-ICF-1.md",
+   "sha256": "3756f72d51fc8986347f6a3bb0ba8d65660be3fe131fb4f35dc843ddf1c378c2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "bars/RESULT-ICF.md",
+   "sha256": "adce48592021fccf99f51edc42ec1f3763a6c01c01b8738c4b0e76bbe947efc2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "bars/BAR-ISLB1.md",
+   "sha256": "b0b3a7522a44b48ceef75ece47c1eca9c1fcaceb5ac30bceafec0451c7cef3e1",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "bars/RESULT-ISLB1.md",
+   "sha256": "9da256a16e4359308f0f0ce63c08aa6606ee8ce8b6a9b1e207e126fb78baa0fb",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "bars/BAR-ISUB3.md",
+   "sha256": "ee2c5b08eb3372247f9daefecf3e7cb95701d6ed02eef2ff9ba4e98776170f9e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "bars/RESULT-ISUB3.md",
+   "sha256": "30347ad28be06d2867a8ffce0aa61751411190fc21bcffd1944462cdf63cfd66",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "bars/BAR-ISUB1.md",
+   "sha256": "02bbb1cbcacdda8931b625b8f6ad99141b014a1d69ceb87e37a5b0e84ab4e551",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "bars/AMENDMENT-ISUB1a.md",
+   "sha256": "d5b31f65f2ed9d7d9ea9f38964cf21c2d507aa657e391ee2a912547c475dce2b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "bars/RESULT-ISUB1.md",
+   "sha256": "7bbcea9493e81edf42ff592db2698e320d20ea424d5702cd103bfb0538c31b61",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "bars/RESULT-ISUB1a.md",
+   "sha256": "ff52041389406225bcebec1e53a767695cde05e4080d73f57f09a2141e602135",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "proofs/PROOF-X.md",
+   "sha256": "da1c7493d97df6ba6b5761e87dec160d1386d05b9fad2f39a8b0de3ca996011e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "proofs/PROOF-ICF.md",
+   "sha256": "5871d6ecf9b44db798e82879391b791dcc452f30c93de2a70db7746c9fcb0771",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "proofs/ERROR-LEMMA-ISING.md",
+   "sha256": "1d0b9537786ef8e7bb40e9af021179511a3ad49134c698a74b31af8876777f21",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "proofs/NODE-B-ISING.md",
+   "sha256": "1d22145bfd5173425ac16d3215b70c82166f6980f6269ed3f7af198a617422f7",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/REFEREE-X-1.md",
+   "sha256": "92eede1cd91b24358841f8716ed1673c2859964951e9fe2c152fca4b279fc776",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/BLIND-X-1.md",
+   "sha256": "fbce122e084c0619216da85050c973855e3ebf6c2cf49dfbe7d0d525da9a2353",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/REFEREE-ICF-1.md",
+   "sha256": "8e85930df9e5bcd52577638eaaa31e43a61ee5e98a5154af3d9856a15d07a13a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/BLIND-ICF-1.md",
+   "sha256": "2bee260dbd2f43e103b4c04371a58ca6f0042c75c7756edfc378f2a9cd272965",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/REFEREE-ISUB1.md",
+   "sha256": "b1d7453d2dc12822c35b64b89745b5cab605d7ca87f3250903e2c84fcdf7acd1",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/REFEREE-ISLB1.md",
+   "sha256": "2f3f32d2846ab3b05fed8322c67d506e3f293952edfc7cc77b4146fc5fb72613",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/refchan.py",
+   "sha256": "58c1cf257903034c6d2ccc03213cb6cafdce75f062feff24d05977128c7d38b6",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix 58c1cf257903034c checked at build)"
+  },
+  {
+   "path": "referees/code/out_order2_p05.txt",
+   "sha256": "ab04a8f3049b56da0be33ce36227cae5285e9205731381debaa274b701fe0e71",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix ab04a8f3049b56da checked at build)"
+  },
+  {
+   "path": "referees/code/out_thm8.txt",
+   "sha256": "a2a76e743a91ea9e281003949ff560ef478e273fbe8a7437227991ac4009bd97",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix a2a76e743a91ea9e checked at build)"
+  },
+  {
+   "path": "referees/code/out_thm8_polys.json",
+   "sha256": "30dfdcf5a6676914ff388dab5fa126a11a00ba1bc6fd315a748c5bd9e5981879",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix 30dfdcf5a6676914 checked at build)"
+  },
+  {
+   "path": "referees/code/out_tie.txt",
+   "sha256": "39fe410af43fd86ee364951da6962402c15d1a46f2d278aa6d84124359e77e3b",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix 39fe410af43fd86e checked at build)"
+  },
+  {
+   "path": "referees/code/out_tie_teeth.txt",
+   "sha256": "754ac8bbe70393d81edfddef10bc351e19912fcef4f653501e865b532b131e63",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix 754ac8bbe70393d8 checked at build)"
+  },
+  {
+   "path": "referees/code/sharov-roth/ref_sr_exact.py",
+   "sha256": "de963920f02a282876373fefac25cf73c9a2077d62e64ba0508f1d106f4a5dd4",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/sharov-roth/sr_exact.log",
+   "sha256": "adf89a7de334311c467b5f061ea0ce88807e52927332671a93afb7cc281f3256",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "lean/ChanX.lean",
+   "sha256": "7f14e8dde76893f880684f012e92caae6aca6ffec20ba2fbe1573b9f44ddb4aa",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "lean/ChanXTeeth.lean",
+   "sha256": "587a4e091d938283bb0d499ca6d007c8ef45bdcdc88aac75a576e65d9593040f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "lean/IcfA2.lean",
+   "sha256": "ef0279ac1479ac14cfa5962c22afdb7a22b2a23a8bac9b9241a5024aa97a26be",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix ef0279ac1479ac14 checked at build)"
+  },
+  {
+   "path": "lean/IcfA2Teeth.lean",
+   "sha256": "c590ec6f673e895789f99a7fd99809389b987d4ff2b153bc8618f44bd556dcb4",
+   "source": "sha256 of the lab file (ledger-recorded hash prefix c590ec6f673e8957 checked at build)"
+  }
+ ]
+}

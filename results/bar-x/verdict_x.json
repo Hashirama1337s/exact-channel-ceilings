@@ -1,0 +1,43 @@
+{
+ "verdict": "VOID",
+ "items": {
+  "K1": "PASS",
+  "K2": "PASS",
+  "K3": "PASS",
+  "K4": "PASS",
+  "K5": "PASS",
+  "K6": "PASS",
+  "K7": "PASS",
+  "K8": "FAIL",
+  "K9": "FAIL",
+  "P1": "FAIL",
+  "P2": "FAIL",
+  "P3": "FAIL",
+  "P4": "FAIL",
+  "P5": "FAIL",
+  "N1": "FAIL",
+  "N2": "PASS",
+  "N3": "FAIL",
+  "N4": "FAIL"
+ },
+ "notes": {
+  "K1": "Ising order 1: a = 2/3",
+  "K2": "Ising order 2: 16 a^7 = 27 (1-a)^3",
+  "K3": "Ising order 3: the degree-25 polynomial of RESULT-ICF",
+  "K4": "Ising order 4 = order 3 exactly (same irreducible polynomial, same isolated root)",
+  "K5": "trapdoor order 1 reproduces log2(3/2) (1911.02113 Thm 7)",
+  "K6": "RLL-BEC(1/2) order 1 reproduces (1/4) log2 3 (1609.00189 Thm 3(1))",
+  "K7": "RLL-BSC(1/5) order 2 against 0.2282856814: 0.22828568138093",
+  "K8": "no plateau in the scored cells (strict drops > 1e-6): trapdoor:NO dec_1-2:ok rllbec_1-2:ok rllbsc_1-4:ok",
+  "K9": "support sizes as in the exploration; differ: ['trapdoor_k3']",
+  "P1": "exact certificates with field degree <= 64 in all 9 new cells; missing: ['trapdoor_k3', 'dec_1-2_k2', 'rllbec_1-2_k3', 'rllbsc_1-4_k2', 'rllbsc_1-4_k3']",
+  "P2": "trapdoor orders 2, 3: Q(a) = field of the test law; fails: ['trapdoor_k3']",
+  "P3": "noisy constant input: a = 2^-U is NOT in the field of the test law; fails: ['dec_1-2_k2', 'rllbec_1-2_k3', 'rllbsc_1-4_k2', 'rllbsc_1-4_k3']",
+  "P4": "field-degree bands; outside or uncertified: ['trapdoor_k3:None', 'dec_1-2_k2:None', 'rllbec_1-2_k3:None', 'rllbsc_1-4_k2:None', 'rllbsc_1-4_k3:None']",
+  "P5": "degree growth d1 <= d2 < d3 (trapdoor, rllbec, rllbsc:1/4), d1 <= d2 (dec): [False, False, False, False]",
+  "N1": "Ising(p = 1/4) order 2",
+  "N2": "RLL-BEC(1/4) order 1: field degree 3, |U - Thm 3(1) value| = 3.7e-61",
+  "N3": "fake tight pair breaks the identities: {'trapdoor_k2_faketight': None, 'trapdoor_k3_faketight': None, 'rllbsc_1-4_k3_faketight': None}",
+  "N4": "tampered table: certificate refused by (P) or (I): {'trapdoor_k3_tamperT': False, 'dec_1-2_k1_tamperT': True}"
+ }
+}

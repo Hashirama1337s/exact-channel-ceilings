@@ -1,0 +1,125 @@
+== trapdoor_k3 (trapdoor k=3, cap 900s) 00:11:45
+[trapdoor k=3] float U = 0.578638550260; pairs 32, support 20, candidate tight 20, unvisited contexts 0
+   Newton: 48 unknowns, rank defect 2 (masses frozen), 9 iterations, last step 1e-3059, residual 1e-3060, components 1  t=1.5s
+   primitive-element candidates, degrees: [44]  t=7.9s
+   field K = Q(theta): degree 44; all 16 entries of T recognised in K  t=7.9s
+   (P) primal law over K: 29 equations, 20 unknowns, rank A 18, rank [A|b] 18  t=9.0s
+   (I) 9 circulations on 20 tight pairs; common mean reward: True;  a^8 = X_0 in K  t=11.3s
+   (D) 12 pairs outside the tight set, all certified strictly below rho: True; largest ('1101>1', -0.029269335539372214)  t=11.3s
+   => U_3(trapdoor) = 0.57863855025968848348046685586379830142  certified_exact = True  a in Q(T): True  t=14.2s
+status: EXACT | certificate: trapdoor_k3_cert.json
+  U_replay: [0.578638550259688483480466855863798301427393991948788734158549 +/- 2.22e-61]
+REPLAY PASS trapdoor_k3_cert.json
+== dec_1-2_k2 (dec:1/2 k=2, cap 900s) 00:12:04
+<LAB-MIX>/exact/explore\xfloat.py:31: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob.solve(solver=cp.CLARABEL, tol_gap_abs=1e-13, tol_gap_rel=1e-13, tol_feas=1e-13, max_iter=500)
+[dec:1/2 k=2] float U = 0.680922005406; pairs 16, support 16, candidate tight 16, unvisited contexts 0
+   Newton: 72 unknowns, rank defect 1 (masses frozen), 10 iterations, last step 1e-3060, residual 1e-3059, components 1  t=2.6s
+   primitive-element candidates, degrees: [28]  t=4.3s
+   field K = Q(theta): degree 28; all 48 entries of T recognised in K  t=4.3s
+   (P) primal law over K: 57 equations, 16 unknowns, rank A 15, rank [A|b] 15  t=4.4s
+   (I) 9 circulations on 16 tight pairs; common mean reward: True;  a^8 = X_0 in K  t=4.5s
+   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=4.5s
+   minimal polynomial of a = 2^-U: degree 224 (g(x^8) has 1 irreducible factors; exactly one vanishes at a)
+   => U_2(dec:1/2) = 0.68092200540605208801312434657376074499  certified_exact = True  a in Q(T): False  t=5.0s
+status: EXACT | certificate: dec_1-2_k2_cert.json
+  U_replay: [0.680922005406052088013124346573760744998067506654352655710123 +/- 4.43e-61]
+REPLAY PASS dec_1-2_k2_cert.json
+== rllbsc_1-4_k2 (rllbsc:1/4 k=2, cap 900s) 00:12:13
+[rllbsc:1/4 k=2] float U = 0.161436219987; pairs 8, support 8, candidate tight 8, unvisited contexts 0
+   Newton: 21 unknowns, rank defect 1 (masses frozen), 9 iterations, last step 1e-3060, residual 1e-3060, components 1  t=0.3s
+   primitive-element candidates, degrees: [48]  t=8.0s
+   field K = Q(theta): degree 48; all 8 entries of T recognised in K  t=8.0s
+   (P) primal law over K: 14 equations, 8 unknowns, rank A 7, rank [A|b] 7  t=8.4s
+   (I) 4 circulations on 8 tight pairs; common mean reward: True;  a^64 = X_0 in K  t=8.5s
+   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=8.5s
+   => U_2(rllbsc:1/4) = 0.16143621998684413602162527201837085900  certified_exact = True  a in Q(T): False  t=12.4s
+status: EXACT | certificate: rllbsc_1-4_k2_cert.json
+  U_replay: [0.161436219986844136021625272018370859009889853283114162508279 +/- 3.99e-61]
+REPLAY PASS rllbsc_1-4_k2_cert.json
+== dec_3-7_k1 (dec:3/7 k=1, cap 600s) 00:12:30
+[dec:3/7 k=1] float U = 0.789889390451; pairs 8, support 8, candidate tight 8, unvisited contexts 0
+   Newton: 26 unknowns, rank defect 1 (masses frozen), 7 iterations, last step 1e-660, residual 1e-660, components 1  t=0.1s
+   primitive-element candidates, degrees: [8]  t=0.1s
+   field K = Q(theta): degree 8; all 14 entries of T recognised in K  t=0.1s
+   (P) primal law over K: 19 equations, 8 unknowns, rank A 7, rank [A|b] 7  t=0.1s
+   (I) 5 circulations on 8 tight pairs; common mean reward: True;  a^49 = X_0 in K  t=0.1s
+   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=0.1s
+   => U_1(dec:3/7) = 0.78988939045141543550863835718996478738  certified_exact = True  a in Q(T): False  t=0.1s
+status: EXACT | certificate: dec_3-7_k1_cert.json
+  U_replay: [0.789889390451415435508638357189964787381959967559959698710327 +/- 1.78e-61]
+REPLAY PASS dec_3-7_k1_cert.json
+== dec_1-10_k1 (dec:1/10 k=1, cap 600s) 00:12:34
+[dec:1/10 k=1] float U = 1.165526175681; pairs 8, support 8, candidate tight 8, unvisited contexts 0
+   Newton: 26 unknowns, rank defect 1 (masses frozen), 7 iterations, last step 1e-660, residual 1e-660, components 1  t=0.1s
+   primitive-element candidates, degrees: [9]  t=0.1s
+   field K = Q(theta): degree 9; all 14 entries of T recognised in K  t=0.1s
+   (P) primal law over K: 19 equations, 8 unknowns, rank A 7, rank [A|b] 7  t=0.1s
+   (I) 5 circulations on 8 tight pairs; common mean reward: True;  a^100 = X_0 in K  t=0.1s
+   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=0.1s
+   => U_1(dec:1/10) = 1.16552617568095345534925580049532992021  certified_exact = True  a in Q(T): False  t=0.1s
+status: EXACT | certificate: dec_1-10_k1_cert.json
+  U_replay: [1.16552617568095345534925580049532992021044152020779890187120 +/- 1.91e-60]
+REPLAY PASS dec_1-10_k1_cert.json
+== dec_5-8_k1 (dec:5/8 k=1, cap 600s) 00:12:37
+[dec:5/8 k=1] float U = 0.541310668014; pairs 8, support 8, candidate tight 8, unvisited contexts 0
+   Newton: 26 unknowns, rank defect 1 (masses frozen), 7 iterations, last step 1e-660, residual 1e-660, components 1  t=0.1s
+   primitive-element candidates, degrees: [5]  t=0.1s
+   field K = Q(theta): degree 5; all 14 entries of T recognised in K  t=0.1s
+   (P) primal law over K: 19 equations, 8 unknowns, rank A 7, rank [A|b] 7  t=0.1s
+   (I) 5 circulations on 8 tight pairs; common mean reward: True;  a^64 = X_0 in K  t=0.1s
+   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=0.1s
+   minimal polynomial of a = 2^-U: degree 320 (g(x^64) has 1 irreducible factors; exactly one vanishes at a)
+   => U_1(dec:5/8) = 0.54131066801419239604083410454527469808  certified_exact = True  a in Q(T): False  t=0.1s
+status: EXACT | certificate: dec_5-8_k1_cert.json
+  U_replay: [0.541310668014192396040834104545274698082059141454713564202564 +/- 4.13e-61]
+REPLAY PASS dec_5-8_k1_cert.json
+== dec_2-9_k1 (dec:2/9 k=1, cap 600s) 00:12:41
+<LAB-MIX>/exact/explore\xfloat.py:40: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  dprob.solve(solver=cp.CLARABEL, tol_gap_abs=1e-13, tol_gap_rel=1e-13, tol_feas=1e-13, max_iter=500)
+[dec:2/9 k=1] float U = 1.030986665909; pairs 8, support 8, candidate tight 8, unvisited contexts 0
+   Newton: 26 unknowns, rank defect 1 (masses frozen), 7 iterations, last step 1e-660, residual 1e-659, components 1  t=0.1s
+   primitive-element candidates, degrees: [14]  t=0.1s
+   field K = Q(theta): degree 14; all 14 entries of T recognised in K  t=0.1s
+   (P) primal law over K: 19 equations, 8 unknowns, rank A 7, rank [A|b] 7  t=0.1s
+   (I) 5 circulations on 8 tight pairs; common mean reward: True;  a^81 = X_0 in K  t=0.1s
+   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=0.1s
+   => U_1(dec:2/9) = 1.03098666590866945736650742500766988706  certified_exact = True  a in Q(T): False  t=0.1s
+status: EXACT | certificate: dec_2-9_k1_cert.json
+  U_replay: [1.03098666590866945736650742500766988706669102551400936718919 +/- 4.91e-60]
+REPLAY PASS dec_2-9_k1_cert.json
+== rll12bec_1-2_k1 (rll12bec:1/2 k=1, cap 600s) 00:12:45
+<LAB-MIX>/exact/explore\xfloat.py:31: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob.solve(solver=cp.CLARABEL, tol_gap_abs=1e-13, tol_gap_rel=1e-13, tol_feas=1e-13, max_iter=500)
+<LAB-MIX>/exact/explore\xfloat.py:40: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  dprob.solve(solver=cp.CLARABEL, tol_gap_abs=1e-13, tol_gap_rel=1e-13, tol_feas=1e-13, max_iter=500)
+[rll12bec:1/2 k=1] float U = 0.396240625180; pairs 4, support 4, candidate tight 4, unvisited contexts 0
+   Newton: 15 unknowns, rank defect 0 (masses frozen), 8 iterations, last step 1e-660, residual 1e-660, components 1  t=0.0s
+   primitive-element candidates, degrees: [1]  t=0.0s
+   field K = Q(theta): degree 1; all 8 entries of T recognised in K  t=0.0s
+   (P) primal law over K: 12 equations, 4 unknowns, rank A 4, rank [A|b] 4  t=0.0s
+   (I) 2 circulations on 4 tight pairs; common mean reward: True;  a^8 = X_0 in K  t=0.0s
+   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=0.0s
+   minimal polynomial of a = 2^-U: degree 4 (g(x^8) has 2 irreducible factors; exactly one vanishes at a)
+   => U_1(rll12bec:1/2) = 0.39624062518028904536343473598695412718  certified_exact = False  a in Q(T): False  t=0.0s
+status: NOT CERTIFIED | certificate: rll12bec_1-2_k1_cert.json
+  FAIL P4_masses_positive
+  U_replay: [0.396240625180289045363434735986954127189953601923120265113938 +/- 1.64e-61]
+REPLAY FAIL rll12bec_1-2_k1_cert.json
+== rllbec_1-2_k3 (rllbec:1/2 k=3, cap 900s) 00:12:49
+<LAB-MIX>/exact/explore\xfloat.py:40: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  dprob.solve(solver=cp.CLARABEL, tol_gap_abs=1e-13, tol_gap_rel=1e-13, tol_feas=1e-13, max_iter=500)
+[rllbec:1/2 k=3] float U = 0.393221956279; pairs 13, support 13, candidate tight 13, unvisited contexts 0
+   Newton: 81 unknowns, rank defect 2 (masses frozen), 10 iterations, last step 1e-6059, residual 1e-6060, components 1  t=6.2s
+   primitive-element candidates, degrees: [59]  t=73.4s
+   field K = Q(theta): degree 59; all 60 entries of T recognised in K  t=73.4s
+   (P) primal law over K: 69 equations, 13 unknowns, rank A 11, rank [A|b] 11  t=74.6s
+   (I) 6 circulations on 13 tight pairs; common mean reward: True;  a^16 = X_0 in K  t=74.8s
+   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=74.8s
+   minimal polynomial of a = 2^-U: degree 944 (g(x^16) has 1 irreducible factors; exactly one vanishes at a)
+   => U_3(rllbec:1/2) = 0.39322195627877708643292183445866678461  certified_exact = True  a in Q(T): False  t=107.8s
+status: EXACT | certificate: rllbec_1-2_k3_cert.json
+  U_replay: [0.393221956278777086432921834458666784615479851587184748988890 +/- 3.42e-63]
+REPLAY PASS rllbec_1-2_k3_cert.json
+MAIN DONE 00:14:47
+driver exit 0

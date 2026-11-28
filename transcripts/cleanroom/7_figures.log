@@ -1,0 +1,7 @@
+$ python figures/make_figures.py
+wrote figures/ising_window.svg
+wrote figures/ising_orders.svg
+wrote figures/dec_closed_form.svg
+figures/ising_window.svg: identical to the shipped file
+figures/ising_orders.svg: identical to the shipped file
+figures/dec_closed_form.svg: identical to the shipped file

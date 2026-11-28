@@ -1,0 +1,33 @@
+{
+ "spec": "rllbsc:1/5",
+ "k": 2,
+ "dig": 3000,
+ "instrument_sha256": "bbc6ae14bb3c6183a538f291fcf6fbbf2f178395c207345c130795758579ea97",
+ "xmodel_sha256": "e7c43998ca45ce9d7df575355b87cb7d63b25de739af2fd65035661d3cfd29c5",
+ "tamper_T": false,
+ "fake_tight": false,
+ "n_pairs": 8,
+ "support": [
+  "000>0",
+  "000>1",
+  "001>0",
+  "010>0",
+  "010>1",
+  "100>0",
+  "100>1",
+  "101>0"
+ ],
+ "float_U": 0.22828568138021466,
+ "unvisited_contexts": 0,
+ "U_newton": "0.228285681380926055563673007131060282181814446687714221604",
+ "a_newton": "0.853648658791843516747859294323979516715037382946328847745209",
+ "distinct_T_values": 8,
+ "status": "INCONCLUSIVE: no integer polynomial of degree <= 64 at 2900 digits for the primitive-element candidate",
+ "primitive_chain_degrees": [],
+ "label": "POST HOC NOT SEALED",
+ "log": [
+  "[rllbsc:1/5 k=2] float U = 0.228285681380; pairs 8, support 8, candidate tight 8, unvisited contexts 0",
+  "   Newton: 21 unknowns, rank defect 1 (masses frozen), 10 iterations, last step 1e-3060, residual 1e-3060, components 1  t=0.4s",
+  "   recognition: no integer polynomial of degree <= 64 at 2900 digits (trial 0 )"
+ ]
+}

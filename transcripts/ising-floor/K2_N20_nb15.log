@@ -1,0 +1,19 @@
+  leaf 1/32  1.9s
+  leaf 2/32  3.2s
+  leaf 4/32  6.1s
+  leaf 8/32  12.6s
+  leaf 16/32  24.1s
+  leaf 32/32  47.3s
+channel: binary Ising (y = x if x = previous x, else fair coin)
+input sha256 = 6368574420b047f4276131d63869d077e480c69718061b94ac8d1f8b080a525f
+kernel cert_backward2.py sha256 = a7a0ae2477ec8807eebdd6e579a65878796b3eee9e64616d1f19fb0058cd87dd
+rows ising_rows.py sha256 = 72944fb57bb760a64df8af745a29dd2b62621f1a678b3a8c4713eb5261fe0c53
+input K=10 hidden states M=1024 N=20 nb=15  (proven log2 routine: LAMBDA = 3.8671e-15 = 2^-47.88)
+Pr(X_t != X_{t-1}) exact ~ 0.3022085326508758
+a-priori: smallest positive float coefficient 5.750000e-04, amin^N/2 = 7.804e-66 > 2^-1000
+observed (diagnostic): min positive beta-tilde = 2.440e-37  max beta-tilde = 0.0011826154642158072
+L_N computed (exact combination of float entropies) = 0.5443052038444519 (rounded down)
+rigorous error bound E = 5.305e-13
+CERTIFIED LOWER ENDPOINT: 0.54430520384392
+time pi 0.9s total 48.7s
+memcap: exit 0, peak 2.55 GB of 7.00 GB cap

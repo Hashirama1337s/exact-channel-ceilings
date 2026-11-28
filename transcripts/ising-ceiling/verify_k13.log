@@ -1,0 +1,10 @@
+self-tests (S1') kernel == coin definition n<=8, (S2') F1 uniform on 2^#transitions n<=8, (S3') recursion == brute force k=1..6: PASS (1.3s)
+cert v_closedform/run_k13/cert_ising_k13_D40.json
+  k=13 states=16384 edges=32768; T rows in (0,1): PASS; T_den = 2^40; h_den = 281474976710656; logs: arb 192-bit, dyadic 2^-64 up
+  computed rho_up = max_w residual (rounded up) = 0.544571151943   [15 dp: 0.544571151942372]   argmax edge w = 010111100100011
+  claimed rho = 0.544571151942372 (exact rational in file); edges violating f_up + h(next) - h(prev) <= rho: 0 of 32768 -> PASS
+  CERTIFIED: C_Ising <= 0.544571151943
+  sha256 59d48237722f8e5a6630af8b33622801e09b982d66c74e3102d7e37d4175b580
+  verifier time 0.25s
+RESULT: PASS
+memcap: exit 0, peak 0.41 GB of 8.00 GB cap

@@ -1,0 +1,31 @@
+self-tests (S1') kernel == coin definition n<=8, (S2') F1 uniform on 2^#transitions n<=8, (S3') recursion == brute force k=1..6: PASS (0.6s)
+cert rerun_a/cert_ising_k1_D40.json
+  k=1 states=4 edges=8; T rows in (0,1): PASS; T_den = 2^40; h_den = 281474976710656; logs: arb 192-bit, dyadic 2^-64 up; (S4') f_up == path enumeration: PASS
+  computed rho_up = max_w residual (rounded up) = 0.584962500722   [15 dp: 0.584962500721485]   argmax edge w = 001
+  claimed rho = 0.584962500721485 (exact rational in file); edges violating f_up + h(next) - h(prev) <= rho: 0 of 8 -> PASS
+  CERTIFIED: C_Ising <= 0.584962500722
+  sha256 a947987405cf69d40f6d5bc2c739acc6cf70eb6d7a3f69f212f1b509b15f6282
+  verifier time 0.00s
+cert rerun_a/cert_ising_k3_D40.json
+  k=3 states=16 edges=32; T rows in (0,1): PASS; T_den = 2^40; h_den = 281474976710656; logs: arb 192-bit, dyadic 2^-64 up; (S4') f_up == path enumeration: PASS
+  computed rho_up = max_w residual (rounded up) = 0.547993471941   [15 dp: 0.547993471940586]   argmax edge w = 00100
+  claimed rho = 0.547993471940586 (exact rational in file); edges violating f_up + h(next) - h(prev) <= rho: 0 of 32 -> PASS
+  CERTIFIED: C_Ising <= 0.547993471941
+  sha256 d5a10f63cd8bd3ffdccf2d2da33ec94eb09dde6357ad4fb30ec7a434b1640e31
+  verifier time 0.00s
+cert rerun_a/cert_ising_k9_D40.json
+  k=9 states=1024 edges=2048; T rows in (0,1): PASS; T_den = 2^40; h_den = 281474976710656; logs: arb 192-bit, dyadic 2^-64 up
+  computed rho_up = max_w residual (rounded up) = 0.544971027780   [15 dp: 0.544971027779940]   argmax edge w = 01101010000
+  claimed rho = 0.544971027779940 (exact rational in file); edges violating f_up + h(next) - h(prev) <= rho: 0 of 2048 -> PASS
+  CERTIFIED: C_Ising <= 0.544971027780
+  sha256 80557de312952dd7fda3ba155be14b6f8c60768401147e1598d6f018f53b8d01
+  verifier time 0.02s
+cert rerun_a/cert_ising_k11_D40.json
+  k=11 states=4096 edges=8192; T rows in (0,1): PASS; T_den = 2^40; h_den = 281474976710656; logs: arb 192-bit, dyadic 2^-64 up
+  computed rho_up = max_w residual (rounded up) = 0.544698108297   [15 dp: 0.544698108296407]   argmax edge w = 0110000101011
+  claimed rho = 0.544698108296407 (exact rational in file); edges violating f_up + h(next) - h(prev) <= rho: 0 of 8192 -> PASS
+  CERTIFIED: C_Ising <= 0.544698108297
+  sha256 2bbd98e95d31641664d899a0d07e4f4299a5b02b5b4eb339478b8a7020ecb590
+  verifier time 0.03s
+RESULT: PASS
+memcap: exit 0, peak 0.40 GB of 8.00 GB cap

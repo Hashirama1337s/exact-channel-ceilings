@@ -1,0 +1,12 @@
+N= 1 exact 0.14799813781166978877  L~-exact +2.413e-05  E 5.977e-15  |L~-exact|/E 4.04e+09  endpoint<=exact False  float-model - exact +5.55e-17  FAIL
+N= 2 exact 0.25739241522670969209  L~-exact +6.956e-05  E 1.760e-14  |L~-exact|/E 3.95e+09  endpoint<=exact False  float-model - exact +5.55e-17  FAIL
+N= 3 exact 0.26050704421989706594  L~-exact +6.749e-05  E 3.099e-14  |L~-exact|/E 2.18e+09  endpoint<=exact False  float-model - exact +5.55e-17  FAIL
+N= 4 exact 0.27141923652735916450  L~-exact +5.529e-05  E 4.617e-14  |L~-exact|/E 1.20e+09  endpoint<=exact False  float-model - exact +1.67e-16  FAIL
+N= 5 exact 0.27850247177204384696  L~-exact +5.579e-05  E 6.311e-14  |L~-exact|/E 8.84e+08  endpoint<=exact False  float-model - exact -1.67e-16  FAIL
+N= 6 exact 0.27961027463629650747  L~-exact +5.454e-05  E 8.184e-14  |L~-exact|/E 6.66e+08  endpoint<=exact False  float-model - exact -2.22e-16  FAIL
+N= 7 exact 0.28064637026315364388  L~-exact +5.218e-05  E 1.023e-13  |L~-exact|/E 5.10e+08  endpoint<=exact False  float-model - exact -2.22e-16  FAIL
+N= 8 exact 0.28133819772649026891  L~-exact +5.165e-05  E 1.246e-13  |L~-exact|/E 4.14e+08  endpoint<=exact False  float-model - exact -1.11e-16  FAIL
+N= 9 exact 0.28153118298417351140  L~-exact +5.129e-05  E 1.487e-13  |L~-exact|/E 3.45e+08  endpoint<=exact False  float-model - exact -1.67e-16  FAIL
+N=10 exact 0.28168440363753116662  L~-exact +5.085e-05  E 1.745e-13  |L~-exact|/E 2.91e+08  endpoint<=exact False  float-model - exact +5.55e-17  FAIL
+SOME FAIL
+memcap: exit 0, peak 0.42 GB of 7.00 GB cap

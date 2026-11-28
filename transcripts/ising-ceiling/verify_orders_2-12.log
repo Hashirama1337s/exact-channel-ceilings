@@ -1,0 +1,90 @@
+self-tests (S1') kernel == coin definition n<=8, (S2') F1 uniform on 2^#transitions n<=8, (S3') recursion == brute force k=1..6: PASS (0.7s)
+cert ub/curve_b/cert_ising_k2_D40.json
+  k=2 states=8 edges=16; T rows in (0,1): PASS; T_den = 2^40; h_den = 281474976710656; logs: arb 192-bit, dyadic 2^-64 up; (S4') f_up == path enumeration: PASS
+  computed rho_up = max_w residual (rounded up) = 0.577700521291   [15 dp: 0.577700521290952]   argmax edge w = 0000
+  claimed rho = 0.577700521290952 (exact rational in file); edges violating f_up + h(next) - h(prev) <= rho: 0 of 16 -> PASS
+  CERTIFIED: C_Ising <= 0.577700521291
+  sha256 b9377a9fae169f9cf905c5bc6d8c6be36c2c1c28f04fd480a2115413e7a0776e
+  verifier time 0.00s
+RESULT: PASS
+memcap: exit 0, peak 0.40 GB of 8.00 GB cap
+self-tests (S1') kernel == coin definition n<=8, (S2') F1 uniform on 2^#transitions n<=8, (S3') recursion == brute force k=1..6: PASS (0.6s)
+cert ub/curve_b/cert_ising_k4_D40.json
+  k=4 states=32 edges=64; T rows in (0,1): PASS; T_den = 2^40; h_den = 281474976710656; logs: arb 192-bit, dyadic 2^-64 up; (S4') f_up == path enumeration: PASS
+  computed rho_up = max_w residual (rounded up) = 0.547993471941   [15 dp: 0.547993471940586]   argmax edge w = 000100
+  claimed rho = 0.547993471940586 (exact rational in file); edges violating f_up + h(next) - h(prev) <= rho: 0 of 64 -> PASS
+  CERTIFIED: C_Ising <= 0.547993471941
+  sha256 f24019ab42e1fda3f2b0eeaced86a86a83a3047b1144515b2ef7c597ba1eb501
+  verifier time 0.01s
+RESULT: PASS
+memcap: exit 0, peak 0.40 GB of 8.00 GB cap
+self-tests (S1') kernel == coin definition n<=8, (S2') F1 uniform on 2^#transitions n<=8, (S3') recursion == brute force k=1..6: PASS (0.6s)
+cert ub/curve_b/cert_ising_k5_D40.json
+  k=5 states=64 edges=128; T rows in (0,1): PASS; T_den = 2^40; h_den = 281474976710656; logs: arb 192-bit, dyadic 2^-64 up; (S4') f_up == path enumeration: PASS
+  computed rho_up = max_w residual (rounded up) = 0.547314072464   [15 dp: 0.547314072463097]   argmax edge w = 0110100
+  claimed rho = 0.547314072463097 (exact rational in file); edges violating f_up + h(next) - h(prev) <= rho: 0 of 128 -> PASS
+  CERTIFIED: C_Ising <= 0.547314072464
+  sha256 b25ede9187460f5dc37a44ca4c6c54984442830a274f887fd27bbf1f38336603
+  verifier time 0.01s
+RESULT: PASS
+memcap: exit 0, peak 0.40 GB of 8.00 GB cap
+self-tests (S1') kernel == coin definition n<=8, (S2') F1 uniform on 2^#transitions n<=8, (S3') recursion == brute force k=1..6: PASS (0.6s)
+cert ub/curve_b/cert_ising_k6_D40.json
+  k=6 states=128 edges=256; T rows in (0,1): PASS; T_den = 2^40; h_den = 281474976710656; logs: arb 192-bit, dyadic 2^-64 up; (S4') f_up == path enumeration: PASS
+  computed rho_up = max_w residual (rounded up) = 0.546803587473   [15 dp: 0.546803587472090]   argmax edge w = 00110100
+  claimed rho = 0.546803587472090 (exact rational in file); edges violating f_up + h(next) - h(prev) <= rho: 0 of 256 -> PASS
+  CERTIFIED: C_Ising <= 0.546803587473
+  sha256 e31017d40fa1d1eaa533a5f05536b89162cd9c0719c7f480ebfef869a5c33730
+  verifier time 0.04s
+RESULT: PASS
+memcap: exit 0, peak 0.40 GB of 8.00 GB cap
+self-tests (S1') kernel == coin definition n<=8, (S2') F1 uniform on 2^#transitions n<=8, (S3') recursion == brute force k=1..6: PASS (0.6s)
+cert ub/curve_b/cert_ising_k7_D40.json
+  k=7 states=256 edges=512; T rows in (0,1): PASS; T_den = 2^40; h_den = 281474976710656; logs: arb 192-bit, dyadic 2^-64 up; (S4') f_up == path enumeration: PASS
+  computed rho_up = max_w residual (rounded up) = 0.545653282126   [15 dp: 0.545653282125802]   argmax edge w = 010001011
+  claimed rho = 0.545653282125802 (exact rational in file); edges violating f_up + h(next) - h(prev) <= rho: 0 of 512 -> PASS
+  CERTIFIED: C_Ising <= 0.545653282126
+  sha256 fa02d25c196d51a4e8864c2b2f615456edc27891c9608df948fe1d04c8f54cdc
+  verifier time 0.10s
+RESULT: PASS
+memcap: exit 0, peak 0.40 GB of 8.00 GB cap
+self-tests (S1') kernel == coin definition n<=8, (S2') F1 uniform on 2^#transitions n<=8, (S3') recursion == brute force k=1..6: PASS (0.6s)
+cert ub/curve_b/cert_ising_k8_D40.json
+  k=8 states=512 edges=1024; T rows in (0,1): PASS; T_den = 2^40; h_den = 281474976710656; logs: arb 192-bit, dyadic 2^-64 up; (S4') f_up == path enumeration: PASS
+  computed rho_up = max_w residual (rounded up) = 0.545269756171   [15 dp: 0.545269756170205]   argmax edge w = 0010010100
+  claimed rho = 0.545269756170205 (exact rational in file); edges violating f_up + h(next) - h(prev) <= rho: 0 of 1024 -> PASS
+  CERTIFIED: C_Ising <= 0.545269756171
+  sha256 6e97fd16d9299044a9e02242a17d80a4a7f68869369073900823fa942cfc85c7
+  verifier time 0.32s
+RESULT: PASS
+memcap: exit 0, peak 0.40 GB of 8.00 GB cap
+self-tests (S1') kernel == coin definition n<=8, (S2') F1 uniform on 2^#transitions n<=8, (S3') recursion == brute force k=1..6: PASS (0.6s)
+cert ub/curve_b/cert_ising_k10_D40.json
+  k=10 states=2048 edges=4096; T rows in (0,1): PASS; T_den = 2^40; h_den = 281474976710656; logs: arb 192-bit, dyadic 2^-64 up
+  computed rho_up = max_w residual (rounded up) = 0.544800754402   [15 dp: 0.544800754401188]   argmax edge w = 000011101111
+  claimed rho = 0.544800754401188 (exact rational in file); edges violating f_up + h(next) - h(prev) <= rho: 0 of 4096 -> PASS
+  CERTIFIED: C_Ising <= 0.544800754402
+  sha256 f55eb1bc7ad8933eb660d8b5c944c34d0f1492cd10400e18f5435d5b06a8cc1e
+  verifier time 0.01s
+RESULT: PASS
+memcap: exit 0, peak 0.40 GB of 8.00 GB cap
+self-tests (S1') kernel == coin definition n<=8, (S2') F1 uniform on 2^#transitions n<=8, (S3') recursion == brute force k=1..6: PASS (0.6s)
+cert ub/curve_b/cert_ising_k11_D40.json
+  k=11 states=4096 edges=8192; T rows in (0,1): PASS; T_den = 2^40; h_den = 281474976710656; logs: arb 192-bit, dyadic 2^-64 up
+  computed rho_up = max_w residual (rounded up) = 0.544698108297   [15 dp: 0.544698108296407]   argmax edge w = 0110000101011
+  claimed rho = 0.544698108296407 (exact rational in file); edges violating f_up + h(next) - h(prev) <= rho: 0 of 8192 -> PASS
+  CERTIFIED: C_Ising <= 0.544698108297
+  sha256 2bbd98e95d31641664d899a0d07e4f4299a5b02b5b4eb339478b8a7020ecb590
+  verifier time 0.03s
+RESULT: PASS
+memcap: exit 0, peak 0.40 GB of 8.00 GB cap
+self-tests (S1') kernel == coin definition n<=8, (S2') F1 uniform on 2^#transitions n<=8, (S3') recursion == brute force k=1..6: PASS (0.6s)
+cert ub/curve_b/cert_ising_k12_D40.json
+  k=12 states=8192 edges=16384; T rows in (0,1): PASS; T_den = 2^40; h_den = 281474976710656; logs: arb 192-bit, dyadic 2^-64 up
+  computed rho_up = max_w residual (rounded up) = 0.544624982255   [15 dp: 0.544624982254611]   argmax edge w = 01000011011100
+  claimed rho = 0.544624982254611 (exact rational in file); edges violating f_up + h(next) - h(prev) <= rho: 0 of 16384 -> PASS
+  CERTIFIED: C_Ising <= 0.544624982255
+  sha256 f48b635bfc98cb21517860091d7fc38dedc5cc9e72170d50c5339f1d4b883d22
+  verifier time 0.04s
+RESULT: PASS
+memcap: exit 0, peak 0.41 GB of 8.00 GB cap

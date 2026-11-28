@@ -1,0 +1,40 @@
+== trapdoor_k3_faketight
+   primitive-element candidates, degrees: [44]  t=65.6s
+   field K = Q(theta): degree 44; all 16 entries of T recognised in K  t=65.6s
+   (P) primal law over K: 29 equations, 20 unknowns, rank A 18, rank [A|b] 18  t=66.6s
+   NULL fake-tight: pairs ['0010>0', '0001>0'] added to the tight set
+   (I) 10 circulations on 22 tight pairs; common mean reward: False;  a^8 = X_0 in K  t=68.9s
+status: NULL-RUN fake-tight
+   TIMEOUT 360 s (no result)
+== trapdoor_k3_tamperT
+   primitive-element candidates, degrees: [44]  t=65.6s
+   field K = Q(theta): degree 44; all 16 entries of T recognised in K  t=65.6s
+   NULL tamper-T: entries ((0, 0, 0), 0) ((0, 0, 0), 1) shifted by +-1/1000 (row sum kept)
+   (P) primal law over K: 29 equations, 20 unknowns, rank A 18, rank [A|b] 18  t=67.3s
+   (I) 9 circulations on 20 tight pairs; common mean reward: False;  a^8 = X_0 in K  t=69.8s
+   => U_3(trapdoor) = 0.57648558012913921723943404769766164849  certified_exact = False  a in Q(T): False  t=74.9s
+status: NOT CERTIFIED
+   TIMEOUT 360 s (no result)
+== isingp_1-4_k2
+status: INCONCLUSIVE: no integer polynomial of degree <= 64 at 2900 digits for the primitive-element candidate
+== rllbec_1-2_k3
+status: INCONCLUSIVE: no integer polynomial of degree <= 64 at 2900 digits for the primitive-element candidate
+== dec_1-2_k2
+   primitive-element candidates, degrees: [28]  t=19.8s
+   field K = Q(theta): degree 28; all 48 entries of T recognised in K  t=19.8s
+   (P) primal law over K: 57 equations, 16 unknowns, rank A 15, rank [A|b] 15  t=19.9s
+   (I) 9 circulations on 16 tight pairs; common mean reward: True;  a^8 = X_0 in K  t=20.0s
+   => U_2(dec:1/2) = 0.68092200540605208801312434657376074499  certified_exact = True  a in Q(T): False  t=21.0s
+status: EXACT
+== rllbsc_1-4_k2
+   primitive-element candidates, degrees: [48]  t=47.3s
+   field K = Q(theta): degree 48; all 8 entries of T recognised in K  t=47.3s
+   (P) primal law over K: 14 equations, 8 unknowns, rank A 7, rank [A|b] 7  t=47.7s
+   (I) 4 circulations on 8 tight pairs; common mean reward: True;  a^64 = X_0 in K  t=47.8s
+   => U_2(rllbsc:1/4) = 0.16143621998684413602162527201837085900  certified_exact = True  a in Q(T): False  t=57.6s
+status: EXACT
+== rllbsc_1-4_k3
+status: INCONCLUSIVE: no integer polynomial of degree <= 64 at 2900 digits for the primitive-element candidate
+== rllbsc_1-5_k2
+status: INCONCLUSIVE: no integer polynomial of degree <= 64 at 2900 digits for the primitive-element candidate
+BATCH DONE

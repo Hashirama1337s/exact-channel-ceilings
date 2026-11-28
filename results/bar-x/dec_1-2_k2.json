@@ -1,0 +1,50 @@
+{
+ "spec": "dec:1/2",
+ "k": 2,
+ "dig": 3000,
+ "instrument_sha256": "fd3e4a8d092459c4f0e4e25a4c59b13c3668f5e696c6e47b37c37440c5f78842",
+ "xmodel_sha256": "e7c43998ca45ce9d7df575355b87cb7d63b25de739af2fd65035661d3cfd29c5",
+ "tamper_T": false,
+ "fake_tight": false,
+ "n_pairs": 16,
+ "support": [
+  "000>0",
+  "000>1",
+  "001>0",
+  "001>1",
+  "010>0",
+  "010>1",
+  "011>0",
+  "011>1",
+  "100>0",
+  "100>1",
+  "101>0",
+  "101>1",
+  "110>0",
+  "110>1",
+  "111>0",
+  "111>1"
+ ],
+ "float_U": 0.6809220054060112,
+ "unvisited_contexts": 0,
+ "U_newton": "0.680922005406052088013124346573760744998067506654352655710123",
+ "a_newton": "0.623766506943793734599435942531667182933339568572435168710396",
+ "distinct_T_values": 20,
+ "primitive_chain_degrees": [
+  28,
+  28,
+  28,
+  28,
+  28,
+  28
+ ],
+ "status": "INCONCLUSIVE: no primitive element found for the field of T (more digits needed, or degree beyond dmax)",
+ "log": [
+  "[dec:1/2 k=2] float U = 0.680922005406; pairs 16, support 16, candidate tight 16, unvisited contexts 0",
+  "   Newton: 72 unknowns, 7 iterations, last step 1e-669, components 1, singular KKT matrix: True  t=0.6s",
+  "   recognition: no integer polynomial of degree <= 64 at 500 digits (trial 1 )",
+  "[dec:1/2 k=2] float U = 0.680922005406; pairs 16, support 16, candidate tight 16, unvisited contexts 0",
+  "   Newton: 72 unknowns, 10 iterations, last step 1e-3069, components 1, singular KKT matrix: True  t=9.2s",
+  "   primitive-element candidates, degrees: [28, 28, 28, 28, 28, 28]  t=28.9s"
+ ]
+}

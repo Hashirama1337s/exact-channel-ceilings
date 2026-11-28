@@ -1,0 +1,8 @@
+{
+ "note": "Values printed by other authors that the figures show for comparison. Each was read by us in the cited source; none is our result.",
+ "ising": [
+  {"key": "quoted_floor", "value": "0.5451", "label": "0.5451, lower bound as quoted", "source": "arXiv:1911.02113, eq. (19), attributed there to Sharov and Roth"},
+  {"key": "axis_tick", "value": "0.545", "label": "0.545, axis tick of the plotted lower bound", "source": "Sharov and Roth, IEEE Trans. Inf. Theory 63 (2017), Fig. 4 (author copy)"},
+  {"key": "thm8_printed", "value": "0.5482", "label": "0.5482, order-3 ceiling as printed", "source": "arXiv:1911.02113, Theorem 8 ('approximately 0.5482')"}
+ ]
+}

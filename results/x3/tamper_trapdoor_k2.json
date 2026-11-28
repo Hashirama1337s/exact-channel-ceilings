@@ -1,0 +1,84 @@
+{
+ "cert": "<LAB-JSON>\\exact\\x3\\runs\\trapdoor_k2_cert.json",
+ "cert_sha256": "cb1ebc012e9e2248abe65351785d6f9ebb892b2d5058c02604906847cca38c0d",
+ "replay_sha256": "1cd43a6527f07ab64e4b0a9eeae1c6e71e8f0b03d180e8c260d76502100289f1",
+ "tamper_sha256": "857f432af9198bda03b07e25483f8ca88f12a9a8ec0ce7e29f81ceee43852882",
+ "honest": {
+  "exit": 0,
+  "line": "REPLAY PASS trapdoor_k2_cert.json"
+ },
+ "tampered": {
+  "T": {
+   "file": "trapdoor_k2_cert_tamper_T.json",
+   "exit": 1,
+   "line": "REPLAY FAIL trapdoor_k2_cert_tamper_T.json",
+   "failed_checks": [
+    "FAIL P3_conditional_law_equals_T",
+    "FAIL I4_common_mean_reward_identities",
+    "FAIL S1_tight_rows_and_consistency_contain_0",
+    "FAIL S2_mu_dot_G_contains_rho",
+    "FAIL S3_stored_U_agrees_1e-50"
+   ]
+  },
+  "mu": {
+   "file": "trapdoor_k2_cert_tamper_mu.json",
+   "exit": 1,
+   "line": "REPLAY FAIL trapdoor_k2_cert_tamper_mu.json",
+   "failed_checks": [
+    "FAIL P2_stationary",
+    "FAIL P3_conditional_law_equals_T",
+    "FAIL S2_mu_dot_G_contains_rho"
+   ]
+  },
+  "tight": {
+   "file": "trapdoor_k2_cert_tamper_tight.json",
+   "exit": 1,
+   "line": "REPLAY FAIL trapdoor_k2_cert_tamper_tight.json",
+   "failed_checks": [
+    "FAIL P1a_support_in_tight_in_pairs"
+   ]
+  },
+  "basis": {
+   "file": "trapdoor_k2_cert_tamper_basis.json",
+   "exit": 1,
+   "line": "REPLAY FAIL trapdoor_k2_cert_tamper_basis.json",
+   "failed_checks": [
+    "FAIL I2_basis_spans_left_null_space"
+   ]
+  },
+  "faketight": {
+   "file": "trapdoor_k2_cert_tamper_faketight.json",
+   "exit": 1,
+   "line": "REPLAY FAIL trapdoor_k2_cert_tamper_faketight.json",
+   "failed_checks": [
+    "FAIL I4_common_mean_reward_identities",
+    "FAIL D1_strict_outside_tight_set",
+    "FAIL S1_tight_rows_and_consistency_contain_0"
+   ]
+  },
+  "theta": {
+   "file": "trapdoor_k2_cert_tamper_theta.json",
+   "exit": 1,
+   "line": "REPLAY FAIL trapdoor_k2_cert_tamper_theta.json",
+   "failed_checks": [
+    "FAIL F1_root_isolated",
+    "FAIL S1_tight_rows_and_consistency_contain_0",
+    "FAIL S2_mu_dot_G_contains_rho",
+    "FAIL S3_stored_U_agrees_1e-50"
+   ]
+  },
+  "field": {
+   "file": "trapdoor_k2_cert_tamper_field.json",
+   "exit": 1,
+   "line": "REPLAY FAIL trapdoor_k2_cert_tamper_field.json",
+   "failed_checks": [
+    "FAIL F1_root_isolated",
+    "FAIL P3_conditional_law_equals_T",
+    "FAIL I4_common_mean_reward_identities"
+   ]
+  }
+ },
+ "null_honest_passes": true,
+ "null_all_tampers_refused": true,
+ "control_pass": true
+}

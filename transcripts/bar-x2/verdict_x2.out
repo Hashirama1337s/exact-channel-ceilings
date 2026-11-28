@@ -1,0 +1,28 @@
+C1    PASS  regression: Ising order 3 through xexact2 = the degree-25 polynomial
+C2    PASS  regression: trapdoor order 2: 2^16 a^13 = 3^3 5^5 (1-a)^5
+C3    PASS  toy through the gauge-fixed path: x^2 + x - 1
+C4    PASS  trapdoor order 3: value 0.57863855025969 against the float 0.578638550260, support 20 (20 expected)
+P1    FAIL  trapdoor order 3: exact certificate, field degree None in [7, 64]
+P2    FAIL  trapdoor order 3: Q(a) = K (deg a None)
+P3    FAIL  trapdoor: field degree grows from order 2 (13) to order 3
+N3    FAIL  fake tight trips break the identities: {'ising_k3_faketight': False, 'trapdoor_k2_faketight': False, 'trapdoor_k3_faketight': None}
+N4    FAIL  tampered table refused by (P) or (I): {'trapdoor_k2_tamperT': True, 'trapdoor_k3_tamperT': False}
+
+DESCRIPTIVE (not scored)
+  ising_k3                 status EXACT                                                        U 0.54799347194017627798 field deg 25 deg(a) 25 a in K True M 8 support 20/32
+  trapdoor_k2              status EXACT                                                        U 0.58304121735370938573 field deg 13 deg(a) 13 a in K True M 4 support 8/16
+  rllbec_0_k2              status EXACT                                                        U 0.69424191363061730173 field deg 2 deg(a) 2 a in K True M 1 support 8/8
+  trapdoor_k3              status INCONCLUSIVE: no integer polynomial of degree <= 64 at 2900  U 0.57863855025968848348 field deg None deg(a) None a in K None M None support 20/32
+  ising_k3_faketight       status NULL-RUN fake-tight                                          U 0.54799347194017627798 field deg 25 deg(a) None a in K None M 8 support 20/32
+  trapdoor_k2_faketight    status NULL-RUN fake-tight                                          U 0.58304121735370938573 field deg 13 deg(a) None a in K None M 4 support 8/16
+  trapdoor_k3_faketight    status INCONCLUSIVE: no integer polynomial of degree <= 64 at 2900  U 0.57863855025968848348 field deg None deg(a) None a in K None M None support 20/32
+  trapdoor_k2_tamperT      status NOT CERTIFIED                                                U 0.58088167189934131514 field deg 13 deg(a) None a in K False M 4 support 8/16
+  trapdoor_k3_tamperT      status INCONCLUSIVE: no integer polynomial of degree <= 64 at 2900  U 0.57863855025968848348 field deg None deg(a) None a in K None M None support 20/32
+  isingp_1-4_k2_deep       status MISSING                                                      U None                   field deg None deg(a) None a in K None M None support 0/None
+  rllbsc_1-4_k2_deep       status MISSING                                                      U None                   field deg None deg(a) None a in K None M None support 0/None
+  rllbec_1-2_k3_deep       status MISSING                                                      U None                   field deg None deg(a) None a in K None M None support 0/None
+  dec_1-2_k2_deep          status MISSING                                                      U None                   field deg None deg(a) None a in K None M None support 0/None
+  rllbsc_1-5_k2_deep       status MISSING                                                      U None                   field deg None deg(a) None a in K None M None support 0/None
+
+VERDICT: FAILED | failed: ['P1', 'P2', 'P3', 'N3', 'N4']
+memcap: exit 0, peak 0.02 GB of 4.00 GB cap

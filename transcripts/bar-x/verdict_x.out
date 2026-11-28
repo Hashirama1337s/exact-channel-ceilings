@@ -1,0 +1,49 @@
+K1     PASS  Ising order 1: a = 2/3
+K2     PASS  Ising order 2: 16 a^7 = 27 (1-a)^3
+K3     PASS  Ising order 3: the degree-25 polynomial of RESULT-ICF
+K4     PASS  Ising order 4 = order 3 exactly (same irreducible polynomial, same isolated root)
+K5     PASS  trapdoor order 1 reproduces log2(3/2) (1911.02113 Thm 7)
+K6     PASS  RLL-BEC(1/2) order 1 reproduces (1/4) log2 3 (1609.00189 Thm 3(1))
+K7     PASS  RLL-BSC(1/5) order 2 against 0.2282856814: 0.22828568138093
+K8     FAIL  no plateau in the scored cells (strict drops > 1e-6): trapdoor:NO dec_1-2:ok rllbec_1-2:ok rllbsc_1-4:ok
+K9     FAIL  support sizes as in the exploration; differ: ['trapdoor_k3']
+P1     FAIL  exact certificates with field degree <= 64 in all 9 new cells; missing: ['trapdoor_k3', 'dec_1-2_k2', 'rllbec_1-2_k3', 'rllbsc_1-4_k2', 'rllbsc_1-4_k3']
+P2     FAIL  trapdoor orders 2, 3: Q(a) = field of the test law; fails: ['trapdoor_k3']
+P3     FAIL  noisy constant input: a = 2^-U is NOT in the field of the test law; fails: ['dec_1-2_k2', 'rllbec_1-2_k3', 'rllbsc_1-4_k2', 'rllbsc_1-4_k3']
+P4     FAIL  field-degree bands; outside or uncertified: ['trapdoor_k3:None', 'dec_1-2_k2:None', 'rllbec_1-2_k3:None', 'rllbsc_1-4_k2:None', 'rllbsc_1-4_k3:None']
+P5     FAIL  degree growth d1 <= d2 < d3 (trapdoor, rllbec, rllbsc:1/4), d1 <= d2 (dec): [False, False, False, False]
+N1     FAIL  Ising(p = 1/4) order 2
+N2     PASS  RLL-BEC(1/4) order 1: field degree 3, |U - Thm 3(1) value| = 3.7e-61
+N3     FAIL  fake tight pair breaks the identities: {'trapdoor_k2_faketight': None, 'trapdoor_k3_faketight': None, 'rllbsc_1-4_k3_faketight': None}
+N4     FAIL  tampered table: certificate refused by (P) or (I): {'trapdoor_k3_tamperT': False, 'dec_1-2_k1_tamperT': True}
+
+DESCRIPTIVE (not scored)
+  ising_k1                   status EXACT                                        U 0.58496250072115618145 field deg 1 deg(a) 1 a in K True M 1 support 6/8
+  ising_k2                   status EXACT                                        U 0.57770052128586506976 field deg 7 deg(a) 7 a in K True M 4 support 6/16
+  ising_k3                   status EXACT                                        U 0.54799347194017627798 field deg 25 deg(a) 25 a in K True M 8 support 20/32
+  ising_k4                   status EXACT                                        U 0.54799347194017627798 field deg 25 deg(a) 25 a in K True M 16 support 32/64
+  trapdoor_k1                status EXACT                                        U 0.58496250072115618145 field deg 1 deg(a) 1 a in K True M 1 support 8/8
+  trapdoor_k2                status EXACT                                        U 0.58304121735370938573 field deg 13 deg(a) 13 a in K True M 4 support 8/16
+  trapdoor_k3                status ERROR: ZeroDivisionError: singular matrix in U None                   field deg None deg(a) None a in K None M None support 0/None
+  trapdoor_k4                status ERROR: ZeroDivisionError: singular matrix in U None                   field deg None deg(a) None a in K None M None support 0/None
+  rllbec_1-2_k1              status EXACT                                        U 0.39624062518028904536 field deg 1 deg(a) 4 a in K False M 4 support 5/5
+  rllbec_1-2_k2              status EXACT                                        U 0.39345190639969265290 field deg 11 deg(a) 88 a in K False M 8 support 8/8
+  rllbec_1-2_k3              status INCONCLUSIVE: no integer polynomial of degre U 0.39322195627877708643 field deg None deg(a) None a in K None M None support 13/13
+  dec_1-2_k1                 status EXACT                                        U 0.70183873051440102686 field deg 1 deg(a) 4 a in K False M 4 support 8/8
+  dec_1-2_k2                 status INCONCLUSIVE: no primitive element found for U 0.68092200540605208801 field deg None deg(a) None a in K None M None support 16/16
+  dec_1-2_k3                 status INCONCLUSIVE: no integer polynomial of degre U 0.67631570475389735211 field deg None deg(a) None a in K None M None support 32/32
+  rllbsc_1-4_k1              status EXACT                                        U 0.16277405682047315504 field deg 5 deg(a) 40 a in K False M 16 support 5/5
+  rllbsc_1-4_k2              status INCONCLUSIVE: no integer polynomial of degre U 0.16143621998684413602 field deg None deg(a) None a in K None M None support 8/8
+  rllbsc_1-4_k3              status INCONCLUSIVE: no integer polynomial of degre U 0.16112501142744998100 field deg None deg(a) None a in K None M None support 10/13
+  isingp_1-4_k2              status INCONCLUSIVE: no integer polynomial of degre U 0.62517992978068756565 field deg None deg(a) None a in K None M None support 10/16
+  rllbec_1-4_k1              status EXACT                                        U 0.55317893495705813053 field deg 3 deg(a) 48 a in K False M 16 support 5/5
+  rllbsc_1-5_k1              status EXACT                                        U 0.23062538519996909370 field deg 13 deg(a) None a in K False M 25 support 5/5
+  rllbsc_1-5_k2              status INCONCLUSIVE: no integer polynomial of degre U 0.22828568138092605556 field deg None deg(a) None a in K None M None support 8/8
+  trapdoor_k2_faketight      status NULL fake-tight not applicable: no outside p U 0.58304121735370938573 field deg 13 deg(a) None a in K None M None support 8/16
+  trapdoor_k3_faketight      status ERROR: ZeroDivisionError: singular matrix in U None                   field deg None deg(a) None a in K None M None support 0/None
+  rllbsc_1-4_k3_faketight    status INCONCLUSIVE: no integer polynomial of degre U 0.16112501142744998100 field deg None deg(a) None a in K None M None support 10/13
+  trapdoor_k3_tamperT        status ERROR: ZeroDivisionError: singular matrix in U None                   field deg None deg(a) None a in K None M None support 0/None
+  dec_1-2_k1_tamperT         status NOT CERTIFIED                                U 0.70183873051440102686 field deg 1 deg(a) 4 a in K False M 4 support 8/8
+
+VERDICT: VOID | failed: ['K8', 'K9', 'P1', 'P2', 'P3', 'P4', 'P5', 'N1', 'N3', 'N4']
+memcap: exit 0, peak 0.05 GB of 4.00 GB cap

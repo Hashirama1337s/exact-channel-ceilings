@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Exact ceilings for channels with memory"
+authors:
+  - name: "Moki & Julio"
+version: "1.0"
+license: CC-BY-4.0
+keywords:
+  - channel capacity
+  - channels with memory
+  - finite-state channels
+  - duality upper bound
+  - algebraic numbers
+  - Ising channel
+  - trapdoor channel
+  - dicode erasure channel
+  - certified computation
+  - exact arithmetic
+abstract: >-
+  For five classic channels with memory at rational parameters (Ising, dicode erasure and the no-two-ones channel
+  with erasures or flips, which are input-driven, and the trapdoor channel through its collapsed chain), the best
+  order-k duality ceilings on the capacity are minus base-2 logarithms of exact algebraic numbers. This release gives a proof draft of that
+  fact (refereed internally, not peer reviewed),
+  twenty exact ceilings with certificates that a standalone checker replays, a certified window
+  0.544311327267 <= C <= 0.544571151943 for the capacity of the Ising channel, one exact plateau (the order-3
+  and order-4 Ising ceilings are the same number of degree 25) with its mechanism, and a closed form for the
+  order-1 ceiling curve of the dicode erasure channel, verified at five exactly certified points. Sealed
+  (pre-registered) tests, including two FAILED and two VOID, referee reports, certificates and transcripts are
+  included. Code is MIT-licensed (LICENSE-CODE). Prepared with AI assistance.

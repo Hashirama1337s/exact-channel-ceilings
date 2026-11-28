@@ -1,0 +1,11 @@
+$ python tamper_x3.py ../runs/trapdoor_k2_cert.json ../runs/tamper_trapdoor_k2.json
+honest: 0 REPLAY PASS trapdoor_k2_cert.json
+tamper T: exit 1  REPLAY FAIL trapdoor_k2_cert_tamper_T.json  ['FAIL P3_conditional_law_equals_T', 'FAIL I4_common_mean_reward_identities', 'FAIL S1_tight_rows_and_consistency_contain_0']
+tamper mu: exit 1  REPLAY FAIL trapdoor_k2_cert_tamper_mu.json  ['FAIL P2_stationary', 'FAIL P3_conditional_law_equals_T', 'FAIL S2_mu_dot_G_contains_rho']
+tamper tight: exit 1  REPLAY FAIL trapdoor_k2_cert_tamper_tight.json  ['FAIL P1a_support_in_tight_in_pairs']
+tamper basis: exit 1  REPLAY FAIL trapdoor_k2_cert_tamper_basis.json  ['FAIL I2_basis_spans_left_null_space']
+tamper faketight: exit 1  REPLAY FAIL trapdoor_k2_cert_tamper_faketight.json  ['FAIL I4_common_mean_reward_identities', 'FAIL D1_strict_outside_tight_set', 'FAIL S1_tight_rows_and_consistency_contain_0']
+tamper theta: exit 1  REPLAY FAIL trapdoor_k2_cert_tamper_theta.json  ['FAIL F1_root_isolated', 'FAIL S1_tight_rows_and_consistency_contain_0', 'FAIL S2_mu_dot_G_contains_rho']
+tamper field: exit 1  REPLAY FAIL trapdoor_k2_cert_tamper_field.json  ['FAIL F1_root_isolated', 'FAIL P3_conditional_law_equals_T', 'FAIL I4_common_mean_reward_identities']
+TAMPER CONTROL PASS
+exit code: 0

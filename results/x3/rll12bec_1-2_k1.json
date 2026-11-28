@@ -1,0 +1,99 @@
+{
+ "spec": "rll12bec:1/2",
+ "k": 1,
+ "dig": 600,
+ "instrument_sha256": "318a61eb05c88cf8de0dcc4ff4a01b6363617d4af85b12f2bc22cc314f259e95",
+ "xmodel_sha256": "e7c43998ca45ce9d7df575355b87cb7d63b25de739af2fd65035661d3cfd29c5",
+ "tamper_T": false,
+ "fake_tight": false,
+ "n_pairs": 4,
+ "support": [
+  "00>1",
+  "01>0",
+  "10>0",
+  "10>1"
+ ],
+ "float_U": 0.39624062518019176,
+ "unvisited_contexts": 0,
+ "U_newton": "0.396240625180289045363434735986954127189953601923120265113938",
+ "a_newton": "0.759835685651592547331187750654545335396773448887310318611289",
+ "distinct_T_values": 4,
+ "primitive_chain_degrees": [
+  1
+ ],
+ "field_degree": 1,
+ "field_poly_low_to_high": [
+  "-1",
+  "4"
+ ],
+ "null_tamper": false,
+ "cert_T_rows_sum_1": true,
+ "cert_T_in_01": true,
+ "primal_rank_A": 4,
+ "primal_rank_Ab": 4,
+ "primal_unknowns": 4,
+ "cert_primal_consistent": true,
+ "primal_unique": true,
+ "cert_primal_positive": false,
+ "primal_min_mass": "0",
+ "masses": {
+  "00>1": "0.33333333333333333333",
+  "01>0": "0.33333333333333333333",
+  "10>0": "0.33333333333333333333",
+  "10>1": "0"
+ },
+ "circulations": 2,
+ "exponent_M": 8,
+ "cert_identities": true,
+ "a": "0.759835685651592547331187750654545335396773448887310318611289",
+ "U": "0.396240625180289045363434735986954127189953601923120265113938",
+ "U_radius_log10": -659.4851044714485,
+ "tight_pairs": [
+  "00>1",
+  "01>0",
+  "10>0",
+  "10>1"
+ ],
+ "tight_not_support": [],
+ "dual_strict_pairs": 0,
+ "cert_dual_strict": true,
+ "dual_largest_strict_residual": null,
+ "dual_largest_strict_pair": null,
+ "dual_consistency_float": 0.0,
+ "certified_exact": false,
+ "a_in_field_of_T": false,
+ "a_equals_T_entry": [],
+ "a_minpoly_degree": 4,
+ "a_minpoly_low_to_high": [
+  "-1",
+  "0",
+  "0",
+  "0",
+  "3"
+ ],
+ "a_minpoly_factor_count": 2,
+ "a_root_isolated": true,
+ "status": "NOT CERTIFIED",
+ "seconds": 0.03357672691345215,
+ "tiers": [
+  600,
+  3000
+ ],
+ "dmax": 64,
+ "wall": null,
+ "power_first": false,
+ "xmodel3_sha256": "181243de55191e4cd1ef5447f34808951ebcf396722c8945bf53682d24ba6281",
+ "certificate_file": "rll12bec_1-2_k1_cert.json",
+ "certificate_sha256": "43f6a0f668ebfe58ca700d7d796515b4ba7d4a8f7d3a8388ba418e0e35dae2a5",
+ "log": [
+  "[rll12bec:1/2 k=1] float U = 0.396240625180; pairs 4, support 4, candidate tight 4, unvisited contexts 0",
+  "   Newton: 15 unknowns, rank defect 0 (masses frozen), 8 iterations, last step 1e-660, residual 1e-660, components 1  t=0.0s",
+  "   primitive-element candidates, degrees: [1]  t=0.0s",
+  "   field K = Q(theta): degree 1; all 8 entries of T recognised in K  t=0.0s",
+  "   (P) primal law over K: 12 equations, 4 unknowns, rank A 4, rank [A|b] 4  t=0.0s",
+  "   (I) 2 circulations on 4 tight pairs; common mean reward: True;  a^8 = X_0 in K  t=0.0s",
+  "   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=0.0s",
+  "   minimal polynomial of a = 2^-U: degree 4 (g(x^8) has 2 irreducible factors; exactly one vanishes at a)",
+  "   => U_1(rll12bec:1/2) = 0.39624062518028904536343473598695412718  certified_exact = False  a in Q(T): False  t=0.0s"
+ ]
+}

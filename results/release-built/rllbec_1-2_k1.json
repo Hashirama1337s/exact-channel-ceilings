@@ -1,0 +1,103 @@
+{
+ "spec": "rllbec:1/2",
+ "k": 1,
+ "dig": 600,
+ "instrument_sha256": "9d53520b684bba0419b67000fc83a54f747332cdd190fa751145d3b00ab26bae",
+ "xmodel_sha256": "acfcaee632ab794c20c11e5572246f3b40081149fa8bfaeacd61817542808dd0",
+ "tamper_T": false,
+ "fake_tight": false,
+ "n_pairs": 5,
+ "support": [
+  "00>0",
+  "00>1",
+  "01>0",
+  "10>0",
+  "10>1"
+ ],
+ "float_U": 0.396240625180286,
+ "unvisited_contexts": 0,
+ "U_newton": "0.396240625180289045363434735986954127189953601923120265113938",
+ "a_newton": "0.759835685651592547331187750654545335396773448887310318611289",
+ "distinct_T_values": 4,
+ "primitive_chain_degrees": [
+  1
+ ],
+ "field_degree": 1,
+ "field_poly_low_to_high": [
+  "-1",
+  "4"
+ ],
+ "null_tamper": false,
+ "cert_T_rows_sum_1": true,
+ "cert_T_in_01": true,
+ "primal_free_masses": 1,
+ "primal_rank_A": 4,
+ "primal_rank_Ab": 4,
+ "primal_unknowns": 5,
+ "cert_primal_consistent": true,
+ "primal_unique": false,
+ "cert_primal_positive": true,
+ "primal_min_mass": "0.166435347793",
+ "masses": {
+  "00>0": "0.16643534779258596676",
+  "00>1": "0.16689798554074736657",
+  "01>0": "0.33333333333333333333",
+  "10>0": "0.16689798554074736657",
+  "10>1": "0.16643534779258596676"
+ },
+ "circulations": 3,
+ "exponent_M": 4,
+ "cert_identities": true,
+ "a": "0.759835685651592547331187750654545335396773448887310318611289",
+ "U": "0.396240625180289045363434735986954127189953601923120265113938",
+ "U_radius_log10": -659.4550381115067,
+ "tight_pairs": [
+  "00>0",
+  "00>1",
+  "01>0",
+  "10>0",
+  "10>1"
+ ],
+ "tight_not_support": [],
+ "dual_strict_pairs": 0,
+ "cert_dual_strict": true,
+ "dual_largest_strict_residual": null,
+ "dual_largest_strict_pair": null,
+ "dual_consistency_float": 0.0,
+ "certified_exact": true,
+ "a_in_field_of_T": false,
+ "a_equals_T_entry": [],
+ "a_minpoly_degree": 4,
+ "a_minpoly_low_to_high": [
+  "-1",
+  "0",
+  "0",
+  "0",
+  "3"
+ ],
+ "a_minpoly_factor_count": 1,
+ "a_root_isolated": true,
+ "status": "EXACT",
+ "seconds": 0.049944400787353516,
+ "tiers": [
+  600,
+  3000
+ ],
+ "dmax": 64,
+ "wall": null,
+ "power_first": false,
+ "xmodel3_sha256": "5bc2425cc3013ea94bd1a5d53ed8458ce07497fde674d8235bf2d73574363c14",
+ "certificate_file": "rllbec_1-2_k1_cert.json",
+ "certificate_sha256": "adbee1a69e9ce21ef6b46cb06b88afbb296d3f792793295a4e88226d18bb3a3a",
+ "log": [
+  "[rllbec:1/2 k=1] float U = 0.396240625180; pairs 5, support 5, candidate tight 5, unvisited contexts 0",
+  "   Newton: 16 unknowns, rank defect 1 (masses frozen), 7 iterations, last step 1e-660, residual 1e-660, components 1  t=0.0s",
+  "   primitive-element candidates, degrees: [1]  t=0.0s",
+  "   field K = Q(theta): degree 1; all 8 entries of T recognised in K  t=0.0s",
+  "   (P) primal law over K: 12 equations, 5 unknowns, rank A 4, rank [A|b] 4  t=0.0s",
+  "   (I) 3 circulations on 5 tight pairs; common mean reward: True;  a^4 = X_0 in K  t=0.0s",
+  "   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=0.0s",
+  "   minimal polynomial of a = 2^-U: degree 4 (g(x^4) has 1 irreducible factors; exactly one vanishes at a)",
+  "   => U_1(rllbec:1/2) = 0.39624062518028904536343473598695412718  certified_exact = True  a in Q(T): False  t=0.0s"
+ ]
+}

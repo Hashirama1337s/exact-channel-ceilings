@@ -1,0 +1,674 @@
+$ python replay_x3.py ../certificates/ising_k1_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: ising
+  k: 1
+  field_degree: 1
+  M: 1
+  circulations: 3
+  contexts: 2
+  min_mass: 0.1666666667
+  strict_pairs: 2
+  largest_strict_residual: ('01>0', -0.5, '[-0.50000000 +/- 1e-13]')
+  U_replay: [0.584962500721156181453738943947816508759814407692481060455753 +/- 3.46e-61]
+  stopped_at: None
+REPLAY PASS ising_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/ising_k2_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: ising
+  k: 2
+  field_degree: 7
+  M: 4
+  circulations: 3
+  contexts: 4
+  min_mass: 0.1527678515
+  strict_pairs: 10
+  largest_strict_residual: ('100>0', -0.07032988518496543, '[-0.070329885 +/- 1.86e-10]')
+  U_replay: [0.577700521285865069769294982729281857467312310109034074172740 +/- 1.86e-61]
+  stopped_at: None
+REPLAY PASS ising_k2_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/trapdoor_k2_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: trapdoor
+  k: 2
+  field_degree: 13
+  M: 4
+  circulations: 3
+  contexts: 4
+  min_mass: 0.08680523374
+  strict_pairs: 8
+  largest_strict_residual: ('011>0', -0.020434341794415344, '[-0.020434342 +/- 2.06e-10]')
+  U_replay: [0.583041217353709385732758026354010780471246290533988473013561 +/- 3.18e-61]
+  stopped_at: None
+REPLAY PASS trapdoor_k2_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/trapdoor_k3_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: trapdoor
+  k: 3
+  field_degree: 44
+  M: 8
+  circulations: 9
+  contexts: 8
+  min_mass: 0.005593985455
+  strict_pairs: 12
+  largest_strict_residual: ('1101>1', -0.029269335539372214, '[-0.029269336 +/- 4.61e-10]')
+  U_replay: [0.578638550259688483480466855863798301427393991948788734158549 +/- 2.22e-61]
+  stopped_at: None
+REPLAY PASS trapdoor_k3_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/dec_1-2_k2_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: dec:1/2
+  k: 2
+  field_degree: 28
+  M: 8
+  circulations: 9
+  contexts: 14
+  min_mass: 0.02736266972
+  strict_pairs: 0
+  largest_strict_residual: None
+  U_replay: [0.680922005406052088013124346573760744998067506654352655710123 +/- 4.43e-61]
+  stopped_at: None
+REPLAY PASS dec_1-2_k2_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/dec_3-7_k1_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: dec:3/7
+  k: 1
+  field_degree: 8
+  M: 49
+  circulations: 5
+  contexts: 4
+  min_mass: 0.07614927121
+  strict_pairs: 0
+  largest_strict_residual: None
+  U_replay: [0.789889390451415435508638357189964787381959967559959698710327 +/- 1.78e-61]
+  stopped_at: None
+REPLAY PASS dec_3-7_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/dec_1-10_k1_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: dec:1/10
+  k: 1
+  field_degree: 9
+  M: 100
+  circulations: 5
+  contexts: 4
+  min_mass: 0.09735526333
+  strict_pairs: 0
+  largest_strict_residual: None
+  U_replay: [1.16552617568095345534925580049532992021044152020779890187120 +/- 1.91e-60]
+  stopped_at: None
+REPLAY PASS dec_1-10_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/dec_5-8_k1_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: dec:5/8
+  k: 1
+  field_degree: 5
+  M: 64
+  circulations: 5
+  contexts: 4
+  min_mass: 0.06315485958
+  strict_pairs: 0
+  largest_strict_residual: None
+  U_replay: [0.541310668014192396040834104545274698082059141454713564202564 +/- 4.13e-61]
+  stopped_at: None
+REPLAY PASS dec_5-8_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/dec_2-9_k1_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: dec:2/9
+  k: 1
+  field_degree: 14
+  M: 81
+  circulations: 5
+  contexts: 4
+  min_mass: 0.08959900015
+  strict_pairs: 0
+  largest_strict_residual: None
+  U_replay: [1.03098666590866945736650742500766988706669102551400936718919 +/- 4.91e-60]
+  stopped_at: None
+REPLAY PASS dec_2-9_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/rllbsc_1-4_k2_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: rllbsc:1/4
+  k: 2
+  field_degree: 48
+  M: 64
+  circulations: 4
+  contexts: 4
+  min_mass: 0.01441069277
+  strict_pairs: 0
+  largest_strict_residual: None
+  U_replay: [0.161436219986844136021625272018370859009889853283114162508279 +/- 3.99e-61]
+  stopped_at: None
+REPLAY PASS rllbsc_1-4_k2_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/rll12bec_1-2_k1_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  FAIL P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: rll12bec:1/2
+  k: 1
+  field_degree: 1
+  M: 8
+  circulations: 2
+  contexts: 3
+  min_mass: 0
+  strict_pairs: 0
+  largest_strict_residual: None
+  U_replay: [0.396240625180289045363434735986954127189953601923120265113938 +/- 1.64e-61]
+  stopped_at: None
+REPLAY FAIL rll12bec_1-2_k1_cert.json
+memcap: exit 1, peak 0.01 GB of 8.00 GB cap
+exit code: 1
+$ python replay_x3.py ../certificates/rllbec_1-2_k3_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: rllbec:1/2
+  k: 3
+  field_degree: 59
+  M: 16
+  circulations: 6
+  contexts: 22
+  min_mass: 0.02996815671
+  strict_pairs: 0
+  largest_strict_residual: None
+  U_replay: [0.393221956278777086432921834458666784615479851587184748988890 +/- 3.42e-63]
+  stopped_at: None
+REPLAY PASS rllbec_1-2_k3_cert.json
+exit code: 0
+elapsed: 7 s
+$ python replay_x3.py ../certificates/release-built/dec_1-2_k1_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: dec:1/2
+  k: 1
+  field_degree: 1
+  M: 4
+  circulations: 5
+  contexts: 4
+  min_mass: 0.07142857143
+  strict_pairs: 0
+  largest_strict_residual: None
+  U_replay: [0.701838730514401026860492329307957702160256656491535195919323 +/- 6.91e-62]
+  stopped_at: None
+REPLAY PASS dec_1-2_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/release-built/ising_k3_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: ising
+  k: 3
+  field_degree: 25
+  M: 8
+  circulations: 7
+  contexts: 8
+  min_mass: 0.01417130439
+  strict_pairs: 12
+  largest_strict_residual: ('0010>1', -0.06982919260695808, '[-0.069829193 +/- 3.94e-10]')
+  U_replay: [0.547993471940176277982962351853641957691428478887115219142225 +/- 1.44e-61]
+  stopped_at: None
+REPLAY PASS ising_k3_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/release-built/ising_k4_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: ising
+  k: 4
+  field_degree: 25
+  M: 16
+  circulations: 13
+  contexts: 16
+  min_mass: 0.007032992496
+  strict_pairs: 32
+  largest_strict_residual: ('11000>1', -0.03491312145996415, '[-0.034913121 +/- 4.60e-10]')
+  U_replay: [0.547993471940176277982962351853641957691428478887115219142225 +/- 1.44e-61]
+  stopped_at: None
+REPLAY PASS ising_k4_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/release-built/rllbec_1-2_k1_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: rllbec:1/2
+  k: 1
+  field_degree: 1
+  M: 4
+  circulations: 3
+  contexts: 3
+  min_mass: 0.1664353478
+  strict_pairs: 0
+  largest_strict_residual: None
+  U_replay: [0.396240625180289045363434735986954127189953601923120265113938 +/- 1.64e-61]
+  stopped_at: None
+REPLAY PASS rllbec_1-2_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/release-built/rllbec_1-2_k2_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: rllbec:1/2
+  k: 2
+  field_degree: 11
+  M: 8
+  circulations: 4
+  contexts: 8
+  min_mass: 0.07185399407
+  strict_pairs: 0
+  largest_strict_residual: None
+  U_replay: [0.393451906399692652905434092859237489748827286618477767992834 +/- 1.31e-61]
+  stopped_at: None
+REPLAY PASS rllbec_1-2_k2_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/release-built/rllbec_1-4_k1_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: rllbec:1/4
+  k: 1
+  field_degree: 3
+  M: 16
+  circulations: 3
+  contexts: 3
+  min_mass: 0.1323402856
+  strict_pairs: 0
+  largest_strict_residual: None
+  U_replay: [0.553178934957058130536754479094707942087906893051575357703148 +/- 3.70e-61]
+  stopped_at: None
+REPLAY PASS rllbec_1-4_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/release-built/rllbsc_1-4_k1_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: rllbsc:1/4
+  k: 1
+  field_degree: 5
+  M: 16
+  circulations: 3
+  contexts: 2
+  min_mass: 0.09891891352
+  strict_pairs: 0
+  largest_strict_residual: None
+  U_replay: [0.162774056820473155047504572667161482657563590962572164556282 +/- 2.28e-61]
+  stopped_at: None
+REPLAY PASS rllbsc_1-4_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/release-built/rllbsc_1-5_k1_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: rllbsc:1/5
+  k: 1
+  field_degree: 13
+  M: 25
+  circulations: 3
+  contexts: 2
+  min_mass: 0.1236765798
+  strict_pairs: 0
+  largest_strict_residual: None
+  U_replay: [0.230625385199969093702416543363882574810557321332272037396977 +/- 4.69e-61]
+  stopped_at: None
+REPLAY PASS rllbsc_1-5_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/release-built/trapdoor_k1_cert.json
+  ok   F1_root_isolated
+  ok   T1_defined_on_every_used_key (H1)
+  ok   T2_rows_sum_to_1
+  ok   T3_entries_in_(0,1]
+  ok   P1a_support_in_tight_in_pairs
+  ok   P1b_mass_1
+  ok   P2_stationary
+  ok   P3_conditional_law_equals_T
+  ok   P4_masses_positive
+  ok   P5_every_context_positive_mass (H2)
+  ok   I1_basis_in_left_null_space
+  ok   I2_basis_spans_left_null_space
+  ok   I3_some_circulation_has_nonzero_length
+  ok   I4_common_mean_reward_identities
+  ok   D1_strict_outside_tight_set
+  ok   S1_tight_rows_and_consistency_contain_0
+  ok   S2_mu_dot_G_contains_rho
+  ok   S3_stored_U_agrees_1e-50
+  spec: trapdoor
+  k: 1
+  field_degree: 1
+  M: 1
+  circulations: 5
+  contexts: 2
+  min_mass: 0.08332363259
+  strict_pairs: 0
+  largest_strict_residual: None
+  U_replay: [0.584962500721156181453738943947816508759814407692481060455753 +/- 3.46e-61]
+  stopped_at: None
+REPLAY PASS trapdoor_k1_cert.json
+exit code: 0

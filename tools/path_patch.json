@@ -1,0 +1,386 @@
+{
+ "note": "Reversible lab-path substitution of the shipped text copies (PATCHES.md). Apply the table in order; restore by replacing each placeholder with its original, in reverse order. Originals are stored as hex (UTF-8 bytes); hex is an encoding, not removal: these are folder names of the working machine, none of them a home folder.",
+ "table": [
+  {
+   "id": "R1",
+   "original_hex": "443a2f5f4c4956452f504f434b45544c41422f6c61622f746f6f6c732f6d656d6361702e7079",
+   "placeholder": "<MEMCAP>",
+   "names": "the lab's memory-cap launcher (usage lines, logs)"
+  },
+  {
+   "id": "R2",
+   "original_hex": "443a5c5c5f4c4956455c5c4348414e4e454c53",
+   "placeholder": "<LAB-JSON>",
+   "names": "lab project root, JSON-escaped Windows form"
+  },
+  {
+   "id": "R3",
+   "original_hex": "443a5c5f4c4956455c4348414e4e454c53",
+   "placeholder": "<LAB-WIN>",
+   "names": "lab project root, Windows form"
+  },
+  {
+   "id": "R3b",
+   "original_hex": "443a5c5f4c4956452f4348414e4e454c53",
+   "placeholder": "<LAB-MIX>",
+   "names": "lab project root, mixed-slash form (Python warning lines)"
+  },
+  {
+   "id": "R4",
+   "original_hex": "443a2f5f4c4956452f4348414e4e454c53",
+   "placeholder": "<LAB>",
+   "names": "lab project root, forward-slash form"
+  },
+  {
+   "id": "R5",
+   "original_hex": "2f642f5f4c4956452f4348414e4e454c53",
+   "placeholder": "<LAB-SH>",
+   "names": "lab project root, shell form"
+  },
+  {
+   "id": "R6",
+   "original_hex": "643a2f5f6c6976652f6368616e6e656c73",
+   "placeholder": "<lab>",
+   "names": "lab project root, lower-case form"
+  },
+  {
+   "id": "R7",
+   "original_hex": "443a2f5f4c4956452f504f434b45544c4142",
+   "placeholder": "<TOOLS>",
+   "names": "the lab's tool folder"
+  },
+  {
+   "id": "R8",
+   "original_hex": "443a2f5f4c4956452f4c45414e",
+   "placeholder": "<LEAN>",
+   "names": "the lab's Lean project folder"
+  },
+  {
+   "id": "R9",
+   "original_hex": "443a2f5f4c4956452f54524150444f4f52",
+   "placeholder": "<TRAPDOOR>",
+   "names": "the lab's trapdoor-channel project folder"
+  },
+  {
+   "id": "R10",
+   "original_hex": "443a2f5f4c4956452f4544552d4749544855422f70757368",
+   "placeholder": "<REPOS>",
+   "names": "the folder holding the lab's staged public repositories"
+  }
+ ],
+ "files": {
+  "results/x3/replay_dec_1-10_k1.json": {
+   "original_sha256": "493d3f70d5a4f6ccd5fea118356600647f694680183a5c08406221f27391927f",
+   "patched_sha256": "725365014f8cd45493131fcf23986e91a21faaa3a687be54faa89c3bbdde5916",
+   "entries": [
+    "R2 x1"
+   ]
+  },
+  "results/x3/replay_dec_1-2_k2.json": {
+   "original_sha256": "6ab5e35afbb8caa5d6ecf53db780230d3e5b6910ab65d193c6e22fe60e37c15f",
+   "patched_sha256": "76d92aea2d5ead7711e0c293b300c47d980d7ac5859f8301f9383ef0c30469f1",
+   "entries": [
+    "R2 x1"
+   ]
+  },
+  "results/x3/replay_dec_2-9_k1.json": {
+   "original_sha256": "cbe2a90a61a45bad247820f9997f1dc7e074555dc53ea163dd56e77346ec2941",
+   "patched_sha256": "a9c7d94715c8b6519a5117a90585df5141e5f56125564c36333d30e964082ec1",
+   "entries": [
+    "R2 x1"
+   ]
+  },
+  "results/x3/replay_dec_3-7_k1.json": {
+   "original_sha256": "b78c7c92bae265bfb2010d56f24c182c8cbfacbf8a6178201b4765b5fdc22371",
+   "patched_sha256": "bc6feaee2a2bb6297038a9fbd9261d0fac1668bd2d8bb6c204b37d36a33c4208",
+   "entries": [
+    "R2 x1"
+   ]
+  },
+  "results/x3/replay_dec_5-8_k1.json": {
+   "original_sha256": "1c841d118dd37fce8bc6132ddba3abeb1640b12543ff04139d3cbacdc5b723e0",
+   "patched_sha256": "16ee4ca708de79f9368570cc1ba4e053988a62183de5007bc0c671aa9acff74d",
+   "entries": [
+    "R2 x1"
+   ]
+  },
+  "results/x3/replay_ising_k1.json": {
+   "original_sha256": "9c3c6f7705c34e1ed468e3387b571a534201b50ad754c1c484c30c23882e0155",
+   "patched_sha256": "ae4248ea0e2cd2d2675041b8ae617f8a7f42a6aae7ee91c91a2e8f5bff88fd05",
+   "entries": [
+    "R2 x1"
+   ]
+  },
+  "results/x3/replay_ising_k2.json": {
+   "original_sha256": "0dd4c4d8f91d4b9bdb567aecc2c195c00e1360863bb79c969b7d1c6adce03f80",
+   "patched_sha256": "ec3ea7f197cdb65bba5b20e68eaf3e8a30f7d728e22acee31f1c351af5bff957",
+   "entries": [
+    "R2 x1"
+   ]
+  },
+  "results/x3/replay_rll12bec_1-2_k1.json": {
+   "original_sha256": "9d5124ed51ba2a2deea535451e1cd0344cf69aad69224cf25d419f0064216945",
+   "patched_sha256": "a7aaddaf187a6d7b05c4f632a192be8662dda9b9ba5ab05ff50dd1f494c3f651",
+   "entries": [
+    "R2 x1"
+   ]
+  },
+  "results/x3/replay_rllbec_1-2_k3.json": {
+   "original_sha256": "ae0c219c2e7d638572a571f4907252c9909cb6bcfd9b33eaacf54423ffd82f67",
+   "patched_sha256": "f5a55ba3d3a280861811e6c8ec5d11bfb62c1fad50f8680e76811a943308c63e",
+   "entries": [
+    "R2 x1"
+   ]
+  },
+  "results/x3/replay_rllbsc_1-4_k2.json": {
+   "original_sha256": "8b668dddbf5323874b53aac4353b873fbdd2e7a100aeb40e310282061e278797",
+   "patched_sha256": "4f2f4caea364bb19ee3d54c1d3063feace97df89f86d5ed988017a920ca6afb7",
+   "entries": [
+    "R2 x1"
+   ]
+  },
+  "results/x3/replay_trapdoor_k2.json": {
+   "original_sha256": "098ecdde4842b68048c0f3127885de390864422e897054936084982326adf633",
+   "patched_sha256": "48f3494d6e30f54d2601c30f0136d0959f9b2d3ac0021938fc9c2f12c3eb9699",
+   "entries": [
+    "R2 x1"
+   ]
+  },
+  "results/x3/replay_trapdoor_k3.json": {
+   "original_sha256": "02423a25853ccbea97bccea7e58a6a5be3d777639d408137cf53c5a0071761f3",
+   "patched_sha256": "d961b274bae52113a64b125f7291e5c1e943e55bb29656e31ede5ade1d7cf3f3",
+   "entries": [
+    "R2 x1"
+   ]
+  },
+  "results/x3/tamper_ising_k2.json": {
+   "original_sha256": "2dbfe32bec7ec31e99e5f349b3bf4c377ca118fcbdd2b5c09de32d488e47ab42",
+   "patched_sha256": "afb44a743fbb319e1ca992e2e208d77950c0f1f8b5c9a8007d13ba58f428e888",
+   "entries": [
+    "R2 x1"
+   ]
+  },
+  "results/x3/tamper_trapdoor_k2.json": {
+   "original_sha256": "f22aae50adb06cc8709caf1ab6bc2220301c2a8777728b169754fbac3ed5d5b5",
+   "patched_sha256": "7108cc6475f2356d4b8a073500d7fba12fe6adb6389368ae316521de7e36a75b",
+   "entries": [
+    "R2 x1"
+   ]
+  },
+  "transcripts/x3/runs_controls.log": {
+   "original_sha256": "6415a0be282e92745a6cef0c17572647da56735e286404a9a3bc952831a58c4f",
+   "patched_sha256": "e03e8649a0493d53c5dae3333731513034bd059fb7133d19014b53a0f6e565e6",
+   "entries": [
+    "R3b x2"
+   ]
+  },
+  "transcripts/x3/runs_main.log": {
+   "original_sha256": "6661055b1480780b02b1f044472bf60dd9850c325d72354f576e96de582b3fac",
+   "patched_sha256": "a953d343796289060a921f220f1f92c317a896c9f5a010a2d67dab6911fc66be",
+   "entries": [
+    "R3b x5"
+   ]
+  },
+  "transcripts/icf/run_main.log": {
+   "original_sha256": "5d8672d6821fd6d4eee91ac85092b4be581232eaae0ea1312665a2c669e1c46f",
+   "patched_sha256": "c6f6a6ebd84939330a1614d4b1689e26187512685bcac0a0b5ac7996ab82934b",
+   "entries": [
+    "R3b x1"
+   ]
+  },
+  "transcripts/ising-ceiling/build_k13.log": {
+   "original_sha256": "313927d930ff55b04fa0bec6e9f0ef9d85ecd47aaf32d5d334e43c4df123fb8a",
+   "patched_sha256": "c5f1738723ff78af1d79b9d40214554e40e793d7df6ce39a458c7d28553966da",
+   "entries": [
+    "R3 x1"
+   ]
+  },
+  "bars/BAR-X.md": {
+   "original_sha256": "71337399407d53a5d07c237742cb482044a42868c521e16c24adb104444cb24a",
+   "patched_sha256": "6159d07d27d83ef35c633b77049075eb8169775b02ddbae35f9f073ba0e40c14",
+   "entries": [
+    "R4 x3",
+    "R10 x2"
+   ]
+  },
+  "bars/verdict_x.py": {
+   "original_sha256": "7564dddfbe9a7bfdd83f31d5515392199a6d18b9ae14d8ba27aca508a85daf50",
+   "patched_sha256": "33fca20e7c9bf3b631539f153d8f6fd5c78f245c04b037f60340b56bda814cc9",
+   "entries": [
+    "R4 x2"
+   ]
+  },
+  "bars/BAR-X2.md": {
+   "original_sha256": "a0b8db1b4da6ff08ced03841f9df1b269e846093bee4ca5865db273462ba2954",
+   "patched_sha256": "efe2ea65eb3aa0fa549f2ba7637b4487b35be88b90dd01d464c94ec8a3f79373",
+   "entries": [
+    "R4 x1",
+    "R10 x1"
+   ]
+  },
+  "bars/verdict_x2.py": {
+   "original_sha256": "05f95472a3b0257deb67e912bfa2c39176e0ecc3fc7485377da63a7fe990c063",
+   "patched_sha256": "03f5be68dd288e74ea263392c038a6e4bfdd4fa25d83020f54a36b7cad0ec204",
+   "entries": [
+    "R4 x2"
+   ]
+  },
+  "bars/BAR-X3.md": {
+   "original_sha256": "bb1f1c65637fcacc11af304a503a6231318a22122af932005832ef67bfc675db",
+   "patched_sha256": "bb3c5797019a747dbdd007b9596ef22e8c86c6f2a928ed3d2e9d6928ec3792d2",
+   "entries": [
+    "R4 x14"
+   ]
+  },
+  "bars/verdict_x3.py": {
+   "original_sha256": "e0daafbcf198c46861519421bccace8e86dc1da2ed3618550d5ede2240ab7a1f",
+   "patched_sha256": "11180da28df70694633b35ccde2a65596055b95940be45b791b48f4c481cd981",
+   "entries": [
+    "R4 x1"
+   ]
+  },
+  "bars/REPORT-X3.md": {
+   "original_sha256": "c77ea8169a08abc51d73a6d59397f932fcc376399ea7d3c3d423a0073babf964",
+   "patched_sha256": "66e835201c59dd0b12f4008680e357e3f0090ec890e48a5b1fd7dc89c7154d83",
+   "entries": [
+    "R1 x1",
+    "R4 x6"
+   ]
+  },
+  "bars/run_x3.sh": {
+   "original_sha256": "49916d3c72a55366d74a47ec8252517f960f62163a4849ccd9740be08dce81e2",
+   "patched_sha256": "7a60e46e2b3e1c7963f95dbc6ae72d4dc0035dfb1d5156c532b1aac5de78a30a",
+   "entries": [
+    "R1 x1",
+    "R4 x1"
+   ]
+  },
+  "bars/BAR-ICF.md": {
+   "original_sha256": "c6ba956fe5a6d40109b2abc625a2c06c1fe6cefb069bed8d297d2c34ca3df719",
+   "patched_sha256": "234cbfcb1054866a2762b7a64ba580945821da4ee26a680c1581892a744a072b",
+   "entries": [
+    "R4 x4"
+   ]
+  },
+  "bars/verdict_icf.py": {
+   "original_sha256": "db13175f1e03d4bf66ebaae608c88971a05008ed428faab94c5447a9f9619475",
+   "patched_sha256": "3df455daef4ec499f9885be968c3e539bbac9397053a9341f2567c6409ce425b",
+   "entries": [
+    "R4 x1"
+   ]
+  },
+  "bars/BAR-ICF-amend1.md": {
+   "original_sha256": "540ae23bc5392e7e02fa97e0f84a3c927415a2bb9cfbcc4023865f183b5c58bf",
+   "patched_sha256": "27bac96d31a100b5e48f0105f1f85025f27a7824f8128088498d18819aa1e924",
+   "entries": [
+    "R4 x1"
+   ]
+  },
+  "bars/NOTE-ICF-1.md": {
+   "original_sha256": "3756f72d51fc8986347f6a3bb0ba8d65660be3fe131fb4f35dc843ddf1c378c2",
+   "patched_sha256": "9dc6810fb40af776976e27c8b248907b26d0aad0600343678a2b949bc8718e8b",
+   "entries": [
+    "R9 x1"
+   ]
+  },
+  "bars/RESULT-ICF.md": {
+   "original_sha256": "adce48592021fccf99f51edc42ec1f3763a6c01c01b8738c4b0e76bbe947efc2",
+   "patched_sha256": "d9dd43fdd45ebd923535eb1f1f304e5972294ee55fa6af4dc4c40ab6083260f1",
+   "entries": [
+    "R1 x3",
+    "R4 x1",
+    "R5 x2"
+   ]
+  },
+  "bars/BAR-ISLB1.md": {
+   "original_sha256": "b0b3a7522a44b48ceef75ece47c1eca9c1fcaceb5ac30bceafec0451c7cef3e1",
+   "patched_sha256": "2b7a6aba60c54b0da5736f17f551534463085ea9db075ce4ff7d0a26d54e85ba",
+   "entries": [
+    "R4 x2"
+   ]
+  },
+  "bars/BAR-ISUB3.md": {
+   "original_sha256": "ee2c5b08eb3372247f9daefecf3e7cb95701d6ed02eef2ff9ba4e98776170f9e",
+   "patched_sha256": "9e446955e05cd42db3757bf8d88db7a6eaf3edfac7c126c4d76857d2eb6db3bf",
+   "entries": [
+    "R4 x1",
+    "R9 x1"
+   ]
+  },
+  "bars/BAR-ISUB1.md": {
+   "original_sha256": "02bbb1cbcacdda8931b625b8f6ad99141b014a1d69ceb87e37a5b0e84ab4e551",
+   "patched_sha256": "2d02100e6e8c31f8e4e3a077d2eeea7e14fb11306419d5cfdb6a6e4d3b323294",
+   "entries": [
+    "R4 x1",
+    "R9 x2"
+   ]
+  },
+  "bars/AMENDMENT-ISUB1a.md": {
+   "original_sha256": "d5b31f65f2ed9d7d9ea9f38964cf21c2d507aa657e391ee2a912547c475dce2b",
+   "patched_sha256": "7061e6b2e41612ad63d146ab5665a78552bf6d13576af2e0acdb45969318a650",
+   "entries": [
+    "R4 x1",
+    "R9 x1"
+   ]
+  },
+  "referees/REFEREE-X-1.md": {
+   "original_sha256": "92eede1cd91b24358841f8716ed1673c2859964951e9fe2c152fca4b279fc776",
+   "patched_sha256": "39dc9dd5f5a8b9a8a561cbf97922a2230c65583473c89e2b4adb1141ce926b58",
+   "entries": [
+    "R4 x3"
+   ]
+  },
+  "referees/BLIND-X-1.md": {
+   "original_sha256": "fbce122e084c0619216da85050c973855e3ebf6c2cf49dfbe7d0d525da9a2353",
+   "patched_sha256": "06ce8b760ccfb49495e7d52492e84dde6c4814977ef26cf97c2fa251a4eaf9a9",
+   "entries": [
+    "R4 x3",
+    "R9 x2"
+   ]
+  },
+  "referees/REFEREE-ICF-1.md": {
+   "original_sha256": "8e85930df9e5bcd52577638eaaa31e43a61ee5e98a5154af3d9856a15d07a13a",
+   "patched_sha256": "ce82a554386c9f81c3aa630f6f6ecc8278535be53556c7f5f2e7b7ac6cec3fcb",
+   "entries": [
+    "R4 x2",
+    "R8 x2"
+   ]
+  },
+  "referees/BLIND-ICF-1.md": {
+   "original_sha256": "2bee260dbd2f43e103b4c04371a58ca6f0042c75c7756edfc378f2a9cd272965",
+   "patched_sha256": "ea6da9cb516391a85702ad5671ce371ba0981dc5d90fc241cdf004b25daa23e6",
+   "entries": [
+    "R4 x3"
+   ]
+  },
+  "referees/REFEREE-ISUB1.md": {
+   "original_sha256": "b1d7453d2dc12822c35b64b89745b5cab605d7ca87f3250903e2c84fcdf7acd1",
+   "patched_sha256": "ae6ddfa86052c9d6d8476e936cd37f1844085ec04b91acfd7e99b94200af14ab",
+   "entries": [
+    "R4 x1"
+   ]
+  },
+  "referees/REFEREE-ISLB1.md": {
+   "original_sha256": "2f3f32d2846ab3b05fed8322c67d506e3f293952edfc7cc77b4146fc5fb72613",
+   "patched_sha256": "3a5829cc2e2f1952535991c60ef7cb3a89fa46619413c8f4ab3f4037c9ee4487",
+   "entries": [
+    "R4 x1",
+    "R9 x1"
+   ]
+  },
+  "lean/ChanX.lean": {
+   "original_sha256": "7f14e8dde76893f880684f012e92caae6aca6ffec20ba2fbe1573b9f44ddb4aa",
+   "patched_sha256": "855f7178ed6282297283df4205774ad055202d008c4da416f0fa889f4df75f76",
+   "entries": [
+    "R4 x1"
+   ]
+  },
+  "lean/IcfA2.lean": {
+   "original_sha256": "ef0279ac1479ac14cfa5962c22afdb7a22b2a23a8bac9b9241a5024aa97a26be",
+   "patched_sha256": "3280ef7b8a625c9bd30842db5b92f80a3d4a51d65e711fd0a12af5d0734633f0",
+   "entries": [
+    "R4 x1"
+   ]
+  }
+ }
+}

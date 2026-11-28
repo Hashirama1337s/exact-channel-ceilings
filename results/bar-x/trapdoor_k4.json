@@ -1,0 +1,11 @@
+{
+ "spec": "trapdoor",
+ "k": 4,
+ "dig": 600,
+ "status": "ERROR: ZeroDivisionError: singular matrix in solve()",
+ "certified_exact": false,
+ "log": [
+  "[trapdoor k=4] float U = 0.576155706703; pairs 64, support 38, candidate tight 38, unvisited contexts 0",
+  "   ERROR ZeroDivisionError('singular matrix in solve()')"
+ ]
+}

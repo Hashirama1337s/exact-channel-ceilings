@@ -1,0 +1,14 @@
+at the lane's order-3 point: g1 = 0.099943159  g2 = 9.163e-392  g3 = 1.1454e-392  g4 = -2.8634e-393  detJ = 2.1111e-388
+E1 degrees (a, c): 10 5  E2 degrees: 19 10
+factors of E1: 2 vanishing at the point: 1 | factors of E2: 6 vanishing: 1
+vanishing factors: degrees (a,c) (6, 5) (7, 4)
+resultant eliminating c: degree 57, factors (degree, multiplicity): [(1, 11), (1, 21), (25, 1)]   t = 1.3 s
+  factor vanishing at a_3: degree 25, irreducible over Q (sympy): True
+  coefficients high to low: [36, -192, 1128, -6024, 24848, -82632, 231768, -548312, 1091747, -1852408, 2722588, -3488864, 4142058, -4773584, 5067540, -4893656, 4423259, -3624128, 2746112, -2035712, 1328128, -702464, 352256, -172544, 57344, -8192]
+resultant eliminating a: degree 54, factors (degree, multiplicity): [(1, 12), (1, 17), (25, 1)]   t = 1.4 s
+  factor vanishing at c_3: degree 25, irreducible over Q (sympy): True
+  coefficients high to low: [1647, 13482, -33165, -298728, 977100, 1875960, -16356468, 27054256, 53154034, -332193500, 795030978, -1310336384, 1744371076, -1949008600, 1792326644, -1321050000, 768052047, -349345014, 123501923, -33629848, 6953336, -1067504, 117480, -8736, 392, -8]
+MATCH a: lane degree-25 polynomial == mine (up to sign): True
+MATCH c: lane T_011 polynomial at 1 - x == mine (up to sign): True
+seconds 1.4608404636383057
+memcap: exit 0, peak 0.06 GB of 8.00 GB cap

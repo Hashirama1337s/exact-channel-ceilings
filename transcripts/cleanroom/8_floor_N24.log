@@ -1,0 +1,24 @@
+$ python ising/cert_ising_lb.py ../floors/m10a.txt 24
+  leaf 1/256  6.1s
+  leaf 2/256  9.4s
+  leaf 4/256  15.5s
+  leaf 8/256  26.9s
+  leaf 16/256  48.7s
+  leaf 32/256  93.8s
+  leaf 64/256  180.8s
+  leaf 128/256  349.1s
+  leaf 256/256  684.5s
+channel: binary Ising (y = x if x = previous x, else fair coin)
+input sha256 = 6368574420b047f4276131d63869d077e480c69718061b94ac8d1f8b080a525f
+kernel cert_backward2.py sha256 = a7a0ae2477ec8807eebdd6e579a65878796b3eee9e64616d1f19fb0058cd87dd
+rows ising_rows.py sha256 = 524d3ae519eaacc9a2780bc7c55550572254b6a4bf8e5efcb7137093293260ca
+input K=10 hidden states M=1024 N=24 nb=16  (proven log2 routine: LAMBDA = 3.8671e-15 = 2^-47.88)
+Pr(X_t != X_{t-1}) exact ~ 0.3022085326508758
+a-priori: smallest positive float coefficient 5.750000e-04, amin^N/2 = 8.531e-79 > 2^-1000
+observed (diagnostic): min positive beta-tilde = 1.161e-44  max beta-tilde = 0.00026188957519660287
+L_N computed (exact combination of float entropies) = 0.5443113272686847 (rounded down)
+rigorous error bound E = 7.227e-13
+CERTIFIED LOWER ENDPOINT: 0.54431132726796
+time pi 1.0s total 686.5s
+memcap: exit 0, peak 6.21 GB of 8.00 GB cap
+exit code: 0

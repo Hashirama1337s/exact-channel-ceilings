@@ -1,0 +1,25 @@
+{
+ "verdict": "FAILED",
+ "items": {
+  "C1": "PASS",
+  "C2": "PASS",
+  "C3": "PASS",
+  "C4": "PASS",
+  "P1": "FAIL",
+  "P2": "FAIL",
+  "P3": "FAIL",
+  "N3": "FAIL",
+  "N4": "FAIL"
+ },
+ "notes": {
+  "C1": "regression: Ising order 3 through xexact2 = the degree-25 polynomial",
+  "C2": "regression: trapdoor order 2: 2^16 a^13 = 3^3 5^5 (1-a)^5",
+  "C3": "toy through the gauge-fixed path: x^2 + x - 1",
+  "C4": "trapdoor order 3: value 0.57863855025969 against the float 0.578638550260, support 20 (20 expected)",
+  "P1": "trapdoor order 3: exact certificate, field degree None in [7, 64]",
+  "P2": "trapdoor order 3: Q(a) = K (deg a None)",
+  "P3": "trapdoor: field degree grows from order 2 (13) to order 3",
+  "N3": "fake tight trips break the identities: {'ising_k3_faketight': False, 'trapdoor_k2_faketight': False, 'trapdoor_k3_faketight': None}",
+  "N4": "tampered table refused by (P) or (I): {'trapdoor_k2_tamperT': True, 'trapdoor_k3_tamperT': False}"
+ }
+}

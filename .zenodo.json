@@ -1,0 +1,34 @@
+{
+  "upload_type": "software",
+  "title": "Exact ceilings for channels with memory: dual-bound ceilings from algebraic numbers, the Ising plateau and a certified Ising window",
+  "creators": [
+    {
+      "name": "Moki & Julio"
+    }
+  ],
+  "description": "<p><b>In plain words.</b> How many bits per use can you send through a channel that remembers your last symbol? For channels with memory the usual proven ceilings appear in the literature mostly as decimals from an optimiser (a few low-order ones have published closed expressions). We give a proof draft that, for five classic channels at rational noise levels (input-driven channels, and the trapdoor channel through its collapsed chain), 2 to the minus each ceiling is an exact algebraic number at each fixed order, and we write many of them down: for the Ising channel 3a = 2, 16a<sup>7</sup> = 27(1-a)<sup>3</sup> and a degree-25 polynomial; for the trapdoor channel 2<sup>16</sup>a<sup>13</sup> = 3<sup>3</sup>5<sup>5</sup>(1-a)<sup>5</sup> and a degree-44 field; for the dicode erasure channel at erasure 1/2 exactly (1/4) log2 7 (here a = 2<sup>-ceiling</sup>). Every exact row ships with a certificate that a separate checker replays in seconds.</p><p><b>Main results.</b> (1) A theorem draft: for these channels with rational noise levels, 2<sup>-U<sub>k</sub></sup> is algebraic at every order k (scope: input-driven channels and the trapdoor collapsed chain; internal referee: correct with fixes; not peer reviewed). (2) A certified window for the Ising channel capacity without feedback: 0.544311327267 &le; C &le; 0.544571151943. (3) The Ising plateau: the order-4 ceiling equals the order-3 ceiling exactly, with the mechanism checked in exact arithmetic; it is the only plateau we found. (4) A closed form for the order-1 dicode erasure ceiling curve that arXiv:1911.02113 (Fig. 5) plots numerically, verified under seal at four erasure rates not used to derive it.</p><p><b>Checks.</b> Seven pre-registered (sealed) tests are listed with their verdicts, failures included (3 HOLD, 2 FAILED, 2 VOID), plus one correction filed in the open. Independent internal blind replications and hostile referee rounds; in a fresh copy the checker replays every certificate, three cells were rebuilt from nothing, and the Ising floor, the Ising ceiling and the figures were reproduced.</p><p><b>Not claimed.</b> The capacity of any channel; a closed form for the Ising capacity; tightness of the ceilings; a proof of the dicode formula or of the counting law (both labelled as such); priority (our dated search found no earlier statement, which is a floor, not proof of absence).</p><p><b>Open doors.</b> What sets the degree of each exact ceiling (1, 7, 25; 1, 13, 44) is not derived. The Ising plateau at orders 3 and 4 is the one we found; where else a longer memory buys nothing is untested. The counting law at erasure rate 1/2 has only been tested where it could confirm. The dicode order-1 formula has no written proof and the order-2 curve has no formula. Whether the all-ones loop stays tied at every order, which would give the Ising capacity as a limit of one table entry, is unproved.</p><p>Prepared with AI assistance; what was checked, and by what, is stated above.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0",
+  "language": "eng",
+  "keywords": [
+    "channel capacity",
+    "channels with memory",
+    "Ising channel",
+    "trapdoor channel",
+    "dicode erasure channel",
+    "run-length limited constraint",
+    "duality upper bound",
+    "algebraic numbers",
+    "computer-assisted proof",
+    "information theory"
+  ],
+  "related_identifiers": [
+    {"relation": "isSupplementedBy", "identifier": "https://github.com/Hashirama1337s/exact-channel-ceilings", "scheme": "url"},
+    {"relation": "references", "identifier": "arXiv:1911.02113", "scheme": "arxiv"},
+    {"relation": "references", "identifier": "arXiv:1609.00189", "scheme": "arxiv"},
+    {"relation": "references", "identifier": "10.1109/TIT.2016.2645560", "scheme": "doi"},
+    {"relation": "references", "identifier": "10.5281/zenodo.24472620", "scheme": "doi"},
+    {"relation": "references", "identifier": "10.5281/zenodo.24443961", "scheme": "doi"}
+  ]
+}
