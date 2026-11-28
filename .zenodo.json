@@ -6,10 +6,10 @@
       "name": "Moki & Julio"
     }
   ],
-  "description": "<p><b>In plain words.</b> How many bits per use can you send through a channel that remembers your last symbol? For channels with memory the usual proven ceilings appear in the literature mostly as decimals from an optimiser (a few low-order ones have published closed expressions). We give a proof draft that, for five classic channels at rational noise levels (input-driven channels, and the trapdoor channel through its collapsed chain), 2 to the minus each ceiling is an exact algebraic number at each fixed order, and we write many of them down: for the Ising channel 3a = 2, 16a<sup>7</sup> = 27(1-a)<sup>3</sup> and a degree-25 polynomial; for the trapdoor channel 2<sup>16</sup>a<sup>13</sup> = 3<sup>3</sup>5<sup>5</sup>(1-a)<sup>5</sup> and a degree-44 field; for the dicode erasure channel at erasure 1/2 exactly (1/4) log2 7 (here a = 2<sup>-ceiling</sup>). Every exact row ships with a certificate that a separate checker replays in seconds.</p><p><b>Main results.</b> (1) A theorem draft: for these channels with rational noise levels, 2<sup>-U<sub>k</sub></sup> is algebraic at every order k (scope: input-driven channels and the trapdoor collapsed chain; internal referee: correct with fixes; not peer reviewed). (2) A certified window for the Ising channel capacity without feedback: 0.544311327267 &le; C &le; 0.544571151943. (3) The Ising plateau: the order-4 ceiling equals the order-3 ceiling exactly, with the mechanism checked in exact arithmetic; it is the only plateau we found. (4) A closed form for the order-1 dicode erasure ceiling curve that arXiv:1911.02113 (Fig. 5) plots numerically, verified under seal at four erasure rates not used to derive it.</p><p><b>Checks.</b> Seven pre-registered (sealed) tests are listed with their verdicts, failures included (3 HOLD, 2 FAILED, 2 VOID), plus one correction filed in the open. Independent internal blind replications and hostile referee rounds; in a fresh copy the checker replays every certificate, three cells were rebuilt from nothing, and the Ising floor, the Ising ceiling and the figures were reproduced.</p><p><b>Not claimed.</b> The capacity of any channel; a closed form for the Ising capacity; tightness of the ceilings; a proof of the dicode formula or of the counting law (both labelled as such); priority (our dated search found no earlier statement, which is a floor, not proof of absence).</p><p><b>Open doors.</b> What sets the degree of each exact ceiling (1, 7, 25; 1, 13, 44) is not derived. The Ising plateau at orders 3 and 4 is the one we found; where else a longer memory buys nothing is untested. The counting law at erasure rate 1/2 has only been tested where it could confirm. The dicode order-1 formula has no written proof and the order-2 curve has no formula. Whether the all-ones loop stays tied at every order, which would give the Ising capacity as a limit of one table entry, is unproved.</p><p>Prepared with AI assistance; what was checked, and by what, is stated above.</p>",
+  "description": "<p><b>In plain words.</b> How many bits per use can you send through a channel that remembers your last symbol? For channels with memory the usual proven ceilings appear in the literature mostly as decimals from an optimiser (a few low-order ones have published closed expressions). We give a proof draft that, for five classic channels at rational noise levels (input-driven channels, and the trapdoor channel through its collapsed chain), 2 to the minus each ceiling is an exact algebraic number at each fixed order, and we write many of them down: for the Ising channel 3a = 2, 16a<sup>7</sup> = 27(1-a)<sup>3</sup> and a degree-25 polynomial; for the trapdoor channel 2<sup>16</sup>a<sup>13</sup> = 3<sup>3</sup>5<sup>5</sup>(1-a)<sup>5</sup> and a degree-44 field; for the dicode erasure channel at erasure 1/2 exactly (1/4) log2 7 (here a = 2<sup>-ceiling</sup>). Every exact row ships with a certificate that a separate checker replays in seconds.</p><p><b>Main results.</b> (1) A theorem draft: for these channels with rational noise levels, 2<sup>-U<sub>k</sub></sup> is algebraic at every order k (scope: input-driven channels and the trapdoor collapsed chain; internal referee: correct with fixes; not peer reviewed). (2) A certified window for the Ising channel capacity without feedback: 0.544311327267 &le; C &le; 0.544571151943. (3) The Ising plateau: the order-4 ceiling equals the order-3 ceiling exactly, with the mechanism checked in exact arithmetic; it is the only plateau we found. (4) A closed form for the order-1 dicode erasure ceiling curve that arXiv:1911.02113 (Fig. 5) plots numerically, verified under seal at four erasure rates not used to derive it.</p><p><b>Checks.</b> Seven pre-registered (sealed) tests are listed with their verdicts, failures included (3 HOLD, 2 FAILED, 2 VOID), plus one correction filed in the open. Independent internal blind replications and hostile referee rounds; in a fresh copy the checker replays every certificate, three cells were rebuilt from nothing, and the Ising floor, the Ising ceiling and the figures were reproduced.</p><p><b>Not claimed.</b> The capacity of any channel; a closed form for the Ising capacity; tightness of the ceilings; a proof of the dicode formula or of the counting law (both labelled as such); priority (our dated search found no earlier statement, which is a floor, not proof of absence).</p><p><b>Open doors.</b> What sets the degree of each exact ceiling (1, 7, 25; 1, 13, 44) is not derived. The Ising plateau at orders 3 and 4 is the one we found; where else a longer memory buys nothing is untested. The counting law at erasure rate 1/2 has only been tested where it could confirm. The dicode order-1 formula has no written proof and the order-2 curve has no formula. Whether the all-ones loop stays tied at every order, which would give the Ising capacity as a limit of one table entry, is unproved.</p><p><b>Added prior art (28 November 2026).</b> Theorem A has close relatives that version 1 did not cite. (i) The undiscounted value of a finite zero-sum stochastic game with rational data is algebraic (Bewley and Kohlberg, 1976, not opened; as cited in Asadi and Chatterjee, arXiv:2609.11583, Sec. 1). Their technique is semi-algebraic (arXiv:1904.05151, Sec. 3), close to the Tarski-Seidenberg step of our proof. For data in the algebraic numbers, see Avrachenkov, Ejov, Filar, Moghaddam, arXiv:1712.05498. (ii) Entropy games (Asarin, Cervelle, Degorre, Dima, Horn, Kozyakin, arXiv:1506.04885) can be cast as stochastic mean-payoff games in which some action spaces are simplices and payments are relative entropies (Akian, Gaubert, Grand-Clement, Guillaud, arXiv:1904.05151). With integer weights, the value of an entropy game is an algebraic number, the Perron root of an integer matrix fixed by the optimal policies; the mean-payoff form has its logarithm as value (arXiv:1904.05151, Secs. 3 and 6). (iii) Baier, Chatterjee, Meggendorfer and Piribauer (arXiv:2307.06611) show that, with a rational base of exponentiation and rational inputs, all numbers produced by the exponentiation are algebraic, which reduces their problem to the existential theory of the reals; this is the analogue of our substitution a = 2<sup>-U</sup>. (iv) For the input-constrained channels at zero noise (for example the no-two-ones channel at eps = 0), our ceilings at sufficient order reduce, by our own remark, to the capacity of a constrained system, the logarithm of a (weak) Perron number (Lind 1984; see arXiv:2608.28332 and arXiv:1402.2008). As far as we can see, none of these covers the ceilings here. Those results assume finitely many actions, or a distribution that each state may choose freely, whereas one row of our test table is shared by every state with the same recent outputs. But the problems are of the same kind, and what is new in Theorem A is the statement for order-k dual ceilings of channels with memory (and the exact certificates for the rows), not the method. For the degree question (see the README), the frame is the maximum-likelihood degree of algebraic statistics (Catanese, Hosten, Khetan, Sturmfels, arXiv:math/0406533; for monomial models, Amendola et al., arXiv:1703.02251) and the algebraic degree of optimisation (Nie, Ranestad, Sturmfels, arXiv:math/0611562). Our search was extended to this vocabulary on 28 November 2026 (arXiv, Zenodo, OpenAlex citers); it remains a floor, not a proof of absence.</p><p>Prepared with AI assistance; what was checked, and by what, is stated above.</p>",
   "access_right": "open",
   "license": "cc-by-4.0",
-  "version": "1.0",
+  "version": "1.0.1",
   "language": "eng",
   "keywords": [
     "channel capacity",
@@ -24,11 +24,55 @@
     "information theory"
   ],
   "related_identifiers": [
-    {"relation": "isSupplementedBy", "identifier": "https://github.com/Hashirama1337s/exact-channel-ceilings", "scheme": "url"},
-    {"relation": "references", "identifier": "arXiv:1911.02113", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:1609.00189", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "10.1109/TIT.2016.2645560", "scheme": "doi"},
-    {"relation": "references", "identifier": "10.5281/zenodo.24472620", "scheme": "doi"},
-    {"relation": "references", "identifier": "10.5281/zenodo.24443961", "scheme": "doi"}
+    {
+      "relation": "isSupplementedBy",
+      "identifier": "https://github.com/Hashirama1337s/exact-channel-ceilings",
+      "scheme": "url"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:1911.02113",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:1609.00189",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "10.1109/TIT.2016.2645560",
+      "scheme": "doi"
+    },
+    {
+      "relation": "references",
+      "identifier": "10.5281/zenodo.24472620",
+      "scheme": "doi"
+    },
+    {
+      "relation": "references",
+      "identifier": "10.5281/zenodo.24443961",
+      "scheme": "doi"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:1904.05151",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:2609.11583",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:1506.04885",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:2307.06611",
+      "scheme": "arxiv"
+    }
   ]
 }
