@@ -1,0 +1,36 @@
+{
+ "f": [
+  1,
+  1,
+  -1,
+  -2
+ ],
+ "targets": {
+  "m": 3,
+  "n": -3,
+  "n-m": -1
+ },
+ "vectors": 8,
+ "leaves": [
+  {
+   "k": [
+    -2,
+    -1,
+    1,
+    1
+   ],
+   "kind": "GENERIC",
+   "info": "positions p_1.. = (1)m+(0)n, (0)m+(1)n"
+  },
+  {
+   "k": [
+    -1,
+    -1,
+    1,
+    2
+   ],
+   "kind": "GENERIC",
+   "info": "positions p_1.. = (1)m+(0)n, (0)m+(1)n"
+  }
+ ]
+}

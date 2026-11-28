@@ -1,0 +1,7 @@
+(A) NMAX=120: tested {'P': 7080, 'M': 7080, 'G+': 4384, 'G-': 4384}; reducible {'P': [], 'M': [], 'G+': [], 'G-': []}; sec=61.8
+    n = 2m cases (m, n, P irreducible, M irreducible), first 12: [(1, 2, True, True), (2, 4, True, True), (3, 6, True, True), (4, 8, True, True), (5, 10, True, True), (6, 12, True, True), (7, 14, True, True), (8, 16, True, True), (9, 18, True, True), (10, 20, True, True), (11, 22, True, True), (12, 24, True, True)]
+    n = 2m: P reducible for m in [] ; M reducible for m in []
+(B) NB=17: 118 polynomials; each must have exactly 2 solutions k with k_N > 0 (f or -f*, up to sign) and no other: violations []; sec=12.1
+(C) teeth x^8+x^7+x-1: solutions 4, not +-f/+-f*: [{0: -1, 8: 1, 2: 1, 4: 1}, {0: -1, 8: 1, 4: -1, 6: -1}]; factorisation (1, [(x^2 + 1, 1), (x^3 + x^2 + (-1), 1), (x^3 + (-1)*x + 1, 1)])
+DONE
+memcap: exit 0, peak 0.02 GB of 8.00 GB cap

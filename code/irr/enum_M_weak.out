@@ -1,0 +1,9 @@
+mode: n != 2m; cuts: weak (control)
+f = 1 x^(m+n) + 1 x^n + -1 x^m + -2;  0 < m < n (real exponents)
+targets: N: -2, m: 3, n: -3, n-m: -1
+coefficient vectors k (constant term first, leading term last, leading > 0): 8
+  LEAF k=(-2, -1, 1, 1): GENERIC: positions p_1.. = (1)m+(0)n, (0)m+(1)n
+  LEAF k=(-1, -1, 1, 2): GENERIC: positions p_1.. = (1)m+(0)n, (0)m+(1)n
+search nodes 34, branches cut 8, leaves listed 2, sec 0.0
+DONE
+memcap: exit 0, peak 0.01 GB of 8.00 GB cap

@@ -3,7 +3,7 @@ message: "If you use this work, please cite it as below."
 title: "Exact ceilings for channels with memory"
 authors:
   - name: "Moki & Julio"
-version: "1.0.1"
+version: "1.1"
 doi: "10.5281/zenodo.24619820"
 license: CC-BY-4.0
 keywords:
@@ -22,9 +22,13 @@ abstract: >-
   with erasures or flips, which are input-driven, and the trapdoor channel through its collapsed chain), the best
   order-k duality ceilings on the capacity are minus base-2 logarithms of exact algebraic numbers. This release gives a proof draft of that
   fact (refereed internally, not peer reviewed),
-  twenty exact ceilings with certificates that a standalone checker replays, a certified window
+  twenty-nine exact ceilings with certificates that a standalone checker replays, a certified window
   0.544311327267 <= C <= 0.544571151943 for the capacity of the Ising channel, one exact plateau (the order-3
   and order-4 Ising ceilings are the same number of degree 25) with its mechanism, and a closed form for the
-  order-1 ceiling curve of the dicode erasure channel, verified at five exactly certified points. Sealed
-  (pre-registered) tests, including two FAILED and two VOID, referee reports, certificates and transcripts are
-  included. Code is MIT-licensed (LICENSE-CODE). Prepared with AI assistance.
+  order-1 ceiling curve of the dicode erasure channel, verified at five exactly certified points in version 1.0 and derived in version 1.1. Sealed
+  (pre-registered) tests, including three FAILED and two VOID, referee reports, certificates and transcripts are
+  included. Version 1.1 adds a degree rule (field degree = size of the optimum's Galois orbit among the solutions
+  of the tie system; one sealed prediction, degree 80) and a degree theorem for the dicode erasure channel at
+  order 1 (degree 2 max(p, q-p)/gcd(q, 2) at erasure rate p/q; computer-assisted, refereed twice internally, key step
+  reproduced by three independent methods).
+  Code is MIT-licensed (LICENSE-CODE). Prepared with AI assistance.

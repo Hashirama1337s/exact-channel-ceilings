@@ -1,0 +1,12 @@
+{
+ "format": "d-uni-1",
+ "spec": "toy1",
+ "k": 0,
+ "status": "OK",
+ "count": 2,
+ "orbit_degrees_Q": [
+  1,
+  1
+ ],
+ "instrument_sha256": "b1aa7622c38ef1efe99cd70b0eea2b8f2638d647143605c50ec8025d4d66ee9f"
+}

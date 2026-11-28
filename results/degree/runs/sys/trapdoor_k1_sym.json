@@ -1,0 +1,77 @@
+{
+ "format": "d-system-2",
+ "spec": "trapdoor",
+ "k": 1,
+ "pairs": [
+  "00>0",
+  "00>1",
+  "01>0",
+  "01>1",
+  "10>0",
+  "10>1",
+  "11>0",
+  "11>1"
+ ],
+ "J": 2,
+ "n_kernel": 1,
+ "n_pairs": 8,
+ "pruned_pairs": [],
+ "sym_requested": true,
+ "symmetry": {
+  "output_permutation": [
+   1,
+   0
+  ]
+ },
+ "n_T_entries": 4,
+ "n_contexts": 2,
+ "n_forms": 3,
+ "forms": [
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   3,
+   1
+  ]
+ ],
+ "mass_form": [
+  6,
+  2
+ ],
+ "mass_den": 1,
+ "equations": [
+  {
+   "E": {
+    "0": 1,
+    "1": -1
+   },
+   "rhs": "4/1",
+   "s": 0
+  }
+ ],
+ "a_equation": {
+  "E": {
+   "1": 1,
+   "2": -1
+  },
+  "rhs": "1/4",
+  "s": 1
+ },
+ "g": 1,
+ "exponent_lattice_index": 1,
+ "max_abs_exponent": 1,
+ "eq_degrees": [
+  1
+ ],
+ "primes": [
+  2
+ ],
+ "model_pairs": 8,
+ "model_states": 4
+}

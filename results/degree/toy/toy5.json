@@ -1,0 +1,2 @@
+{"format":"d-system-2","spec":"toy5","k":0,"J":3,"forms":[[1,0,0],[0,1,0],[0,0,1]],"mass_form":[1,1,1],"mass_den":1,
+ "equations":[{"E":{"0":1,"1":-1},"rhs":"2/1","s":0}]}

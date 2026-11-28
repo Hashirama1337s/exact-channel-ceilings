@@ -87,6 +87,11 @@ FORMS = {   # cell -> (text, claimed polynomial low to high)
 }
 SEALED3 = "results/x3/"
 BUILT = "results/release-built/"
+D1RES = "results/degree/runs/dec/"
+D2RES = "results/degree/runs2/"
+REFRES = "results/referee-posthoc/"
+CERTDIR = {SEALED3: "certificates/", BUILT: "certificates/release-built/", D1RES: "certificates/", D2RES: "certificates/", REFRES: "certificates/referee-posthoc/"}
+SRC = {SEALED3: "sealed run", BUILT: "release-built (POST HOC)", D1RES: "sealed run, version 1.1", D2RES: "run under a sealed amendment, version 1.1", REFRES: "referee seat, POST HOC, version 1.1"}
 ROWS = [  # channel, parameter, k, cell, where, status
     ("Ising", "p = 1/2", 1, "ising_k1", SEALED3, "CERTIFIED (bar FAILED; item C0 held)"),
     ("Ising", "p = 1/2", 2, "ising_k2", SEALED3, "CERTIFIED (bar FAILED; item C1 held)"),
@@ -108,6 +113,15 @@ ROWS = [  # channel, parameter, k, cell, where, status
     ("no-two-ones flip", "p = 1/4", 1, "rllbsc_1-4_k1", BUILT, "CERTIFIED (bar VOID)"),
     ("no-two-ones flip", "p = 1/4", 2, "rllbsc_1-4_k2", SEALED3, "POST HOC-now-sealed (item R3 held; bar FAILED)"),
     ("no-two-ones flip", "p = 1/5", 1, "rllbsc_1-5_k1", BUILT, "CERTIFIED (bar VOID; descriptive cell)"),
+    ("no-two-ones flip", "p = 1/5", 2, "rllbsc_1-5_k2_a1", D2RES, "CERTIFIED (HOLD under amendment; INCONCLUSIVE as sealed)"),
+    ("dicode erasure", "eps = 3/11", 1, "dec_3-11_k1", D1RES, "CERTIFIED (bar FAILED; item P3 held)"),
+    ("dicode erasure", "eps = 4/9", 1, "dec_4-9_k1", D1RES, "CERTIFIED (bar FAILED; item P3 held)"),
+    ("dicode erasure", "eps = 7/12", 1, "dec_7-12_k1", D1RES, "CERTIFIED (bar FAILED; item P3 held)"),
+    ("dicode erasure", "eps = 2/5", 1, "dec_2-5_k1", D1RES, "CERTIFIED (bar FAILED; item P3 held)"),
+    ("dicode erasure", "eps = 2/7", 1, "dec_2-7_k1", D1RES, "CERTIFIED (bar FAILED; item P3 held)"),
+    ("dicode erasure", "eps = 5/6", 1, "dec_5-6_k1", D1RES, "CERTIFIED (bar FAILED; item P3 held)"),
+    ("dicode erasure", "eps = 3/13", 1, "dec_3-13_k1", REFRES, "POST HOC (referee seat, unsealed)"),
+    ("dicode erasure", "eps = 5/9", 1, "dec_5-9_k1", REFRES, "POST HOC (referee seat, unsealed)"),
 ]
 
 
@@ -127,6 +141,9 @@ def table():
             ncheck += 1
             if not d.get("a_minpoly_degree") and old.get("a_minpoly_degree"):
                 mp = old                        # the sealed run of the older builder stored it; the rebuild did not
+        if ch == "dicode erasure" and k == 1:        # the degree theorem of version 1.1: 2 max(p, q-p) / gcd(q, 2)
+            pe, qe = [int(v) for v in d["spec"].split(":")[1].split("/")]
+            assert d["field_degree"] == 2 * max(pe, qe - pe) // (2 if qe % 2 == 0 else 1), cell
         degK, M, dega = d["field_degree"], d["exponent_M"], mp.get("a_minpoly_degree")
         if dega:
             assert len(mp["a_minpoly_low_to_high"]) == dega + 1, cell
@@ -139,12 +156,12 @@ def table():
         else:
             text = "$`a^{%d}`$ lies in a field of degree %d" % (M, degK)
         deg = "field %d" % degK + ("; a %d" % dega if dega else "")
-        cert = ("certificates/" if where == SEALED3 else "certificates/release-built/") + cell + "_cert.json"
+        cert = CERTDIR[where] + cell + "_cert.json"
         if os.path.exists(os.path.join(ROOT, cert + ".gz")):      # the shipped name, also after the reader has unpacked it
             cert += ".gz"
         else:
             assert os.path.exists(os.path.join(ROOT, cert)), cert
-        src = "sealed run" if where == SEALED3 else "release-built (POST HOC)"
+        src = SRC[where]
         out.append("| %s | %s | %d | %s | %s | %s | %s | `%s` (%s) |" % (ch, par, k, up(d["U"]), text, deg, status, cert, src))
     # plateau: Ising orders 3 and 4 are the same algebraic number
     a3, a4 = J(BUILT + "ising_k3.json"), J(BUILT + "ising_k4.json")

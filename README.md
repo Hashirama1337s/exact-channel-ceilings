@@ -2,7 +2,7 @@
 
 **For five classic channels with memory, at rational noise levels, each standard computed ceiling on capacity is minus the base-2 logarithm of an exact algebraic number (input-driven channels, and the trapdoor channel through its collapsed chain). We give a proof draft saying why, the exact numbers with certificates anyone can re-check, a certified window for the Ising channel, and the one place where a longer memory buys exactly nothing**
 
-Moki & Julio (AI-assisted) · 2026 · version 1.0.1 (1.0.1 adds prior-art credit only; no number, certificate or proof changed) · DOI [10.5281/zenodo.24619820](https://doi.org/10.5281/zenodo.24619820) · code MIT, everything else CC BY 4.0 (LICENSE-CODE, LICENSE)
+Moki & Julio (AI-assisted) · 2026 · version 1.1 (1.1 adds the degree rule, a degree theorem for the dicode erasure channel and nine more certified cells; no earlier number changed. 1.0.1 added prior-art credit only) · DOI [10.5281/zenodo.24619820](https://doi.org/10.5281/zenodo.24619820) · code MIT, everything else CC BY 4.0 (LICENSE-CODE, LICENSE)
 
 [![DOI 10.5281/zenodo.24619820](brand/doi.svg)](https://doi.org/10.5281/zenodo.24619820) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
@@ -17,7 +17,7 @@ A standard way to get a ceiling is a prediction table. The table guesses each ou
 This package contains four things.
 
 1. **A theorem draft (Theorem A).** For the channels below (input-driven channels, and the trapdoor channel through its collapsed chain), with rational noise levels, $`2^{-U_k}`$ is an algebraic number at every order k. The draft was checked by one hostile referee seat of our own (verdict: correct with fixes, and the fixes are applied here). It is not peer reviewed.
-2. **Twenty exact ceilings** for five channel families (Ising, trapdoor, dicode erasure, and the no-two-ones channel with erasures or with flips), each with a certificate: a file holding the number field, the best table, the sender's best input law and the tied round trips. A separate checker of about 430 lines, which shares no code with the program that found them, re-adds every certificate from the channel's definition.
+2. **Twenty-nine exact ceilings** (twenty in version 1.0, nine added in 1.1) for five channel families (Ising, trapdoor, dicode erasure, and the no-two-ones channel with erasures or with flips), each with a certificate: a file holding the number field, the best table, the sender's best input law and the tied round trips. A separate checker of about 430 lines, which shares no code with the program that found them, re-adds every certificate from the channel's definition.
 3. **A certified window for the Ising channel**, whose capacity is unknown:
 
 <!-- WINDOW:BEGIN -->
@@ -29,6 +29,8 @@ Width 0.0002599 (rounded up). Floor: `transcripts/ising-floor/P1_N24.log`. Ceili
 <!-- WINDOW:END -->
 
 4. **Two structural finds.** For the Ising channel the order-4 ceiling equals the order-3 ceiling exactly (a plateau), and we show the mechanism. For the dicode erasure channel the whole order-1 ceiling curve, already plotted in the literature, has a closed form.
+
+5. **Added in version 1.1: what sets the degrees.** A rule (the degree is the size of the optimum's Galois orbit among the solutions of the tie equations), tested by one sealed prediction (degree 80 predicted, 80 certified), and a degree theorem for the dicode erasure channel at every rational erasure rate. See the two sections added below the dicode closed form.
 
 ![Number line: our certified window for the Ising capacity lies below the lower bound 0.5451 quoted in the literature; the 0.545 axis tick of the plotted bound, a three-decimal label, is shown beside it](figures/ising_window.svg)
 
@@ -70,6 +72,15 @@ $`U_k`$ is the best ceiling an order-k prediction table can give, in bits per ch
 | no-two-ones flip | p = 1/4 | 1 | 0.162774056821 | $`186624y^5 - 1178793y^4 + 51274944y^3 - 148801536y^2 + 2699865856y = 2^{30}`$, $`y = a^8`$ | field 5; a 40 | CERTIFIED (bar VOID) | `certificates/release-built/rllbsc_1-4_k1_cert.json` (release-built (POST HOC)) |
 | no-two-ones flip | p = 1/4 | 2 | 0.161436219987 | $`a^{64}`$ lies in a field of degree 48 | field 48 | POST HOC-now-sealed (item R3 held; bar FAILED) | `certificates/rllbsc_1-4_k2_cert.json.gz` (sealed run) |
 | no-two-ones flip | p = 1/5 | 1 | 0.230625385200 | $`a^{25}`$ lies in a field of degree 13 | field 13 | CERTIFIED (bar VOID; descriptive cell) | `certificates/release-built/rllbsc_1-5_k1_cert.json` (release-built (POST HOC)) |
+| no-two-ones flip | p = 1/5 | 2 | 0.228285681381 | $`a^{125}`$ lies in a field of degree 80 | field 80 | CERTIFIED (HOLD under amendment; INCONCLUSIVE as sealed) | `certificates/rllbsc_1-5_k2_a1_cert.json.gz` (run under a sealed amendment, version 1.1) |
+| dicode erasure | eps = 3/11 | 1 | 0.973677752485 | $`a^{121}`$ lies in a field of degree 16 | field 16 | CERTIFIED (bar FAILED; item P3 held) | `certificates/dec_3-11_k1_cert.json` (sealed run, version 1.1) |
+| dicode erasure | eps = 4/9 | 1 | 0.770540818595 | $`a^{81}`$ lies in a field of degree 10 | field 10 | CERTIFIED (bar FAILED; item P3 held) | `certificates/dec_4-9_k1_cert.json` (sealed run, version 1.1) |
+| dicode erasure | eps = 7/12 | 1 | 0.595776655196 | $`a^{144}`$ lies in a field of degree 7 | field 7 | CERTIFIED (bar FAILED; item P3 held) | `certificates/dec_7-12_k1_cert.json` (sealed run, version 1.1) |
+| dicode erasure | eps = 2/5 | 1 | 0.824412196822 | $`a^{25}`$ lies in a field of degree 6 | field 6; a 150 | CERTIFIED (bar FAILED; item P3 held) | `certificates/dec_2-5_k1_cert.json` (sealed run, version 1.1) |
+| dicode erasure | eps = 2/7 | 1 | 0.958770437180 | $`a^{49}`$ lies in a field of degree 10 | field 10 | CERTIFIED (bar FAILED; item P3 held) | `certificates/dec_2-7_k1_cert.json` (sealed run, version 1.1) |
+| dicode erasure | eps = 5/6 | 1 | 0.252934476713 | $`a^{36}`$ lies in a field of degree 5 | field 5; a 180 | CERTIFIED (bar FAILED; item P3 held) | `certificates/dec_5-6_k1_cert.json` (sealed run, version 1.1) |
+| dicode erasure | eps = 3/13 | 1 | 1.021361321344 | $`a^{169}`$ lies in a field of degree 20 | field 20 | POST HOC (referee seat, unsealed) | `certificates/referee-posthoc/dec_3-13_k1_cert.json` (referee seat, POST HOC, version 1.1) |
+| dicode erasure | eps = 5/9 | 1 | 0.631546292476 | $`a^{81}`$ lies in a field of degree 10 | field 10 | POST HOC (referee seat, unsealed) | `certificates/referee-posthoc/dec_5-9_k1_cert.json` (referee seat, POST HOC, version 1.1) |
 | no-two-ones-no-three-zeros erasure | eps = 1/2 | 1 | 0.396240625181 | $`3a^4 = 1`$ (value matched to 1e-40, item L1) | - | NOT CERTIFIED (bar FAILED on this cell, item L1x) | `certificates/rll12bec_1-2_k1_cert.json` (sealed run; the checker refuses it at P4 only) |
 <!-- TABLE:END -->
 
@@ -81,6 +92,8 @@ Reading the status column:
 - `CERTIFIED (bar VOID)` with no item named: the cell certified inside the sealed run, but the sealed item it belonged to (P1: each of the nine listed new cells gets a full exact certificate) FAILED because other cells did not certify; no sealed item held for this row.
 - `CERTIFIED (bar VOID; descriptive cell)`: reported by the sealed run, but the bar listed this cell as descriptive only; no sealed item scored it.
 - `POST HOC-now-sealed`: the cell was first certified outside any sealed test (so its value had been seen), then re-certified as a sealed item with a replayable certificate.
+- `CERTIFIED (HOLD under amendment)`: the degree-80 cell of version 1.1; INCONCLUSIVE as sealed, certified by a run under an amendment sealed before that run (see "The degree rule").
+- `POST HOC (referee seat, unsealed)`: built and checked by our referee seat outside any sealed test.
 - `NOT CERTIFIED`: see "The counting law" below.
 - Certificate column, `sealed run`: the certificate file written by the sealed run itself. `release-built (POST HOC)`: the sealed run of that cell used an older builder that did not save a replayable certificate, so we rebuilt the certificate for this release with the shipped builder. Those rebuilt files are outside any seal; the script checks that each agrees with the sealed-run value to 50 digits and the checker passes each one.
 
@@ -145,11 +158,45 @@ U_1(\varepsilon) = (1-\varepsilon)\left[\varepsilon \log_2(1 + 4r + 2r^2) - (2\v
 - At eps = 1/2 the root is r = 1 and $`U_1 = \tfrac{1}{4}\log_2 7`$.
 - As eps goes to 0 the root is $`r = 1/\sqrt{2}`$ and the formula gives $`\log_2(1+\sqrt{2})`$, the left end of the published curve.
 
-**Status.** The formula was derived by hand by our referee seat; no written proof is in this package. It was then tested under seal at four erasure rates never used for it (3/7, 1/10, 5/8, 2/9): at each, the exactly certified ceiling equals the formula to 40 digits (the sealed threshold; the measured differences are below 3e-54), and a deliberately wrong variant of the root equation misses by 0.055 to 0.56. So this is a formula verified at five exactly certified points, not a theorem. It is the closed form of the k = 1 curve of arXiv:1911.02113, Fig. 5, not a better bound: that paper's Theorem 9 gives a lower ceiling (0.67851 against 0.70184 at eps = 1/2). We could not open the conference version of that paper or the first author's thesis, which might contain the expression.
+**Status (version 1.0; see the degree theorem below for the derivation added in 1.1).** The formula was derived by hand by our referee seat; no written proof was in version 1.0. It was then tested under seal at four erasure rates never used for it (3/7, 1/10, 5/8, 2/9): at each, the exactly certified ceiling equals the formula to 40 digits (the sealed threshold; the measured differences are below 3e-54), and a deliberately wrong variant of the root equation misses by 0.055 to 0.56. So in version 1.0 this was a formula verified at five exactly certified points, not a theorem; version 1.1 derives it and proves the degree statement below. It is the closed form of the k = 1 curve of arXiv:1911.02113, Fig. 5, not a better bound: that paper's Theorem 9 gives a lower ceiling (0.67851 against 0.70184 at eps = 1/2). We could not open the conference version of that paper or the first author's thesis, which might contain the expression.
 
 ![The order-1 ceiling of the dicode erasure channel as a function of the erasure probability: the closed-form curve passes through five exactly certified points](figures/dec_closed_form.svg)
 
 *Figure 3. The closed form (curve, computed by the figure script from the formula) and the five exactly certified ceilings (points, from the result files).*
+
+## The degree rule (added in version 1.1)
+
+Version 1.0 asked what sets the degree of each exact ceiling (1, 7, 25; 1, 13, 44; 1, 11, 59). Here is a partial answer.
+
+**In plain words.** The tied round trips give a system of polynomial equations for the sender's best input law. Such a system has finitely many solutions, most of them complex numbers that mean nothing for the channel. The symmetries of the rational numbers shuffle the solutions among themselves, and the true optimum is one of them. **The degree of the ceiling's number field is the number of solutions that the optimum can be shuffled to (the size of its Galois orbit).** So the degree is at most the number of solutions, and it equals that number when the shuffling reaches all of them. On the system we count (restricted to bit-flip-symmetric laws where the channel has that symmetry) it does in every cell. On the unrestricted system it does not: the count exceeds the degree in 7 of 17 conclusive cells (14 against 7 for Ising order 2).
+
+- **What is proved (draft).** Field degree is at most the solution count of the tie system, and for channels with a bit-flip symmetry at most the count on the symmetric part (Theorem D1, [proofs/PROOF-D.md](proofs/PROOF-D.md); one internal referee, correct with fixes, see [proofs/CORRECTIONS-D.md](proofs/CORRECTIONS-D.md)). This is the known principle that an optimum's algebraic degree is bounded by a count of complex critical points (the maximum-likelihood degree of Catanese, Hosten, Khetan and Sturmfels; the toric case of Amendola and others, arXiv:1703.02251; Nie, Ranestad and Sturmfels for semidefinite programs), applied to channel ceilings. The principle is theirs.
+- **What is evidence.** Equality of count and degree on the primary (symmetric) tie system. The counts are computed modulo three primes with two engines, which is evidence about the count over the rationals and not a proof. Counting only cells that are independent tests, equality was seen on six cells with more than one unknown (Ising 3, trapdoor 3, dicode 1/2 order 2, no-two-ones erasure orders 2 and 3, no-two-ones flip 1/4 order 2), plus one sealed prediction below. The other cells of the table agree too, but they are forced by a single equation or repeat a field already counted.
+- **One sealed prediction.** For the no-two-ones flip channel at p = 1/5, order 2, which version 1.0 could not certify, the count said 80 before any certificate existed. The certificate then came out with field degree 80, and a blind seat with different software also found 80 and one irreducible polynomial (count modulo two primes; irreducibility inferred from factor patterns modulo five primes; that seat had by accident seen the two trapdoor degrees, not this one). Honest status of that test: INCONCLUSIVE as sealed (the builder ran out of digits), HOLD under an amendment that raised the digits and was sealed before its run, after we had already seen a degree-80 polynomial in an unsealed computation. The sealed alternative count (84) is ruled out.
+- **A practical gain.** Solving the tie system exactly hands over the field directly; the certificate for degree 80 took 519 s with the old recognition step, and the unsealed exact solve took about 5 s.
+- **Not claimed.** That count equals degree in general (a "drop" is possible in principle and the tests allowed for it); anything about Ising order 5 (its count hit the time limit); a degree formula at orders above 1.
+
+Reproduce: `code/degree/` and [code/README.md](code/README.md), section 8. The first sealed test of the rule is scored FAILED because of one badly designed null of ours; see the Scorecard.
+
+## A degree theorem for the dicode erasure channel (added in version 1.1)
+
+For the dicode erasure channel at order 1 the degree question is now answered for every rational erasure rate.
+
+**Theorem (dicode, order 1).** Let the erasure rate be eps = p/q in lowest terms. The best input law has masses in the ratio $`1 : 2r : 2r^2`$ on the windows 000, 001, 010 (and their mirror images), where r is the positive root of the closed form above, the field of the best table is $`\mathbb{Q}(r)`$, and its degree is
+
+```math
+[\mathbb{Q}(r) : \mathbb{Q}] = \frac{2\max(p,\,q-p)}{\gcd(q,2)} .
+```
+
+Writing $`2\varepsilon - 1 = m/n`$ in lowest terms, this is $`n + |m|`$. It rests on: for all integers $`1 \le m < n`$ the polynomials $`x^{n+m} + x^n - 2x^m - 1`$ and $`x^{n+m} + x^n - x^m - 2`$ are irreducible over the rationals.
+
+**Status of the irreducibility and of the degree of $`\mathbb{Q}(r)`$: PROVED (computer-assisted, refereed twice; key step reproduced by three independent methods: an SMT solver, a certified exact-LP enumeration, and brute force to degree 30; Lean covers the no-common-root lemma).** The optimum and the field (first sentence) are a separate proof draft with two internal referees (verdicts: correct; [proofs/PROOF-D.md](proofs/PROOF-D.md), Theorem D2); the irreducibility is [proofs/PROOF-IRR.md](proofs/PROOF-IRR.md) with report [referees/REFEREE-IRR-1.md](referees/REFEREE-IRR-1.md). Nothing here is peer reviewed. This also turns the closed form of the previous section from a formula checked at points into a derived one (the derivation is an exact symbolic computation, `code/degree/proof/dec_sym.py`).
+
+**In plain words, how the proof goes.** If the polynomial split into two pieces, gluing one piece to the mirror image of the other would give a second polynomial with the same "fingerprint" (the same overlaps between coefficients). The fingerprint of a four-term polynomial with coefficients 1, 1, 2, 1 is tiny, and a complete search (460 cases, all exact) shows only the polynomial and its mirror image have it. That forces a piece to be its own mirror image, which is impossible because the polynomial and its mirror image share no root.
+
+**Tested against certificates.** Thirteen certified cells have exactly the predicted degree: 8, 9, 5, 14 (version 1.0), 16, 10, 7, 6, 10, 5 at eps = 3/11, 4/9, 7/12, 2/5, 2/7, 5/6 (sealed, item P3) and 20, 10 at eps = 3/13, 5/9 (built by the referee seat, unsealed), and degree 1 at eps = 1/2. `tools/fill_table.py` asserts the formula on every dicode order-1 row.
+
+**Credit.** The gluing device is Ljunggren's (1960), and classifying polynomials of a fixed small coefficient norm by it is in Filaseta (1999). General theorems already cover parts of these two families: Fried and Schinzel (1972, Theorem 2) for coprime exponents above an astronomically large degree; Filaseta, Ford and Konyagin (2000) and Sawin, Shusterman and Stoll (arXiv:1803.10811, Theorem 1.6, under a condition we did not check) for n large compared with m. The complete classical results (Ljunggren, Mills, Finch and Jones) allow only coefficients 1 and -1. Our dated search (28 November 2026) found no earlier statement of the irreducibility for all m and n or of the degree formula; that is a floor, not a proof of absence.
 
 ## The counting law (a lead, tested only where it could confirm)
 
@@ -161,7 +208,7 @@ At erasure rate 1/2 the order-1 ceilings are $`\tfrac14 \log_2 7`$ for the dicod
 
 Every test was written and hashed before its run and scored afterwards without moving the bar. Failures are kept. The full table, generated from the lab ledger, is [SCORECARD.md](SCORECARD.md).
 
-![Scorecard: three tests held, two failed, two were void](SCORECARD.svg)
+![Scorecard: four tests held (one of them under an amendment), three failed, two were void](SCORECARD.svg)
 
 | test | what it checked | verdict |
 |---|---|---|
@@ -172,6 +219,8 @@ Every test was written and hashed before its run and scored afterwards without m
 | CHAN-X | exact ceilings for four more channels | `VOID` (the builder crashed on trapdoor order 3, so two controls could not run); the cells it did certify are in the table |
 | CHAN-X2 | trapdoor order 3 | `FAILED` (no certificate at the sealed degree cap of 64 with the first recognition method) |
 | X3 | replayable certificates, the dicode closed form, the counting law | `FAILED` on one item (L1x: our own too-strict positivity rule); the other 17 items held |
+| CHAN-D | the degree rule on the certified cells; six fresh dicode cells | `FAILED` on one item (NA: a null of ours that could not change the count); every content item held; two secondary items sealed with expectation FAILED (P2b, P1full) also failed and do not enter the verdict |
+| CHAN-D2 | degree 80 predicted for a cell not yet certified | `HOLD (amended)`: INCONCLUSIVE as sealed (digit cap); HOLD under amendment 1, sealed before its run, after we had seen the degree-80 polynomial post hoc. Its second target (Ising order 5) is INCONCLUSIVE |
 
 `HOLD` all predictions passed · `FAILED` at least one prediction failed (kept, never re-scored) · `VOID` a control could not fire.
 
@@ -191,23 +240,24 @@ Caveats, plainly: this is our reading of the printed statement; our evaluations 
 
 ## How we would attack the next level
 
-**The question: what sets the degree?** The field degrees in the table (1, 7, 25 for Ising; 1, 13, 44 for trapdoor; 1, 11, 59 for no-two-ones erasure) follow no rule we can derive. A band we calibrated on the first few, $`2^k - 1 \le \deg \le n_T\,2^{k+1}`$ with $`n_T`$ the number of free table entries, is consistent with the Ising and trapdoor rows and is not derived.
+**The question now: prove the degree rule, and find more degree formulas.** Version 1.1 gives the rule (degree = size of the optimum's Galois orbit among the solutions of the tie system), an upper bound (proof draft, one internal referee), equality on every cell counted for the primary (symmetric) tie system, and a complete formula for one family (dicode, order 1).
 
-- **Engine to reuse:** `code/xexact3.py` (builder) and `code/replay_x3.py` (checker); Proposition B; the loop lemma, which makes a a table entry so that its degree is the field degree.
-- **First test:** write a candidate rule, predict under seal the field degree of a cell not yet computed (Ising order 5, trapdoor order 4), then certify the cell. The lever that made degree 44 and 59 reachable was recognising table entries in the dual basis $`\theta^i / f'(\theta)`$ of the field instead of powers of $`\theta`$.
+- **Engine to reuse:** `code/degree/sysbuild.py` (the tie system from the tied set alone), the counters, and `code/irr/lj_enum.py`, which takes any four coefficients and searches all exponents at once.
+- **First tests:** (1) the order-1 root equations of the no-two-ones erasure and flip channels, by the same Ljunggren route; (2) the solution count of Ising order 5, which hit our 200 s limit, followed by a certificate; (3) a cell where the count and the degree differ, if one exists.
 - Open collaboration, inbound only: if you take this further, we would be glad to see it built on.
 
 ## Open doors
 
-- **A rule for the degrees.** Why 1, 7, 25 and 1, 13, 44? A formula for the degree of the order-k ceiling from the channel and the tied set would turn the table into a prediction. *Status:* UNTESTED observation from this work (a calibrated band, not derived). *Start here:* the results table, the certificates, and proofs/PROOF-X.md ("Open"). *Ceiling:* a proved degree formula for at least one channel family.
-- **Where plateaus happen.** The Ising channel has a plateau at orders 3 and 4 and, in our runs, nowhere else; at flip parameter 0.3 there is none. For which parameters, orders and channels does a longer memory buy exactly nothing? *Status:* UNTESTED observation from this work (one exact plateau; the rest is floating point). *Start here:* referees/code/ref_tie.py and the lift criterion in paper.md, Section 5. *Ceiling:* a criterion that predicts plateaus without solving both orders.
+- **A proof of the degree rule.** In every cell we counted, the solutions of the primary (symmetric) tie system form a single Galois orbit, so the count is the degree; we can prove only that the count is an upper bound. Is equality a theorem for these channels, or is there a cell where the degree drops? *Status:* UNTESTED observation from this work (seven independent cells, counts modulo primes). *Start here:* code/degree/, results/degree/ (the Ising order-5 system is in results/degree/runs2/), proofs/PROOF-D.md. *Ceiling:* a proof of equality for one channel family, or a certified counterexample.
+- **Degree formulas for other channels at order 1.** The dicode channel now has a complete degree formula. The no-two-ones channels have one-parameter root equations at order 1 too, and the same fingerprint search may settle them. *Status:* UNTESTED observation from this work (not attempted). *Start here:* code/irr/lj_enum.py and proofs/PROOF-IRR.md. *Ceiling:* a proved degree formula for a second family.
+- **Where plateaus happen.** The Ising channel has a plateau at orders 3 and 4 and, in our runs, nowhere else; at flip parameter 0.3 there is none. For which parameters, orders and channels does a longer memory buy exactly nothing? At the plateau the tie system loses exactly half of its solutions (50 with random constants, 25 with the true ones), which may be a way to detect plateaus. *Status:* UNTESTED observation from this work (one exact plateau; the rest is floating point). *Start here:* referees/code/ref_tie.py and the lift criterion in paper.md, Section 5. *Ceiling:* a criterion that predicts plateaus without solving both orders.
 - **A case that could break the counting law.** The law has only been tested where it could confirm. A channel whose input rule binds at order 1 would be a real test. *Status:* UNTESTED observation from this work (three confirming instances). *Start here:* code/xmodel3.py (any forbidden-pattern rule: `rllforb:PATTERNS:EPS`) and code/formula_x3.py. *Ceiling:* a proof at erasure rate 1/2, or a counterexample.
-- **The dicode closed form at order 2, and a proof at order 1.** The order-2 curve is also plotted in the literature without a formula, and our order-1 formula has no written proof. *Status:* open as far as our dated search found (2026-11-28; arXiv, Zenodo, INSPIRE and the papers citing arXiv:1911.02113). *Start here:* the five certified points in results/, whose field degrees (8, 9, 5, 14 at eps = 3/7, 1/10, 5/8, 2/9) looked to us like the degree of the cleared root equation. *Ceiling:* a proved closed form for both curves.
+- **The dicode closed form at order 2.** The order-1 formula is now derived; the order-2 curve is also plotted in the literature without a formula. *Status:* open as far as our dated search found (2026-11-28; arXiv, Zenodo, INSPIRE and the papers citing arXiv:1911.02113). *Start here:* results/degree/posthoc/q_dec_1-2_k2_sym.json (the degree-28 field at eps = 1/2 from the tie system). *Ceiling:* a closed form for the order-2 curve.
 - **Does the all-ones loop stay tied at every order?** In every Ising certificate up to order 13 it does. If it always does, the capacity is the limit of minus the logarithm of one table entry. *Status:* UNTESTED observation from this work (seen at orders 1 to 13, not proved). *Start here:* proofs/PROOF-ICF.md, Lemma 1 and Proposition 1. *Ceiling:* a proof of the limit formula; still not a closed form.
 
 ## How to cite
 
-Moki & Julio, "Exact ceilings for channels with memory", version 1.0.1, 2026. Zenodo. https://doi.org/10.5281/zenodo.24619820 (all versions; version 1.0: https://doi.org/10.5281/zenodo.24619821). See [CITATION.cff](CITATION.cff).
+Moki & Julio, "Exact ceilings for channels with memory", version 1.1, 2026. Zenodo. https://doi.org/10.5281/zenodo.24619820 (all versions; version 1.0: https://doi.org/10.5281/zenodo.24619821). See [CITATION.cff](CITATION.cff).
 
 ## Related projects
 

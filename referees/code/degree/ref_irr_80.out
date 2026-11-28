@@ -1,0 +1,5 @@
+NMAX=80 tested=3930 G irreducible=3930 reducible=[] | quadrinomial irreducible=3930 reducible=[] | sec=8.7
+cell m,n = -7 13 deg G = 20 irreducible: True
+cell m,n = 1 9 deg G = 10 irreducible: True
+teeth control (m,n)=(2,4), not coprime: irreducible = False (expected False)
+memcap: exit 0, peak 0.01 GB of 8.00 GB cap

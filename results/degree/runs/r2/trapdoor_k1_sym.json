@@ -1,0 +1,15 @@
+{
+ "status": "OK",
+ "R2": 1,
+ "subsets": 2,
+ "simplices": [
+  1,
+  1
+ ],
+ "sums": [
+  1,
+  1
+ ],
+ "spec": "trapdoor",
+ "k": 1
+}

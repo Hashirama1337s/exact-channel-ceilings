@@ -1,0 +1,89 @@
+{
+ "format": "d-system-2",
+ "spec": "dec:2/5",
+ "k": 1,
+ "pairs": [
+  "00>1",
+  "01>0",
+  "01>1",
+  "10>0",
+  "10>1",
+  "11>0"
+ ],
+ "J": 2,
+ "n_kernel": 0,
+ "n_pairs": 6,
+ "pruned_pairs": [],
+ "sym_requested": true,
+ "symmetry": {
+  "output_permutation": [
+   2,
+   1,
+   0,
+   3
+  ]
+ },
+ "n_T_entries": 13,
+ "n_contexts": 4,
+ "n_forms": 4,
+ "forms": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ]
+ ],
+ "mass_form": [
+  2,
+  4
+ ],
+ "mass_den": 1,
+ "equations": [
+  {
+   "E": {
+    "0": 5,
+    "1": -6,
+    "2": 1
+   },
+   "rhs": "2/1",
+   "s": 0
+  }
+ ],
+ "a_equation": {
+  "E": {
+   "1": 9,
+   "2": -3,
+   "3": -6
+  },
+  "rhs": "64/1",
+  "s": 25
+ },
+ "g": 25,
+ "exponent_lattice_index": 1,
+ "max_abs_exponent": 6,
+ "eq_degrees": [
+  6
+ ],
+ "primes": [
+  2,
+  3,
+  5
+ ],
+ "model_pairs": 8,
+ "model_states": 4,
+ "null_dropped": [
+  "00>0",
+  "11>1"
+ ]
+}

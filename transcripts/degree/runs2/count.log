@@ -1,0 +1,11 @@
+memcap: exit 0, peak 0.01 GB of 8.00 GB cap
+{'spec': 'rllbsc:1/5', 'k': 2, 'tag': 'rllbsc_1-5_k2', 'primary': 'rllbsc_1-5_k2', 'J': 3, 'eq_degrees': [10, 16], 'g': 25, 'n_forms': 9, 'full_J': 3, 'null': {'dropped': ['001>0'], 'J_null': 2}, 'n_tight': 8}
+rllbsc:1/5 k=2 mode=actual: status=OK count=80 mult=80 orbits=[[20, 60], [1, 8, 71], [1, 2, 5, 11, 19, 42]] sec=[0.02, 0.02, 0.02]
+rllbsc:1/5 k=2 mode=actual: status=OK count=80 mult=80 orbits=[[20, 60], [1, 8, 71], [1, 2, 5, 11, 19, 42]] sec=[0.3, 0.3, 0.3]
+rllbsc:1/5 k=2 mode=actual: status=OK count=84 mult=84 orbits=[[1, 1, 4, 78], [1, 1, 2, 3, 7, 7, 63], [16, 26, 42]] sec=[0.0, 0.0, 0.0]
+rllbsc:1/5 k=2 mode=actual: status=DISAGREE_OR_ERROR count=None mult=None orbits=[None, None, None] sec=[91.94, 97.1, 89.63]
+memcap: exit 0, peak 0.01 GB of 8.00 GB cap
+{'spec': 'ising', 'k': 5, 'tag': 'ising_k5', 'primary': 'ising_k5_sym', 'J': 9, 'eq_degrees': [2, 5, 7, 10, 13, 16, 14, 29], 'g': 1, 'n_forms': 30, 'full_J': 17, 'null': {'dropped': ['000000>0', '111111>1'], 'J_null': 8}, 'n_tight': 54}
+ising k=5 mode=actual: status=WALL count=None mult=None orbits=[None, None, None] sec=[219.84, 224.21, 221.21]
+ising k=5 mode=actual: status=WALL count=None mult=None orbits=[None, None, None] sec=[110.94, 110.57, 110.32]
+ising k=5 mode=actual: status=WALL count=None mult=None orbits=[None, None, None] sec=[220.58, 223.12, 220.95]

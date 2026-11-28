@@ -1,0 +1,61 @@
+{
+ "format": "d-count-2",
+ "system": "runs2/sys_rllbsc_1-5_k2_null.json",
+ "system_sha256": "37bb7e792c1a2df607716d2deda356acbe4e4adb092b74aeafc46e81f4f79b5e",
+ "spec": "rllbsc:1/5",
+ "k": 2,
+ "mode": "actual",
+ "seed": 20261128,
+ "primes": [
+  536870909,
+  536870879,
+  536870869
+ ],
+ "status": "OK",
+ "count": 84,
+ "count_mult": 84,
+ "per_prime": [
+  {
+   "p": 536870909,
+   "status": "OK",
+   "count": 84,
+   "count_mult": 84,
+   "orbit_degrees": [
+    1,
+    1,
+    4,
+    78
+   ],
+   "sec": 0.0
+  },
+  {
+   "p": 536870879,
+   "status": "OK",
+   "count": 84,
+   "count_mult": 84,
+   "orbit_degrees": [
+    1,
+    1,
+    2,
+    3,
+    7,
+    7,
+    63
+   ],
+   "sec": 0.0
+  },
+  {
+   "p": 536870869,
+   "status": "OK",
+   "count": 84,
+   "count_mult": 84,
+   "orbit_degrees": [
+    16,
+    26,
+    42
+   ],
+   "sec": 0.0
+  }
+ ],
+ "instrument_sha256": "13e7d1247a48ff6241504a65106fdf45ff88bac2518e90e06fc9773bdd928729"
+}

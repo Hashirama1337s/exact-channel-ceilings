@@ -36,3 +36,13 @@ These are the proof drafts exactly as our referee seats read them, so that the r
 7. The result file `results/icf/result_icf_main.json` records the hash of the first runner, while the amended runner produced it (a one-line bug in the amended runner). Not fixed in the file, which is shipped as produced; stated here.
 
 Still owed, and said so in paper.md, Section 9: a second referee round on the fixed text; a second exact implementation of the tie; a Lean build by a second seat.
+
+## Added in version 1.1
+
+| file | what it is | referee report | verdict |
+|---|---|---|---|
+| `PROOF-D.md` | Theorem D1 (degree bound from the tie system), Theorem D2 (dicode order 1: optimum, field, degree bound), sealed results | `referees/REFEREE-D-1.md` | D1 correct with fixes; D2 correct |
+| `PROOF-IRR.md` | irreducibility of the two quadrinomial families; the dicode degree formula for every rational erasure rate | `referees/REFEREE-IRR-1.md`, `referees/REFEREE-IRR-2.md` | correct, twice (one control gap, since closed) |
+| `CORRECTIONS-D.md` | dated corrections to sentences in the two drafts and in one sealed amendment | new | - |
+
+The drafts are shipped as the referees read them; `CORRECTIONS-D.md` lists what is wrong or stale in them. PROOF-IRR.md still says "unrefereed" and "a prior-art scout is running" in its header; both are superseded by the report and by notes/PRIOR-ART.md.

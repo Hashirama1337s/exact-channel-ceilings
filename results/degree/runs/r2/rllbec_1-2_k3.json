@@ -1,0 +1,15 @@
+{
+ "status": "OK",
+ "R2": 132,
+ "subsets": 165,
+ "simplices": [
+  16,
+  13
+ ],
+ "sums": [
+  132,
+  132
+ ],
+ "spec": "rllbec:1/2",
+ "k": 3
+}

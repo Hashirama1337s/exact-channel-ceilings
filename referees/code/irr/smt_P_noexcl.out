@@ -1,0 +1,17 @@
+z3 5.4.1
+family c = (1, 1, -2, -1): sum sq 7, vectors 40 (by length: {4: 8, 7: 32})
+  f as vector (-1, -2, 1, 1); mirror with positive top (-1, -1, 2, 1)
+  k=(-1, -2, -1, 1) : UNSAT
+  k=(-1, -2, 1, 1) : SAT 1
+      n/m = 2, positions/m = ['0', '1', '2', '3']
+  k=(-1, -1, -2, 1) : UNSAT
+  k=(-1, -1, 2, 1) : SAT 1
+      n/m = 2, positions/m = ['0', '1', '2', '3']
+  k=(-1, 1, -2, 1) : UNSAT
+  k=(-1, 1, 2, 1) : UNSAT
+  k=(-1, 2, -1, 1) : UNSAT
+  k=(-1, 2, 1, 1) : UNSAT
+  vectors 40, vectors-with-solutions-off-f/-f* total models 2, sec 2.7
+RESULT: OTHER SOLUTIONS EXIST
+DONE
+memcap: exit 0, peak 0.04 GB of 8.00 GB cap

@@ -1,0 +1,21 @@
+{
+ "spec": "rllbsc:1/5",
+ "k": 2,
+ "tag": "rllbsc_1-5_k2",
+ "primary": "rllbsc_1-5_k2",
+ "J": 3,
+ "eq_degrees": [
+  10,
+  16
+ ],
+ "g": 25,
+ "n_forms": 9,
+ "full_J": 3,
+ "null": {
+  "dropped": [
+   "001>0"
+  ],
+  "J_null": 2
+ },
+ "n_tight": 8
+}

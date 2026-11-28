@@ -1,0 +1,18 @@
+{
+ "format": "d-r2-1",
+ "spec": "toy2",
+ "k": 0,
+ "system_sha256": "443c8cdbcbc2d03d0d6d40ec57653d476096ab7fa573e85a3bd12bd539b2c832",
+ "status": "OK",
+ "R2": 2,
+ "subsets": 2,
+ "simplices": [
+  1,
+  1
+ ],
+ "sums": [
+  2,
+  2
+ ],
+ "instrument_sha256": "7e3fd3b1eea88b658b277f25103b30ceea6d1e5cac2eaf46eed21c5f17336d90"
+}

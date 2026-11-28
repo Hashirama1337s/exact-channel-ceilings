@@ -1,0 +1,12 @@
+memcap: exit 0, peak 0.01 GB of 8.00 GB cap
+== rllbsc_1-5_k2 prediction N=80 04:15:12
+   Newton: 21 unknowns, rank defect 1 (masses frozen), 10 iterations, last step 1e-3060, residual 1e-3060, components 1  t=0.5s
+   recognition: no integer polynomial of degree <= 80 at 2900 digits (trial 0 , ladder default )
+[rllbsc:1/5 k=2] float U = 0.228285681380; pairs 8, support 8, candidate tight 8, unvisited contexts 0
+   Newton: 21 unknowns, rank defect 1 (masses frozen), 11 iterations, last step 1e-6060, residual 1e-6060, components 1  t=32.0s
+   recognition: no integer polynomial of degree <= 80 at 5900 digits (trial 1 , ladder default )
+status: INCONCLUSIVE: no integer polynomial of degree <= 80 at 5900 digits for the primitive-element candidate | certificate: None
+memcap: exit 0, peak 0.01 GB of 8.00 GB cap
+== ising_k5 prediction N=None 04:18:57
+   no certification attempt (N missing or above the cap 128)
+CERTIFY DONE 04:18:57

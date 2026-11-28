@@ -50,3 +50,26 @@ Labels: OPENED = we read the text or the figure. NOT OPENED = we could not get t
 | dicode erasure order-1 closed form; $`\tfrac14\log_2 7`$ | the curve is published as numerics (Fig. 5); the formula and the exact value were not found |
 | counting law | not found; its no-two-ones instance follows from Theorem 3(1) of arXiv:1609.00189 at eps = 1/2 |
 | certified window for the Ising capacity | not found |
+
+## Added in version 1.1: the degree rule and the dicode irreducibility
+
+Search reports dated 28 November 2026. Labels as above.
+
+| source | what we use | place |
+|---|---|---|
+| Catanese, Hosten, Khetan, Sturmfels, "The maximum likelihood degree", arXiv:math/0406533; Amendola and others, arXiv:1703.02251; Nie, Ranestad, Sturmfels, arXiv:math/0611562. Abstracts OPENED; arXiv:1703.02251 "Cor. 8" NOT CHECKED | the frame of the degree rule: the algebraic degree of an optimum is bounded by a count of complex critical points; "the ML degree is equal to the degree of the toric variety for generic scalings" | abstracts |
+| Ljunggren, Math. Scand. 8 (1960) 65-70, DOI 10.7146/math.scand.a-10593. OPENED (page image) | the device k = g h*; its theorem is for coefficients +1 and -1 only | p. 65 |
+| Filaseta, "On the factorization of polynomials with small Euclidean norm" (1999). OPENED | "classify all polynomials f(x) ... with a fixed value of the Euclidean norm ... we base our approach on the work of Ljunggren"; also its account of Mills (1985) filling gaps in Ljunggren | pp. 1-3 |
+| Fried, Schinzel, "Reducibility of quadrinomials", Acta Arith. 21 (1972) 153-171, DOI 10.4064/aa-21-1-153-171 (and the 2001 corrigendum, which does not touch Theorems 2, 3). OPENED | Theorem 2: for fixed coefficients a quadrinomial is reducible only for listed reasons, or if it is q1(x^v) with q1 reducible of degree below a constant C; for our coefficients that constant is above 10^899 (our derivation from the theorem) | p. 154 |
+| Filaseta, Ford, Konyagin, Illinois J. Math. 44 (2000) 633-643. OPENED as restated in arXiv:2209.08449, Theorem 2.1 | covers n at least max(2 x 5^29, ...) for our families (our derivation) | Thm 2.1 |
+| Sawin, Shusterman, Stoll, arXiv:1803.10811 (Acta Arith. 192, 2020). OPENED | Theorem 1.6: would cover n > 255 abs(m) + 128 if our pair is "robust" in its sense, which we did NOT check | p. 4 |
+| Finch, Jones, Integers 6 (2006) A16. OPENED | irreducibility criterion for quadrinomials with coefficients +1, -1 only | abstract |
+| Jankauskas, Glasnik Mat. 45 (2010) 31-41, DOI 10.3336/gm.45.1.03. OPENED | a worked use of Ljunggren's method at another fixed norm (x^i + x^j + x^k + 4) | pp. 31-32 |
+
+Not opened: Mills, Math. Scand. 57 (1985) 44-50 (known to us only through Filaseta 1999).
+
+| statement in version 1.1 | search result |
+|---|---|
+| irreducibility of x^(n+m) + x^n - 2x^m - 1 and x^(n+m) + x^n - x^m - 2 for all 1 <= m < n | not found; published theorems cover very large degrees only (rows above); no paper found that treats these two families |
+| degree n + abs(m) of the dicode order-1 ceiling field | not found outside our own version 1.0, which listed four such degrees as an observation |
+| degree rule for channel ceilings (count of solutions of a tie system) | the principle is the ML-degree one (first row); no application to channel capacity bounds found |

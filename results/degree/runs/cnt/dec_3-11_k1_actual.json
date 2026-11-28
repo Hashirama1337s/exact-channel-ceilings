@@ -1,0 +1,55 @@
+{
+ "format": "d-count-2",
+ "system": "runs/sys/dec_3-11_k1.json",
+ "system_sha256": "be642c41944678285c98f552268ba21c75aa5a48e7fbf24c51ec837cba8d630c",
+ "spec": "dec:3/11",
+ "k": 1,
+ "mode": "actual",
+ "seed": 20261128,
+ "primes": [
+  536870909,
+  536870879,
+  536870869
+ ],
+ "status": "OK",
+ "count": 16,
+ "count_mult": 16,
+ "per_prime": [
+  {
+   "p": 536870909,
+   "status": "OK",
+   "count": 16,
+   "count_mult": 16,
+   "orbit_degrees": [
+    2,
+    14
+   ],
+   "sec": 0.0
+  },
+  {
+   "p": 536870879,
+   "status": "OK",
+   "count": 16,
+   "count_mult": 16,
+   "orbit_degrees": [
+    4,
+    12
+   ],
+   "sec": 0.0
+  },
+  {
+   "p": 536870869,
+   "status": "OK",
+   "count": 16,
+   "count_mult": 16,
+   "orbit_degrees": [
+    1,
+    2,
+    2,
+    11
+   ],
+   "sec": 0.0
+  }
+ ],
+ "instrument_sha256": "13e7d1247a48ff6241504a65106fdf45ff88bac2518e90e06fc9773bdd928729"
+}

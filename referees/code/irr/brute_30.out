@@ -1,0 +1,20 @@
+NB=30: candidates tested 38164000, polynomials f 8400, sec 48.5
+P: 210 polynomials with m+n <= 30 (of which n = 2m: 10); solutions are exactly f and -f* in 210; violations 0
+M: 210 polynomials with m+n <= 30 (of which n = 2m: 10); solutions are exactly f and -f* in 210; violations 0
+Shapes with a solution k that is not +-f, +-f* (teeth / can-fail evidence):
+  shape (1, -2, -1, -1): 3 pairs; first (m, n, max #terms of an OTHER k): [(2, 8, 7), (4, 16, 7), (6, 24, 7)]
+  shape (1, -2, -1, 1): 6 pairs; first (m, n, max #terms of an OTHER k): [(2, 7, 7), (3, 5, 7), (4, 14, 7), (6, 10, 7), (6, 21, 7), (9, 15, 7)]
+  shape (1, -2, 1, -1): 8 pairs; first (m, n, max #terms of an OTHER k): [(2, 4, 7), (2, 7, 7), (4, 8, 7), (4, 14, 7), (6, 12, 7), (6, 21, 7), (8, 16, 7), (10, 20, 7)]
+  shape (1, -2, 1, 1): 6 pairs; first (m, n, max #terms of an OTHER k): [(1, 4, 4), (2, 8, 4), (3, 12, 4), (4, 16, 4), (5, 20, 4), (6, 24, 4)]
+  shape (1, -1, -2, -1): 11 pairs; first (m, n, max #terms of an OTHER k): [(1, 4, 4), (2, 4, 7), (2, 8, 4), (3, 12, 4), (4, 8, 7), (4, 16, 4), (5, 20, 4), (6, 12, 7)]
+  shape (1, -1, -2, 1): 6 pairs; first (m, n, max #terms of an OTHER k): [(2, 7, 7), (3, 5, 7), (4, 14, 7), (6, 10, 7), (6, 21, 7), (9, 15, 7)]
+  shape (1, -1, -1, -1): 3 pairs; first (m, n, max #terms of an OTHER k): [(1, 7, 4), (2, 14, 4), (3, 21, 4)]
+  shape (1, -1, 2, -1): 8 pairs; first (m, n, max #terms of an OTHER k): [(2, 4, 7), (2, 7, 7), (4, 8, 7), (4, 14, 7), (6, 12, 7), (6, 21, 7), (8, 16, 7), (10, 20, 7)]
+  shape (1, 1, -2, 1): 6 pairs; first (m, n, max #terms of an OTHER k): [(1, 4, 4), (2, 8, 4), (3, 12, 4), (4, 16, 4), (5, 20, 4), (6, 24, 4)]
+  shape (1, 1, 1, -1): 3 pairs; first (m, n, max #terms of an OTHER k): [(1, 7, 4), (2, 14, 4), (3, 21, 4)]
+  shape (1, 1, 2, -1): 3 pairs; first (m, n, max #terms of an OTHER k): [(2, 8, 7), (4, 16, 7), (6, 24, 7)]
+  shape (1, 1, 2, 1): 3 pairs; first (m, n, max #terms of an OTHER k): [(3, 5, 7), (6, 10, 7), (9, 15, 7)]
+  shape (1, 2, 1, -1): 11 pairs; first (m, n, max #terms of an OTHER k): [(1, 4, 4), (2, 4, 7), (2, 8, 4), (3, 12, 4), (4, 8, 7), (4, 16, 4), (5, 20, 4), (6, 12, 7)]
+  shape (1, 2, 1, 1): 3 pairs; first (m, n, max #terms of an OTHER k): [(3, 5, 7), (6, 10, 7), (9, 15, 7)]
+DONE
+memcap: exit 0, peak 0.01 GB of 8.00 GB cap

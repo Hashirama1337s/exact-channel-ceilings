@@ -1,0 +1,14 @@
+<LAB-MIX>/exact/explore\xfloat.py:31: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob.solve(solver=cp.CLARABEL, tol_gap_abs=1e-13, tol_gap_rel=1e-13, tol_feas=1e-13, max_iter=500)
+[rllbsc:1/5 k=2] float U = 0.228285681380; pairs 8, support 8, candidate tight 8, unvisited contexts 0
+   Newton: 21 unknowns, rank defect 1 (masses frozen), 12 iterations, last step 1e-12060, residual 1e-12059, components 1  t=4.0s
+   primitive-element candidates, degrees: [80]  t=486.3s
+   field K = Q(theta): degree 80; all 8 entries of T recognised in K  t=486.3s
+   (P) primal law over K: 14 equations, 8 unknowns, rank A 7, rank [A|b] 7  t=505.8s
+   (I) 4 circulations on 8 tight pairs; common mean reward: True;  a^125 = X_0 in K  t=507.4s
+   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=507.5s
+   => U_2(rllbsc:1/5) = 0.22828568138092605556367300713106028218  certified_exact = True  a in Q(T): False  t=519.4s
+status: EXACT | certificate: rllbsc_1-5_k2_a1_cert.json
+  U_replay: [0.228285681380926055563673007131060282181814446687714221604000 +/- 4.69e-61]
+REPLAY PASS rllbsc_1-5_k2_a1_cert.json
+A1 DONE 04:31:18

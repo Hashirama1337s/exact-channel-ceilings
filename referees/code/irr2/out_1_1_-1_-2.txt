@@ -1,0 +1,11 @@
+f = 1 x^(n+m) + 1 x^n + -1 x^m + -2 ; norm 7 ; modes ['lt', 'gt']
+coefficient vectors (top > 0): 8  by length: {4: 8}
+mode lt: nodes 36, leaves 2
+  LEAF [= +-f] k(low..high)=[-2, -1, 1, 1]  sample: m=2/3 n=1 p=['0', '2/3', '1', '5/3']  classes=3 positions_forced_p1=m_p2=n=True
+  LEAF [= +-f*] k(low..high)=[-1, -1, 1, 2]  sample: m=2/3 n=1 p=['0', '2/3', '1', '5/3']  classes=3 positions_forced_p1=m_p2=n=True
+mode gt: nodes 30, leaves 2
+  LEAF [= +-f] k(low..high)=[-2, -1, 1, 1]  sample: m=1/3 n=1 p=['0', '1/3', '1', '4/3']  classes=3 positions_forced_p1=m_p2=n=True
+  LEAF [= +-f*] k(low..high)=[-1, -1, 1, 2]  sample: m=1/3 n=1 p=['0', '1/3', '1', '4/3']  classes=3 positions_forced_p1=m_p2=n=True
+LP calls 116 (feasible 70, infeasible-with-Farkas-certificate 46); all certificates verified exactly
+total nodes 66 ; 0.3 s
+memcap: exit 0, peak 0.01 GB of 8.00 GB cap

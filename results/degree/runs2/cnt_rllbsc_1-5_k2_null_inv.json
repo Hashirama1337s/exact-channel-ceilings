@@ -1,0 +1,44 @@
+{
+ "format": "d-count-2",
+ "system": "runs2/sys_rllbsc_1-5_k2_null.json",
+ "system_sha256": "37bb7e792c1a2df607716d2deda356acbe4e4adb092b74aeafc46e81f4f79b5e",
+ "spec": "rllbsc:1/5",
+ "k": 2,
+ "mode": "actual",
+ "seed": 20261128,
+ "primes": [
+  536870909,
+  536870879,
+  536870869
+ ],
+ "status": "DISAGREE_OR_ERROR",
+ "count": null,
+ "count_mult": null,
+ "per_prime": [
+  {
+   "p": 536870909,
+   "status": "ERROR",
+   "error": "SyntaxError('invalid syntax', ('<unknown>', 0, 0, '', 0, 0)) | Allocating memory for matrix failed,\nsegmentation fault will follow.\n",
+   "count": null,
+   "count_mult": null,
+   "sec": 91.94
+  },
+  {
+   "p": 536870879,
+   "status": "ERROR",
+   "error": "SyntaxError('invalid syntax', ('<unknown>', 0, 0, '', 0, 0)) | Allocating memory for matrix failed,\nsegmentation fault will follow.\n",
+   "count": null,
+   "count_mult": null,
+   "sec": 97.1
+  },
+  {
+   "p": 536870869,
+   "status": "ERROR",
+   "error": "SyntaxError('invalid syntax', ('<unknown>', 0, 0, '', 0, 0)) | Allocating memory for matrix failed,\nsegmentation fault will follow.\n",
+   "count": null,
+   "count_mult": null,
+   "sec": 89.63
+  }
+ ],
+ "instrument_sha256": "13e7d1247a48ff6241504a65106fdf45ff88bac2518e90e06fc9773bdd928729"
+}

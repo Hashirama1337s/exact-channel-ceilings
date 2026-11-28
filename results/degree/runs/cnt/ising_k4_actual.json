@@ -1,0 +1,41 @@
+{
+ "format": "d-count-2",
+ "system": "runs/sys/ising_k4.json",
+ "system_sha256": "9f07f13e3fb6a8b71dd49fc57614a2da55cf11d9fda643aa17f7f9f2d548a6a8",
+ "spec": "ising",
+ "k": 4,
+ "mode": "actual",
+ "seed": 20261128,
+ "primes": [
+  536870909,
+  536870879,
+  536870869
+ ],
+ "status": "WALL",
+ "count": null,
+ "count_mult": null,
+ "per_prime": [
+  {
+   "p": 536870909,
+   "status": "WALL",
+   "count": null,
+   "count_mult": null,
+   "sec": 110.1
+  },
+  {
+   "p": 536870879,
+   "status": "WALL",
+   "count": null,
+   "count_mult": null,
+   "sec": 110.22
+  },
+  {
+   "p": 536870869,
+   "status": "WALL",
+   "count": null,
+   "count_mult": null,
+   "sec": 110.37
+  }
+ ],
+ "instrument_sha256": "13e7d1247a48ff6241504a65106fdf45ff88bac2518e90e06fc9773bdd928729"
+}

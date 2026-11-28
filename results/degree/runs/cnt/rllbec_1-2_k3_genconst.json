@@ -1,0 +1,57 @@
+{
+ "format": "d-count-2",
+ "system": "runs/sys/rllbec_1-2_k3.json",
+ "system_sha256": "8ed7007e26723823e0156f212bf5f43d39b1928eb26a5217fcb15f9f9d562ae0",
+ "spec": "rllbec:1/2",
+ "k": 3,
+ "mode": "genconst",
+ "seed": 20261128,
+ "primes": [
+  536870909,
+  536870879,
+  536870869
+ ],
+ "status": "OK",
+ "count": 64,
+ "count_mult": 64,
+ "per_prime": [
+  {
+   "p": 536870909,
+   "status": "OK",
+   "count": 64,
+   "count_mult": 64,
+   "orbit_degrees": [
+    1,
+    2,
+    3,
+    5,
+    53
+   ],
+   "sec": 0.03
+  },
+  {
+   "p": 536870879,
+   "status": "OK",
+   "count": 64,
+   "count_mult": 64,
+   "orbit_degrees": [
+    1,
+    63
+   ],
+   "sec": 0.03
+  },
+  {
+   "p": 536870869,
+   "status": "OK",
+   "count": 64,
+   "count_mult": 64,
+   "orbit_degrees": [
+    5,
+    11,
+    48
+   ],
+   "sec": 0.03
+  }
+ ],
+ "instrument_sha256": "13e7d1247a48ff6241504a65106fdf45ff88bac2518e90e06fc9773bdd928729"
+}

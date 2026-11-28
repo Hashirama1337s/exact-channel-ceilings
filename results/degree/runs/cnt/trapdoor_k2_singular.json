@@ -1,0 +1,63 @@
+{
+ "format": "d-count-1",
+ "system": "runs/sys/trapdoor_k2.json",
+ "system_sha256": "2220b50f14cb10bd38f9a59df9f54310fc12104e56ade535b5f5836b4d1034d9",
+ "spec": "trapdoor",
+ "k": 2,
+ "mode": "actual",
+ "seed": 20261128,
+ "primes": [
+  536870909,
+  536870879,
+  536870869
+ ],
+ "per_prime": [
+  {
+   "p": 536870909,
+   "status": "OK",
+   "count": 26,
+   "count_mult": 26,
+   "orbit_degrees": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    7,
+    11
+   ],
+   "sec": 0.03
+  },
+  {
+   "p": 536870879,
+   "status": "OK",
+   "count": 26,
+   "count_mult": 26,
+   "orbit_degrees": [
+    1,
+    1,
+    12,
+    12
+   ],
+   "sec": 0.01
+  },
+  {
+   "p": 536870869,
+   "status": "OK",
+   "count": 26,
+   "count_mult": 26,
+   "orbit_degrees": [
+    2,
+    4,
+    7,
+    13
+   ],
+   "sec": 0.01
+  }
+ ],
+ "status": "OK",
+ "count": 26,
+ "count_mult": 26,
+ "instrument_sha256": "a439d23e3ce33d2194583d04eb5d08c06372d6a09af1fa5bf7e39bdbc277a805"
+}

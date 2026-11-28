@@ -121,6 +121,43 @@ python figures/make_figures.py
 
 `check_pins.py` ends with `check_pins: ALL MATCH`. `fill_table.py --check` ends with `0 file(s) would change`: the tables in README.md and paper.md are exactly what the result files give. `make_figures.py` redraws the three figures.
 
+## 8. The degree rule and the dicode degree theorem (added in version 1.1)
+
+Irreducibility search (seconds; Python only). From `code/irr/`:
+
+```
+python lj_enum.py 1 1 -2 -1
+python lj_enum.py 1 1 -1 -2
+python lj_enum.py 1 1 2 -1
+```
+
+The first two print exactly two `LEAF` lines each, both `GENERIC: positions p_1.. = (1)m+(0)n, (0)m+(1)n` (the polynomial and its mirror image), and for the first `search nodes 460, branches cut 1198, leaves listed 2`. The third is a teeth control on a neighbouring shape: it must also list seven-term leaves at `m/n = 1/4`. `bash run_all.sh` regenerates every output file in that folder. `python irr_control.py 120 17` (about 75 s, needs python-flint) is the factorisation scan and brute-force control.
+
+Dicode optimum, symbolic (needs sympy). From `code/degree/proof/`: `python dec_sym.py` ends with `SYMBOLIC CHECK PASS`.
+
+The degree-80 certificate (about a minute). From `code/`:
+
+```
+gunzip -k ../certificates/rllbsc_1-5_k2_a1_cert.json.gz
+python replay_x3.py ../certificates/rllbsc_1-5_k2_a1_cert.json
+```
+
+prints `field_degree: 80` and `REPLAY PASS`. The eight new dicode certificates (`certificates/dec_3-11_k1_cert.json` and so on; two in `certificates/referee-posthoc/`) replay the same way.
+
+Tie systems and counts. `code/degree/sysbuild.py` builds the tie system of a cell from the channel model and a tied set; the systems of both sealed runs are shipped in `results/degree/runs/sys/` and `results/degree/runs2/`. For a one-unknown system the count is exact and needs only python-flint. From `code/degree/`:
+
+```
+mkdir -p ../../runs
+python uni_d.py ../../results/degree/runs/sys/ising_k2_sym.json ../../runs/uni_ising_k2.json
+python r2_d.py ../../results/degree/runs/sys/ising_k2_sym.json ../../runs/r2_ising_k2.json
+```
+
+`uni_d.py` prints `ising k=2: exact-Q count=7 orbits=[7]`. The counts modulo primes need external tools that we ran under Linux: `mcount_d.py` uses msolve 0.10.1, `count_d.py` and `posthoc/field_q.py` use Singular through the passagemath Python package. They are optional; their outputs for every cell are in `results/degree/`. `build_d.py`, `predict_d2.py`, `make_mock.py` and `tight_float.py` are the drivers of the sealed runs, shipped as records with our folder names replaced by placeholders (PATCHES.md).
+
+The referee seat's independent checks of the irreducibility proof are in `referees/code/irr/`: `python ref_smt.py 1 1 -2 -1` (needs the z3-solver package) ends with `RESULT: ONLY f AND MIRROR`; `python ref_brute.py 30` is the brute force to degree 30.
+
+The second referee seat's check, a different search with certified exact linear programs (Python only), is in `referees/code/irr2/`: `python r8_minfirst.py 1 1 -1 -2` (the second family, under a second) ends with `all certificates verified exactly`; `python r8_fast.py 1 1 -2 -1 lt` and `... gt` are the first family (a few minutes each; lab outputs `fast_P_lt.out`, `fast_P_gt.out`). `fast_teeth7_gt.out` is a partial run, a positive control only.
+
 ## Files
 
 | file | role |

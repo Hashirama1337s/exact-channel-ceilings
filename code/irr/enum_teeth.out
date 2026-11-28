@@ -1,0 +1,13 @@
+mode: n != 2m; cuts: Fourier-Motzkin
+f = 1 x^(m+n) + 1 x^n + 1 x^m + -1;  0 < m < n (real exponents)
+targets: N: -1, n-m: 1
+coefficient vectors k (constant term first, leading term last, leading > 0): 4
+  LEAF k=(-1, -1, -1, 1): RATIO: m/n = 1/7
+  LEAF k=(-1, -1, -1, 1): GENERIC: positions p_1.. = (1)m+(0)n, (0)m+(1)n
+  LEAF k=(-1, -1, -1, 1): RATIO: m/n = 1/2
+  LEAF k=(-1, 1, 1, 1): RATIO: m/n = 1/7
+  LEAF k=(-1, 1, 1, 1): GENERIC: positions p_1.. = (1)m+(0)n, (0)m+(1)n
+  LEAF k=(-1, 1, 1, 1): RATIO: m/n = 1/2
+search nodes 26, branches cut 4, leaves listed 6, sec 0.0
+DONE
+memcap: exit 0, peak 0.01 GB of 8.00 GB cap

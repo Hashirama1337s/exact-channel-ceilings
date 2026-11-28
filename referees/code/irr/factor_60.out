@@ -1,0 +1,6 @@
+(A) NMAX=60: tested {'P': 1770, 'M': 1770, 'Gp': 1101, 'Gm': 1101, 'Mrev': 1770} (pairs with n = 2m included: 30); reducible {'P': [], 'M': [], 'Gp': [], 'Gm': [], 'Mrev': []}; sec 5.0
+(B) resultant link Q(w) -> G(r), coprime pairs n <= 8: 42 checks, failures []
+(C) eps = p/q, q <= 40: 489 values, n+|m| = 2 max(p,q-p)/gcd(q,2) failures []
+(D) teeth x^8+x^7+x-1 factors: (1, [(x^2 + 1, 1), (x^3 + x^2 + (-1), 1), (x^3 + (-1)*x + 1, 1)])
+DONE
+memcap: exit 0, peak 0.05 GB of 8.00 GB cap

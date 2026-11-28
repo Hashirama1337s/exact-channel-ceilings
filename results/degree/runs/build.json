@@ -1,0 +1,1161 @@
+[
+ {
+  "spec": "ising",
+  "k": 1,
+  "tag": "ising_k1",
+  "cert": "<LAB>/exact/x3/runs/ising_k1_cert.json",
+  "cert_sha256": "eece7ca48d3b5a476d1cc70d0fc57fde14233f5d51d6557a01a5f0fd3610885f",
+  "deg_K_cert": 1,
+  "n_tight": 6,
+  "tight_equals_support": true,
+  "full": {
+   "J": 3,
+   "n_kernel": 0,
+   "n_forms": 5,
+   "eq_degrees": [
+    2,
+    2
+   ],
+   "g": 1,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "H_S_cert_T_symmetric": true,
+  "sym": {
+   "J": 2,
+   "n_kernel": 0,
+   "n_forms": 3,
+   "eq_degrees": [
+    1
+   ],
+   "g": 1,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": {
+   "output_permutation": [
+    1,
+    0
+   ]
+  },
+  "primary": "ising_k1_sym",
+  "null": {
+   "dropped": [
+    "00>0",
+    "11>1"
+   ],
+   "J_null": 1,
+   "J_primary": 2,
+   "witness_J_null_lt_J": true,
+   "J": 1,
+   "n_kernel": 0,
+   "n_forms": 1,
+   "eq_degrees": [],
+   "g": 2,
+   "exponent_lattice_index": null,
+   "pruned_pairs": []
+  },
+  "r2_status": {
+   "ising_k1": "OK",
+   "ising_k1_sym": "OK"
+  }
+ },
+ {
+  "spec": "ising",
+  "k": 2,
+  "tag": "ising_k2",
+  "cert": "<LAB>/exact/x3/runs/ising_k2_cert.json",
+  "cert_sha256": "f77d5dc0b5d210cfa706a799802f3bf9a7eb2002e63dd0b6850959726fbc50ce",
+  "deg_K_cert": 7,
+  "n_tight": 6,
+  "tight_equals_support": true,
+  "full": {
+   "J": 3,
+   "n_kernel": 0,
+   "n_forms": 5,
+   "eq_degrees": [
+    2,
+    14
+   ],
+   "g": 1,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "H_S_cert_T_symmetric": true,
+  "sym": {
+   "J": 2,
+   "n_kernel": 0,
+   "n_forms": 3,
+   "eq_degrees": [
+    7
+   ],
+   "g": 1,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": {
+   "output_permutation": [
+    1,
+    0
+   ]
+  },
+  "primary": "ising_k2_sym",
+  "null": {
+   "dropped": [
+    "000>0",
+    "111>1"
+   ],
+   "J_null": 1,
+   "J_primary": 2,
+   "witness_J_null_lt_J": true,
+   "J": 1,
+   "n_kernel": 0,
+   "n_forms": 1,
+   "eq_degrees": [],
+   "g": 4,
+   "exponent_lattice_index": null,
+   "pruned_pairs": []
+  },
+  "r2_status": {
+   "ising_k2": "OK",
+   "ising_k2_sym": "OK"
+  }
+ },
+ {
+  "spec": "ising",
+  "k": 3,
+  "tag": "ising_k3",
+  "cert": "<REPOS>/exact-channel-ceilings/certificates/release-built/ising_k3_cert.json",
+  "cert_sha256": "a96ea9f1c19873ddb435f629edde781299656c1160d91bdc1a38914519e74b5f",
+  "deg_K_cert": 25,
+  "n_tight": 20,
+  "tight_equals_support": true,
+  "full": {
+   "J": 7,
+   "n_kernel": 0,
+   "n_forms": 16,
+   "eq_degrees": [
+    2,
+    5,
+    4,
+    6,
+    6,
+    11
+   ],
+   "g": 1,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "H_S_cert_T_symmetric": true,
+  "sym": {
+   "J": 4,
+   "n_kernel": 0,
+   "n_forms": 9,
+   "eq_degrees": [
+    5,
+    5,
+    6
+   ],
+   "g": 1,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": {
+   "output_permutation": [
+    1,
+    0
+   ]
+  },
+  "primary": "ising_k3_sym",
+  "null": {
+   "dropped": [
+    "0000>0",
+    "1111>1"
+   ],
+   "J_null": 3,
+   "J_primary": 4,
+   "witness_J_null_lt_J": true,
+   "J": 3,
+   "n_kernel": 0,
+   "n_forms": 9,
+   "eq_degrees": [
+    6,
+    7
+   ],
+   "g": 4,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "r2_status": {
+   "ising_k3": "OK",
+   "ising_k3_sym": "OK"
+  }
+ },
+ {
+  "spec": "ising",
+  "k": 4,
+  "tag": "ising_k4",
+  "cert": "<REPOS>/exact-channel-ceilings/certificates/release-built/ising_k4_cert.json",
+  "cert_sha256": "af76d144be0f416391f26348904bc1b8b2520f625064913ba95f7467e7544eaa",
+  "deg_K_cert": 25,
+  "n_tight": 32,
+  "tight_equals_support": true,
+  "full": {
+   "J": 13,
+   "n_kernel": 0,
+   "n_forms": 38,
+   "eq_degrees": [
+    2,
+    2,
+    2,
+    4,
+    4,
+    6,
+    6,
+    9,
+    9,
+    10,
+    14,
+    12
+   ],
+   "g": 1,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "H_S_cert_T_symmetric": true,
+  "sym": {
+   "J": 7,
+   "n_kernel": 0,
+   "n_forms": 16,
+   "eq_degrees": [
+    2,
+    2,
+    2,
+    7,
+    7,
+    7
+   ],
+   "g": 1,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": {
+   "output_permutation": [
+    1,
+    0
+   ]
+  },
+  "primary": "ising_k4_sym",
+  "null": {
+   "dropped": [
+    "00000>0",
+    "11111>1"
+   ],
+   "J_null": 6,
+   "J_primary": 7,
+   "witness_J_null_lt_J": true,
+   "J": 6,
+   "n_kernel": 0,
+   "n_forms": 16,
+   "eq_degrees": [
+    2,
+    4,
+    8,
+    15,
+    18
+   ],
+   "g": 1,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "r2_status": {
+   "ising_k4": "CAP",
+   "ising_k4_sym": "OK"
+  }
+ },
+ {
+  "spec": "trapdoor",
+  "k": 1,
+  "tag": "trapdoor_k1",
+  "cert": "<REPOS>/exact-channel-ceilings/certificates/release-built/trapdoor_k1_cert.json",
+  "cert_sha256": "fbd08c73f85e89ede8de1c1de97ba6553d20d769bd8eee596688fb956726eec1",
+  "deg_K_cert": 1,
+  "n_tight": 8,
+  "tight_equals_support": true,
+  "full": {
+   "J": 3,
+   "n_kernel": 2,
+   "n_forms": 5,
+   "eq_degrees": [
+    2,
+    2
+   ],
+   "g": 1,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "H_S_cert_T_symmetric": true,
+  "sym": {
+   "J": 2,
+   "n_kernel": 1,
+   "n_forms": 3,
+   "eq_degrees": [
+    1
+   ],
+   "g": 1,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": {
+   "output_permutation": [
+    1,
+    0
+   ]
+  },
+  "primary": "trapdoor_k1_sym",
+  "null": {
+   "dropped": [
+    "00>0",
+    "11>1"
+   ],
+   "J_null": 1,
+   "J_primary": 2,
+   "witness_J_null_lt_J": true,
+   "J": 1,
+   "n_kernel": 1,
+   "n_forms": 1,
+   "eq_degrees": [],
+   "g": 3,
+   "exponent_lattice_index": null,
+   "pruned_pairs": []
+  },
+  "r2_status": {
+   "trapdoor_k1": "OK",
+   "trapdoor_k1_sym": "OK"
+  }
+ },
+ {
+  "spec": "trapdoor",
+  "k": 2,
+  "tag": "trapdoor_k2",
+  "cert": "<LAB>/exact/x3/runs/trapdoor_k2_cert.json",
+  "cert_sha256": "cb1ebc012e9e2248abe65351785d6f9ebb892b2d5058c02604906847cca38c0d",
+  "deg_K_cert": 13,
+  "n_tight": 8,
+  "tight_equals_support": true,
+  "full": {
+   "J": 3,
+   "n_kernel": 0,
+   "n_forms": 5,
+   "eq_degrees": [
+    2,
+    26
+   ],
+   "g": 1,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "H_S_cert_T_symmetric": true,
+  "sym": {
+   "J": 2,
+   "n_kernel": 0,
+   "n_forms": 3,
+   "eq_degrees": [
+    13
+   ],
+   "g": 1,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": {
+   "output_permutation": [
+    1,
+    0
+   ]
+  },
+  "primary": "trapdoor_k2_sym",
+  "null": {
+   "dropped": [
+    "000>0",
+    "111>1"
+   ],
+   "J_null": 1,
+   "J_primary": 2,
+   "witness_J_null_lt_J": true,
+   "J": 1,
+   "n_kernel": 0,
+   "n_forms": 1,
+   "eq_degrees": [],
+   "g": 8,
+   "exponent_lattice_index": null,
+   "pruned_pairs": []
+  },
+  "r2_status": {
+   "trapdoor_k2": "OK",
+   "trapdoor_k2_sym": "OK"
+  }
+ },
+ {
+  "spec": "trapdoor",
+  "k": 3,
+  "tag": "trapdoor_k3",
+  "cert": "<REPOS>/exact-channel-ceilings/certificates/trapdoor_k3_cert.json.gz",
+  "cert_sha256": "9200843ceeef9b6df4680d7e5e9b009cc07d1177dc2d89f34f776ec84deb4a4f",
+  "deg_K_cert": 44,
+  "n_tight": 20,
+  "tight_equals_support": true,
+  "full": {
+   "J": 7,
+   "n_kernel": 2,
+   "n_forms": 20,
+   "eq_degrees": [
+    2,
+    8,
+    8,
+    12,
+    12,
+    14
+   ],
+   "g": 1,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "H_S_cert_T_symmetric": true,
+  "sym": {
+   "J": 4,
+   "n_kernel": 1,
+   "n_forms": 9,
+   "eq_degrees": [
+    4,
+    7,
+    10
+   ],
+   "g": 1,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": {
+   "output_permutation": [
+    1,
+    0
+   ]
+  },
+  "primary": "trapdoor_k3_sym",
+  "null": {
+   "dropped": [
+    "0000>0",
+    "1111>1"
+   ],
+   "J_null": 3,
+   "J_primary": 4,
+   "witness_J_null_lt_J": true,
+   "J": 3,
+   "n_kernel": 1,
+   "n_forms": 9,
+   "eq_degrees": [
+    22,
+    56
+   ],
+   "g": 1,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "r2_status": {
+   "trapdoor_k3": "OK",
+   "trapdoor_k3_sym": "OK"
+  }
+ },
+ {
+  "spec": "dec:1/2",
+  "k": 1,
+  "tag": "dec_1-2_k1",
+  "cert": "<REPOS>/exact-channel-ceilings/certificates/release-built/dec_1-2_k1_cert.json",
+  "cert_sha256": "b6f7b1bb41c0971bfb42e067dbb5bad766e5e518617ad92a7ff5f9d231e91e49",
+  "deg_K_cert": 1,
+  "n_tight": 8,
+  "tight_equals_support": true,
+  "full": {
+   "J": 4,
+   "n_kernel": 1,
+   "n_forms": 8,
+   "eq_degrees": [
+    2,
+    2,
+    2
+   ],
+   "g": 4,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "H_S_cert_T_symmetric": true,
+  "sym": {
+   "J": 3,
+   "n_kernel": 0,
+   "n_forms": 6,
+   "eq_degrees": [
+    1,
+    1
+   ],
+   "g": 4,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": {
+   "output_permutation": [
+    2,
+    1,
+    0,
+    3
+   ]
+  },
+  "primary": "dec_1-2_k1_sym",
+  "null": {
+   "dropped": [
+    "00>0",
+    "11>1"
+   ],
+   "J_null": 2,
+   "J_primary": 3,
+   "witness_J_null_lt_J": true,
+   "J": 2,
+   "n_kernel": 0,
+   "n_forms": 4,
+   "eq_degrees": [
+    1
+   ],
+   "g": 4,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "r2_status": {
+   "dec_1-2_k1": "OK",
+   "dec_1-2_k1_sym": "OK"
+  }
+ },
+ {
+  "spec": "dec:1/2",
+  "k": 2,
+  "tag": "dec_1-2_k2",
+  "cert": "<LAB>/exact/x3/runs/dec_1-2_k2_cert.json",
+  "cert_sha256": "01caec8aa5d7b6ce5c332deb4f7fa2a617583c389ebc0cab63d68832a97d8f27",
+  "deg_K_cert": 28,
+  "n_tight": 16,
+  "tight_equals_support": true,
+  "full": {
+   "J": 8,
+   "n_kernel": 1,
+   "n_forms": 26,
+   "eq_degrees": [
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4
+   ],
+   "g": 8,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "H_S_cert_T_symmetric": true,
+  "sym": {
+   "J": 5,
+   "n_kernel": 0,
+   "n_forms": 14,
+   "eq_degrees": [
+    2,
+    3,
+    3,
+    4
+   ],
+   "g": 8,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": {
+   "output_permutation": [
+    2,
+    1,
+    0,
+    3
+   ]
+  },
+  "primary": "dec_1-2_k2_sym",
+  "null": {
+   "dropped": [
+    "000>0",
+    "111>1"
+   ],
+   "J_null": 4,
+   "J_primary": 5,
+   "witness_J_null_lt_J": true,
+   "J": 4,
+   "n_kernel": 0,
+   "n_forms": 11,
+   "eq_degrees": [
+    3,
+    4,
+    4
+   ],
+   "g": 8,
+   "exponent_lattice_index": 2,
+   "pruned_pairs": []
+  },
+  "r2_status": {
+   "dec_1-2_k2": "OK",
+   "dec_1-2_k2_sym": "OK"
+  }
+ },
+ {
+  "spec": "dec:3/7",
+  "k": 1,
+  "tag": "dec_3-7_k1",
+  "cert": "<LAB>/exact/x3/runs/dec_3-7_k1_cert.json",
+  "cert_sha256": "bd92a9683842055a37075a96134977a1451527f83efd64e0ef669175f6ef4f96",
+  "deg_K_cert": 8,
+  "n_tight": 8,
+  "tight_equals_support": true,
+  "full": {
+   "J": 4,
+   "n_kernel": 1,
+   "n_forms": 8,
+   "eq_degrees": [
+    2,
+    2,
+    5
+   ],
+   "g": 49,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "H_S_cert_T_symmetric": true,
+  "sym": {
+   "J": 3,
+   "n_kernel": 0,
+   "n_forms": 6,
+   "eq_degrees": [
+    2,
+    5
+   ],
+   "g": 49,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": {
+   "output_permutation": [
+    2,
+    1,
+    0,
+    3
+   ]
+  },
+  "primary": "dec_3-7_k1_sym",
+  "null": {
+   "dropped": [
+    "00>0",
+    "11>1"
+   ],
+   "J_null": 2,
+   "J_primary": 3,
+   "witness_J_null_lt_J": true,
+   "J": 2,
+   "n_kernel": 0,
+   "n_forms": 4,
+   "eq_degrees": [
+    8
+   ],
+   "g": 49,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "r2_status": {
+   "dec_3-7_k1": "OK",
+   "dec_3-7_k1_sym": "OK"
+  }
+ },
+ {
+  "spec": "dec:1/10",
+  "k": 1,
+  "tag": "dec_1-10_k1",
+  "cert": "<LAB>/exact/x3/runs/dec_1-10_k1_cert.json",
+  "cert_sha256": "f720a8aabd28662d0f38a50751f4864226cdccdd830aa106701c4df6e365bd9e",
+  "deg_K_cert": 9,
+  "n_tight": 8,
+  "tight_equals_support": true,
+  "full": {
+   "J": 4,
+   "n_kernel": 1,
+   "n_forms": 8,
+   "eq_degrees": [
+    2,
+    2,
+    18
+   ],
+   "g": 100,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "H_S_cert_T_symmetric": true,
+  "sym": {
+   "J": 3,
+   "n_kernel": 0,
+   "n_forms": 6,
+   "eq_degrees": [
+    2,
+    9
+   ],
+   "g": 100,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": {
+   "output_permutation": [
+    2,
+    1,
+    0,
+    3
+   ]
+  },
+  "primary": "dec_1-10_k1_sym",
+  "null": {
+   "dropped": [
+    "00>0",
+    "11>1"
+   ],
+   "J_null": 2,
+   "J_primary": 3,
+   "witness_J_null_lt_J": true,
+   "J": 2,
+   "n_kernel": 0,
+   "n_forms": 4,
+   "eq_degrees": [
+    9
+   ],
+   "g": 100,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "r2_status": {
+   "dec_1-10_k1": "OK",
+   "dec_1-10_k1_sym": "OK"
+  }
+ },
+ {
+  "spec": "dec:5/8",
+  "k": 1,
+  "tag": "dec_5-8_k1",
+  "cert": "<LAB>/exact/x3/runs/dec_5-8_k1_cert.json",
+  "cert_sha256": "237f139a8d6f47392432649a2541cde43aacb0fd9277758bcfb2c9d0a9c4c610",
+  "deg_K_cert": 5,
+  "n_tight": 8,
+  "tight_equals_support": true,
+  "full": {
+   "J": 4,
+   "n_kernel": 1,
+   "n_forms": 8,
+   "eq_degrees": [
+    2,
+    2,
+    6
+   ],
+   "g": 64,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "H_S_cert_T_symmetric": true,
+  "sym": {
+   "J": 3,
+   "n_kernel": 0,
+   "n_forms": 6,
+   "eq_degrees": [
+    2,
+    3
+   ],
+   "g": 64,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": {
+   "output_permutation": [
+    2,
+    1,
+    0,
+    3
+   ]
+  },
+  "primary": "dec_5-8_k1_sym",
+  "null": {
+   "dropped": [
+    "00>0",
+    "11>1"
+   ],
+   "J_null": 2,
+   "J_primary": 3,
+   "witness_J_null_lt_J": true,
+   "J": 2,
+   "n_kernel": 0,
+   "n_forms": 4,
+   "eq_degrees": [
+    4
+   ],
+   "g": 64,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "r2_status": {
+   "dec_5-8_k1": "OK",
+   "dec_5-8_k1_sym": "OK"
+  }
+ },
+ {
+  "spec": "dec:2/9",
+  "k": 1,
+  "tag": "dec_2-9_k1",
+  "cert": "<LAB>/exact/x3/runs/dec_2-9_k1_cert.json",
+  "cert_sha256": "2f611ba9934480cd8076f6c4b71414686b5a11404b59a3b46453462181ad427c",
+  "deg_K_cert": 14,
+  "n_tight": 8,
+  "tight_equals_support": true,
+  "full": {
+   "J": 4,
+   "n_kernel": 1,
+   "n_forms": 8,
+   "eq_degrees": [
+    2,
+    2,
+    13
+   ],
+   "g": 81,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "H_S_cert_T_symmetric": true,
+  "sym": {
+   "J": 3,
+   "n_kernel": 0,
+   "n_forms": 6,
+   "eq_degrees": [
+    2,
+    12
+   ],
+   "g": 81,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": {
+   "output_permutation": [
+    2,
+    1,
+    0,
+    3
+   ]
+  },
+  "primary": "dec_2-9_k1_sym",
+  "null": {
+   "dropped": [
+    "00>0",
+    "11>1"
+   ],
+   "J_null": 2,
+   "J_primary": 3,
+   "witness_J_null_lt_J": true,
+   "J": 2,
+   "n_kernel": 0,
+   "n_forms": 4,
+   "eq_degrees": [
+    14
+   ],
+   "g": 81,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "r2_status": {
+   "dec_2-9_k1": "OK",
+   "dec_2-9_k1_sym": "OK"
+  }
+ },
+ {
+  "spec": "rllbec:1/2",
+  "k": 1,
+  "tag": "rllbec_1-2_k1",
+  "cert": "<REPOS>/exact-channel-ceilings/certificates/release-built/rllbec_1-2_k1_cert.json",
+  "cert_sha256": "adbee1a69e9ce21ef6b46cb06b88afbb296d3f792793295a4e88226d18bb3a3a",
+  "deg_K_cert": 1,
+  "n_tight": 5,
+  "tight_equals_support": true,
+  "full": {
+   "J": 2,
+   "n_kernel": 1,
+   "n_forms": 4,
+   "eq_degrees": [
+    1
+   ],
+   "g": 4,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": null,
+  "H_S_cert_T_symmetric": null,
+  "primary": "rllbec_1-2_k1",
+  "null": "none",
+  "r2_status": {
+   "rllbec_1-2_k1": "OK"
+  }
+ },
+ {
+  "spec": "rllbec:1/2",
+  "k": 2,
+  "tag": "rllbec_1-2_k2",
+  "cert": "<REPOS>/exact-channel-ceilings/certificates/release-built/rllbec_1-2_k2_cert.json",
+  "cert_sha256": "c4216b8c51b21f34fab27975b750534c81ba39569ea9c1779cb3d4d6cd170ec1",
+  "deg_K_cert": 11,
+  "n_tight": 8,
+  "tight_equals_support": true,
+  "full": {
+   "J": 3,
+   "n_kernel": 1,
+   "n_forms": 8,
+   "eq_degrees": [
+    3,
+    4
+   ],
+   "g": 8,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": null,
+  "H_S_cert_T_symmetric": null,
+  "primary": "rllbec_1-2_k2",
+  "null": {
+   "dropped": [
+    "010>1"
+   ],
+   "J_null": 2,
+   "J_primary": 3,
+   "witness_J_null_lt_J": true,
+   "J": 2,
+   "n_kernel": 1,
+   "n_forms": 5,
+   "eq_degrees": [
+    5
+   ],
+   "g": 8,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": [
+    "101>0"
+   ]
+  },
+  "r2_status": {
+   "rllbec_1-2_k2": "OK"
+  }
+ },
+ {
+  "spec": "rllbec:1/2",
+  "k": 3,
+  "tag": "rllbec_1-2_k3",
+  "cert": "<LAB>/exact/x3/runs/rllbec_1-2_k3_cert.json",
+  "cert_sha256": "618e6080f63b4ab467f0e092ff845aac3be8ac9bba1c9dff0d9b5face8a63b18",
+  "deg_K_cert": 59,
+  "n_tight": 13,
+  "tight_equals_support": true,
+  "full": {
+   "J": 4,
+   "n_kernel": 2,
+   "n_forms": 14,
+   "eq_degrees": [
+    4,
+    6,
+    8
+   ],
+   "g": 16,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": null,
+  "H_S_cert_T_symmetric": null,
+  "primary": "rllbec_1-2_k3",
+  "null": {
+   "dropped": [
+    "0100>1"
+   ],
+   "J_null": 3,
+   "J_primary": 4,
+   "witness_J_null_lt_J": true,
+   "J": 3,
+   "n_kernel": 2,
+   "n_forms": 9,
+   "eq_degrees": [
+    3,
+    4
+   ],
+   "g": 16,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": [
+    "1001>0"
+   ]
+  },
+  "r2_status": {
+   "rllbec_1-2_k3": "OK"
+  }
+ },
+ {
+  "spec": "rllbec:1/4",
+  "k": 1,
+  "tag": "rllbec_1-4_k1",
+  "cert": "<REPOS>/exact-channel-ceilings/certificates/release-built/rllbec_1-4_k1_cert.json",
+  "cert_sha256": "6a2b99fd6dd4602371039118bb0b6a0216f3a6b720d9189f6092e07d42161736",
+  "deg_K_cert": 3,
+  "n_tight": 5,
+  "tight_equals_support": true,
+  "full": {
+   "J": 2,
+   "n_kernel": 1,
+   "n_forms": 4,
+   "eq_degrees": [
+    3
+   ],
+   "g": 16,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": null,
+  "H_S_cert_T_symmetric": null,
+  "primary": "rllbec_1-4_k1",
+  "null": "none",
+  "r2_status": {
+   "rllbec_1-4_k1": "OK"
+  }
+ },
+ {
+  "spec": "rllbsc:1/4",
+  "k": 1,
+  "tag": "rllbsc_1-4_k1",
+  "cert": "<REPOS>/exact-channel-ceilings/certificates/release-built/rllbsc_1-4_k1_cert.json",
+  "cert_sha256": "cdb284fe2795d3c6352200f407a42a3c75af574bb1ae557d95423883599a7be3",
+  "deg_K_cert": 5,
+  "n_tight": 5,
+  "tight_equals_support": true,
+  "full": {
+   "J": 2,
+   "n_kernel": 1,
+   "n_forms": 5,
+   "eq_degrees": [
+    5
+   ],
+   "g": 8,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": null,
+  "H_S_cert_T_symmetric": null,
+  "primary": "rllbsc_1-4_k1",
+  "null": {
+   "dropped": [
+    "01>0"
+   ],
+   "J_null": 1,
+   "J_primary": 2,
+   "witness_J_null_lt_J": true,
+   "J": 1,
+   "n_kernel": 1,
+   "n_forms": 1,
+   "eq_degrees": [],
+   "g": 1,
+   "exponent_lattice_index": null,
+   "pruned_pairs": []
+  },
+  "r2_status": {
+   "rllbsc_1-4_k1": "OK"
+  }
+ },
+ {
+  "spec": "rllbsc:1/4",
+  "k": 2,
+  "tag": "rllbsc_1-4_k2",
+  "cert": "<LAB>/exact/x3/runs/rllbsc_1-4_k2_cert.json",
+  "cert_sha256": "a97e5452c278d29905cb09af95e4a132208796919c701186ac10a1d6a83ec01e",
+  "deg_K_cert": 48,
+  "n_tight": 8,
+  "tight_equals_support": true,
+  "full": {
+   "J": 3,
+   "n_kernel": 1,
+   "n_forms": 9,
+   "eq_degrees": [
+    8,
+    12
+   ],
+   "g": 16,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": null,
+  "H_S_cert_T_symmetric": null,
+  "primary": "rllbsc_1-4_k2",
+  "null": {
+   "dropped": [
+    "001>0"
+   ],
+   "J_null": 2,
+   "J_primary": 3,
+   "witness_J_null_lt_J": true,
+   "J": 2,
+   "n_kernel": 1,
+   "n_forms": 9,
+   "eq_degrees": [
+    51
+   ],
+   "g": 16,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": [
+    "010>0"
+   ]
+  },
+  "r2_status": {
+   "rllbsc_1-4_k2": "OK"
+  }
+ },
+ {
+  "spec": "rllbsc:1/5",
+  "k": 1,
+  "tag": "rllbsc_1-5_k1",
+  "cert": "<REPOS>/exact-channel-ceilings/certificates/release-built/rllbsc_1-5_k1_cert.json",
+  "cert_sha256": "16e86d58936c4cbaab1309f4eabf3b53f95629542774ea0797ed625cab755946",
+  "deg_K_cert": 13,
+  "n_tight": 5,
+  "tight_equals_support": true,
+  "full": {
+   "J": 2,
+   "n_kernel": 1,
+   "n_forms": 5,
+   "eq_degrees": [
+    13
+   ],
+   "g": 5,
+   "exponent_lattice_index": 1,
+   "pruned_pairs": []
+  },
+  "symmetry": null,
+  "H_S_cert_T_symmetric": null,
+  "primary": "rllbsc_1-5_k1",
+  "null": {
+   "dropped": [
+    "01>0"
+   ],
+   "J_null": 1,
+   "J_primary": 2,
+   "witness_J_null_lt_J": true,
+   "J": 1,
+   "n_kernel": 1,
+   "n_forms": 1,
+   "eq_degrees": [],
+   "g": 1,
+   "exponent_lattice_index": null,
+   "pruned_pairs": []
+  },
+  "r2_status": {
+   "rllbsc_1-5_k1": "OK"
+  }
+ }
+]

@@ -1,0 +1,15 @@
+f = 1 x^(n+m) + 1 x^n + -1 x^m + -2 ; mode n2m ; vectors 8 (running 0..8)
+vec 0 [-2, -1, -1, 1]: nodes 3 leaves 0  (0 s)
+vec 1 [-2, -1, 1, 1]: nodes 4 leaves 1  (0 s)
+  LEAF [= +-f] k(low..high)=[-2, -1, 1, 1]  sample: m=1/2 n=1 p=['0', '1/2', '1', '3/2'] classes=2 positions_forced=True
+vec 2 [-2, 1, -1, 1]: nodes 1 leaves 0  (0 s)
+vec 3 [-2, 1, 1, 1]: nodes 2 leaves 0  (0 s)
+vec 4 [-1, -1, -1, 2]: nodes 2 leaves 0  (0 s)
+vec 5 [-1, -1, 1, 2]: nodes 4 leaves 1  (0 s)
+  LEAF [= +-f*] k(low..high)=[-1, -1, 1, 2]  sample: m=1/2 n=1 p=['0', '1/2', '1', '3/2'] classes=2 positions_forced=True
+vec 6 [-1, 1, -1, 2]: nodes 1 leaves 0  (0 s)
+vec 7 [-1, 1, 1, 2]: nodes 3 leaves 0  (0 s)
+SUMMARY mode n2m vectors 0..8: nodes 20, leaves 2, leaves that are not (+-f or +-f* with forced positions): 0
+LP calls 44 (feasible 22, infeasible with exact Farkas certificate 22)
+DONE 0.0 s
+memcap: exit 0, peak 0.01 GB of 8.00 GB cap

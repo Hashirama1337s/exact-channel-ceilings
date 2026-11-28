@@ -1,0 +1,9 @@
+{
+ "status": "OK",
+ "count": 7,
+ "orbit_degrees_Q": [
+  7
+ ],
+ "spec": "ising",
+ "k": 2
+}

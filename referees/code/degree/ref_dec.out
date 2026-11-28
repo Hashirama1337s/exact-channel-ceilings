@@ -1,0 +1,13 @@
+eps=3/13 theta=-0.53846154 r=0.818630039010302663014340874067
+   closed-form U = 1.021361321343260165311140587564026176906
+   full-space KKT: rho = 1.021361321343260165311140587564026176906  residual = 0.0  |rho-U| = 2.67e-51  T in (0.20396, 0.42297)
+   brute-force max over 2nd-order Markov inputs (float, 6 starts): 1.021361321343  diff to closed form -4.44e-16  p=['0.525670', '0.549864', '0.450136', '0.241977']
+   closed-form p = ['0.6208186', '0.5498644', '0.4501356', '0.3791814']
+   NULL (theta -> eps): KKT residual = 0.18 (must be far from 0)
+eps=5/9 theta=0.11111111 r=1.04696789117038336311066256172
+   closed-form U = 0.6315462924756905232106097015451558710169
+   full-space KKT: rho = 0.6315462924756905232106097015451558710169  residual = 1.34e-51  |rho-U| = 3.34e-51  T in (0.12906, 0.55556)
+   brute-force max over 2nd-order Markov inputs (float, 6 starts): 0.631546292476  diff to closed form -4.44e-16  p=['0.518574', '0.488527', '0.511473', '0.026076']
+   closed-form p = ['0.6767871', '0.4885274', '0.5114726', '0.3232129']
+   NULL (theta -> eps): KKT residual = 0.0635 (must be far from 0)
+memcap: exit 0, peak 0.78 GB of 8.00 GB cap

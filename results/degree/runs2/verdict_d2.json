@@ -1,0 +1,61 @@
+{
+ "A": {
+  "tag": "rllbsc_1-5_k2",
+  "primary": "rllbsc_1-5_k2",
+  "N": 80,
+  "J": 3,
+  "eq_degrees": [
+   10,
+   16
+  ],
+  "g": 25,
+  "orbits": [
+   [
+    20,
+    60
+   ],
+   [
+    1,
+    8,
+    71
+   ],
+   [
+    1,
+    2,
+    5,
+    11,
+    19,
+    42
+   ]
+  ],
+  "inv_agrees": true,
+  "N_null": 84,
+  "null_has_teeth": true,
+  "outcome": "INCONCLUSIVE",
+  "why": "no EXACT certificate with replay PASS (status INCONCLUSIVE: no integer polynomial of degree <= 80 at 5900 digits for the primitive-element candidate)"
+ },
+ "B": {
+  "tag": "ising_k5",
+  "primary": "ising_k5_sym",
+  "N": null,
+  "J": 9,
+  "eq_degrees": [
+   2,
+   5,
+   7,
+   10,
+   13,
+   16,
+   14,
+   29
+  ],
+  "g": 1,
+  "orbits": null,
+  "inv_agrees": null,
+  "N_null": null,
+  "null_has_teeth": false,
+  "outcome": "INCONCLUSIVE",
+  "why": "no conclusive count"
+ },
+ "bar": "INCONCLUSIVE"
+}

@@ -1,0 +1,47 @@
+C0         PASS          toys with hand counts: 12/12 checks
+C7         PASS          20 cells built; certificate degrees equal the sealed table; tight = support; certificate T symmetric where a symmetry exists
+C1         PASS          exact-Q one-unknown engine = modular count: 8/8 (need all, at least 6)
+C2         PASS          formulations 'one' and 'inv' agree on primary systems: 20/20 (need all, at least 15)
+C3         PASS          Singular engine = msolve engine on small systems: 19/19 (need all, at least 5)
+C4         PASS          Theorem D1 count >= deg K on every conclusive system: 30/30
+C5         PASS          deg K is a sub-sum of the Frobenius orbit sizes (3 primes): 20/20
+C6         PASS          R2 Gale formula = generic-forms count: 20/20 (need all, at least 5)
+   cell ising_k1        degK=  1  R1s=    1 EQUAL        R1full=    2 DROP         R2=      1 D1=    1 nullA=N/A orbits=[[1], [1], [1]]
+   cell ising_k2        degK=  7  R1s=    7 EQUAL        R1full=   14 DROP         R2=      7 D1=    7 nullA=REFUTED orbits=[[1, 6], [1, 1, 5], [1, 3, 3]]
+   cell ising_k3        degK= 25  R1s=   25 EQUAL        R1full=   74 DROP         R2=     73 D1=   25 nullA=REFUTED orbits=[[1, 3, 6, 15], [25], [2, 23]]
+   cell ising_k4        degK= 25  R1s=   25 EQUAL        R1full= None INCONCLUSIVE R2=   1016 D1=   50 nullA=REFUTED orbits=[[1, 3, 6, 15], [25], [2, 23]]
+   cell trapdoor_k1     degK=  1  R1s=    1 EQUAL        R1full=    2 DROP         R2=      1 D1=    1 nullA=N/A orbits=[[1], [1], [1]]
+   cell trapdoor_k2     degK= 13  R1s=   13 EQUAL        R1full=   26 DROP         R2=     13 D1=   13 nullA=REFUTED orbits=[[2, 11], [1, 12], [13]]
+   cell trapdoor_k3     degK= 44  R1s=   44 EQUAL        R1full= None INCONCLUSIVE R2=    132 D1=   48 nullA=REFUTED orbits=[[44], [1, 4, 39], [1, 2, 10, 31]]
+   cell dec_1-2_k1      degK=  1  R1s=    1 EQUAL        R1full=    1 EQUAL        R2=      1 D1=    1 nullA=N/A orbits=[[1], [1], [1]]
+   cell dec_1-2_k2      degK= 28  R1s=   28 EQUAL        R1full= None INCONCLUSIVE R2=     48 D1=   28 nullA=REFUTED orbits=[[1, 1, 1, 25], [2, 6, 7, 13], [3, 25]]
+   cell dec_3-7_k1      degK=  8  R1s=    8 EQUAL        R1full=    8 EQUAL        R2=     10 D1=    8 nullA=NOT REFUTED orbits=[[1, 1, 1, 1, 4], [8], [2, 6]]
+   cell dec_1-10_k1     degK=  9  R1s=    9 EQUAL        R1full=   18 DROP         R2=     17 D1=    9 nullA=NOT REFUTED orbits=[[1, 8], [1, 1, 1, 2, 2, 2], [1, 1, 7]]
+   cell dec_5-8_k1      degK=  5  R1s=    5 EQUAL        R1full=   10 DROP         R2=      5 D1=    5 nullA=REFUTED orbits=[[1, 4], [5], [5]]
+   cell dec_2-9_k1      degK= 14  R1s=   14 EQUAL        R1full=   14 EQUAL        R2=     24 D1=   14 nullA=NOT REFUTED orbits=[[1, 13], [1, 2, 3, 4, 4], [1, 2, 3, 4, 4]]
+   cell rllbec_1-2_k1   degK=  1  R1s=    1 EQUAL        R1full=    1 EQUAL        R2=      1 D1=    1 nullA=N/A orbits=[[1], [1], [1]]
+   cell rllbec_1-2_k2   degK= 11  R1s=   11 EQUAL        R1full=   11 EQUAL        R2=     12 D1=   11 nullA=REFUTED orbits=[[3, 8], [1, 1, 4, 5], [1, 1, 2, 2, 5]]
+   cell rllbec_1-2_k3   degK= 59  R1s=   59 EQUAL        R1full=   59 EQUAL        R2=    132 D1=   64 nullA=REFUTED orbits=[[1, 1, 2, 7, 48], [1, 1, 5, 8, 44], [1, 1, 1, 2, 4, 50]]
+   cell rllbec_1-4_k1   degK=  3  R1s=    3 EQUAL        R1full=    3 EQUAL        R2=      3 D1=    3 nullA=N/A orbits=[[1, 2], [3], [3]]
+   cell rllbsc_1-4_k1   degK=  5  R1s=    5 EQUAL        R1full=    5 EQUAL        R2=      5 D1=    5 nullA=REFUTED orbits=[[1, 1, 3], [2, 3], [1, 1, 1, 2]]
+   cell rllbsc_1-4_k2   degK= 48  R1s=   48 EQUAL        R1full=   48 EQUAL        R2=     90 D1=   54 nullA=REFUTED orbits=[[1, 1, 9, 37], [6, 42], [2, 10, 11, 12, 13]]
+   cell rllbsc_1-5_k1   degK= 13  R1s=   13 EQUAL        R1full=   13 EQUAL        R2=     13 D1=   13 nullA=REFUTED orbits=[[1, 3, 4, 5], [13], [1, 2, 2, 8]]
+P1         HOLD          R1s = deg K on the 11 new-content cells: EQUAL 11, DROP 0, INCONCLUSIVE 0, VIOLATION 0
+P1impl     HOLD          R1s = deg K on the 9 implied cells (forced by the degree of one equation): EQUAL 9/9
+P1full     FAILED        full-space R1 = deg K on all 20 cells: EQUAL 10, DROP 7, INCONCLUSIVE 3
+STOP       CONTINUE      stop rule: Ising order 2, 3 outcomes ['EQUAL', 'EQUAL']
+NA         FAIL          NULL-A (one tied pair removed) changes the count: REFUTED 12, NOT REFUTED 3, N/A 5, INCONCLUSIVE 0
+P2a        PASS          R2 >= R1s where both are known: 20/20
+P2b        FAILED        R2 = R1s in every cell (sealed expectation: FAILED): equal in 10/20
+D-a        INFO          descriptive (disclosed, not scored): g * R1s = known deg a in 14/14 cells
+   fresh dec_3-11_k1    degK= 16 R3= 16 HOLD    nullB=14 REFUTED  R1s=16 EQUAL
+   fresh dec_4-9_k1     degK= 10 R3= 10 HOLD    nullB=13 REFUTED  R1s=10 EQUAL
+   fresh dec_7-12_k1    degK=  7 R3=  7 HOLD    nullB=19 REFUTED  R1s=7 EQUAL
+   fresh dec_2-5_k1     degK=  6 R3=  6 HOLD    nullB=7 REFUTED  R1s=6 EQUAL
+   fresh dec_2-7_k1     degK= 10 R3= 10 HOLD    nullB=9 REFUTED  R1s=10 EQUAL
+   fresh dec_5-6_k1     degK=  5 R3=  5 HOLD    nullB=11 REFUTED  R1s=5 EQUAL
+P3         HOLD          R3 deg K = n + |m| on six fresh eps: HOLD 6, FAILED 0, INCONCLUSIVE 0
+NB         PASS          NULL-B (num + den of eps) misses: REFUTED 6/6
+P1x        HOLD          R1s = deg K on the fresh cells (uncertified before this bar): EQUAL 6, DROP 0, INCONCLUSIVE 0, VIOLATION 0
+BAR-D overall: FAILED | controls: PASS
+memcap: exit 0, peak 0.01 GB of 8.00 GB cap

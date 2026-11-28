@@ -1,0 +1,34 @@
+{
+ "spec": "rllbsc:1/5",
+ "k": 2,
+ "n_pairs": 8,
+ "support": [
+  "000>0",
+  "000>1",
+  "001>0",
+  "010>0",
+  "010>1",
+  "100>0",
+  "100>1",
+  "101>0"
+ ],
+ "tight": [
+  "000>0",
+  "000>1",
+  "001>0",
+  "010>0",
+  "010>1",
+  "100>0",
+  "100>1",
+  "101>0"
+ ],
+ "float_U": 0.22828568138021466,
+ "float_U_dual": 0.22828568138097302,
+ "unvisited_contexts": 0,
+ "symmetry": null,
+ "float_T_symmetry_deviation": null,
+ "smallest_support_mass": 0.03861351112153976,
+ "largest_mass_off_support": 0.0,
+ "largest_residual_off_tight": null,
+ "instrument_sha256": "ccba28286f5f8a279702429ff170fdbe73c0424d21f09c7dc49df401d660b4d0"
+}

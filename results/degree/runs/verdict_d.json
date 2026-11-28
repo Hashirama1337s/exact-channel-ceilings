@@ -1,0 +1,957 @@
+{
+ "items": {
+  "C0": {
+   "result": "PASS",
+   "detail": "toys with hand counts: 12/12 checks"
+  },
+  "C7": {
+   "result": "PASS",
+   "detail": "20 cells built; certificate degrees equal the sealed table; tight = support; certificate T symmetric where a symmetry exists"
+  },
+  "C1": {
+   "result": "PASS",
+   "detail": "exact-Q one-unknown engine = modular count: 8/8 (need all, at least 6)"
+  },
+  "C2": {
+   "result": "PASS",
+   "detail": "formulations 'one' and 'inv' agree on primary systems: 20/20 (need all, at least 15)"
+  },
+  "C3": {
+   "result": "PASS",
+   "detail": "Singular engine = msolve engine on small systems: 19/19 (need all, at least 5)"
+  },
+  "C4": {
+   "result": "PASS",
+   "detail": "Theorem D1 count >= deg K on every conclusive system: 30/30"
+  },
+  "C5": {
+   "result": "PASS",
+   "detail": "deg K is a sub-sum of the Frobenius orbit sizes (3 primes): 20/20"
+  },
+  "C6": {
+   "result": "PASS",
+   "detail": "R2 Gale formula = generic-forms count: 20/20 (need all, at least 5)"
+  },
+  "P1": {
+   "result": "HOLD",
+   "detail": "R1s = deg K on the 11 new-content cells: EQUAL 11, DROP 0, INCONCLUSIVE 0, VIOLATION 0"
+  },
+  "P1impl": {
+   "result": "HOLD",
+   "detail": "R1s = deg K on the 9 implied cells (forced by the degree of one equation): EQUAL 9/9"
+  },
+  "P1full": {
+   "result": "FAILED",
+   "detail": "full-space R1 = deg K on all 20 cells: EQUAL 10, DROP 7, INCONCLUSIVE 3"
+  },
+  "STOP": {
+   "result": "CONTINUE",
+   "detail": "stop rule: Ising order 2, 3 outcomes ['EQUAL', 'EQUAL']"
+  },
+  "NA": {
+   "result": "FAIL",
+   "detail": "NULL-A (one tied pair removed) changes the count: REFUTED 12, NOT REFUTED 3, N/A 5, INCONCLUSIVE 0"
+  },
+  "P2a": {
+   "result": "PASS",
+   "detail": "R2 >= R1s where both are known: 20/20"
+  },
+  "P2b": {
+   "result": "FAILED",
+   "detail": "R2 = R1s in every cell (sealed expectation: FAILED): equal in 10/20"
+  },
+  "D-a": {
+   "result": "INFO",
+   "detail": "descriptive (disclosed, not scored): g * R1s = known deg a in 14/14 cells"
+  },
+  "P3": {
+   "result": "HOLD",
+   "detail": "R3 deg K = n + |m| on six fresh eps: HOLD 6, FAILED 0, INCONCLUSIVE 0"
+  },
+  "NB": {
+   "result": "PASS",
+   "detail": "NULL-B (num + den of eps) misses: REFUTED 6/6"
+  },
+  "P1x": {
+   "result": "HOLD",
+   "detail": "R1s = deg K on the fresh cells (uncertified before this bar): EQUAL 6, DROP 0, INCONCLUSIVE 0, VIOLATION 0"
+  }
+ },
+ "cells": {
+  "ising_k1": {
+   "deg_K": 1,
+   "primary": "ising_k1_sym",
+   "R1s": 1,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 2,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "DROP",
+   "mult_primary": 1,
+   "orbits_primary": [
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "g": 1,
+   "R1a": 1,
+   "deg_a_known": 1,
+   "uni": {
+    "ising_k1_sym": [
+     1,
+     [
+      1
+     ]
+    ]
+   },
+   "R2": 1,
+   "R2_status": "OK",
+   "R2_second_engine": 1,
+   "D1_generic_constants": 1,
+   "null_A": "N/A"
+  },
+  "ising_k2": {
+   "deg_K": 7,
+   "primary": "ising_k2_sym",
+   "R1s": 7,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 14,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "DROP",
+   "mult_primary": 7,
+   "orbits_primary": [
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     1,
+     5
+    ],
+    [
+     1,
+     3,
+     3
+    ]
+   ],
+   "g": 1,
+   "R1a": 7,
+   "deg_a_known": 7,
+   "uni": {
+    "ising_k2_sym": [
+     7,
+     [
+      7
+     ]
+    ]
+   },
+   "R2": 7,
+   "R2_status": "OK",
+   "R2_second_engine": 7,
+   "D1_generic_constants": 7,
+   "null_A": "REFUTED",
+   "null_count": 1,
+   "null_status": "OK"
+  },
+  "ising_k3": {
+   "deg_K": 25,
+   "primary": "ising_k3_sym",
+   "R1s": 25,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 74,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "DROP",
+   "mult_primary": 25,
+   "orbits_primary": [
+    [
+     1,
+     3,
+     6,
+     15
+    ],
+    [
+     25
+    ],
+    [
+     2,
+     23
+    ]
+   ],
+   "g": 1,
+   "R1a": 25,
+   "deg_a_known": 25,
+   "R2": 73,
+   "R2_status": "OK",
+   "R2_second_engine": 73,
+   "D1_generic_constants": 25,
+   "null_A": "REFUTED",
+   "null_count": 24,
+   "null_status": "OK"
+  },
+  "ising_k4": {
+   "deg_K": 25,
+   "primary": "ising_k4_sym",
+   "R1s": 25,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": null,
+   "R1_full_status": "WALL",
+   "R1_full_outcome": "INCONCLUSIVE",
+   "mult_primary": 25,
+   "orbits_primary": [
+    [
+     1,
+     3,
+     6,
+     15
+    ],
+    [
+     25
+    ],
+    [
+     2,
+     23
+    ]
+   ],
+   "g": 1,
+   "R1a": 25,
+   "deg_a_known": 25,
+   "R2": 1016,
+   "R2_status": "OK",
+   "R2_second_engine": 1016,
+   "D1_generic_constants": 50,
+   "null_A": "REFUTED",
+   "null_count": 209,
+   "null_status": "OK"
+  },
+  "trapdoor_k1": {
+   "deg_K": 1,
+   "primary": "trapdoor_k1_sym",
+   "R1s": 1,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 2,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "DROP",
+   "mult_primary": 1,
+   "orbits_primary": [
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "g": 1,
+   "R1a": 1,
+   "deg_a_known": 1,
+   "uni": {
+    "trapdoor_k1_sym": [
+     1,
+     [
+      1
+     ]
+    ]
+   },
+   "R2": 1,
+   "R2_status": "OK",
+   "R2_second_engine": 1,
+   "D1_generic_constants": 1,
+   "null_A": "N/A"
+  },
+  "trapdoor_k2": {
+   "deg_K": 13,
+   "primary": "trapdoor_k2_sym",
+   "R1s": 13,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 26,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "DROP",
+   "mult_primary": 13,
+   "orbits_primary": [
+    [
+     2,
+     11
+    ],
+    [
+     1,
+     12
+    ],
+    [
+     13
+    ]
+   ],
+   "g": 1,
+   "R1a": 13,
+   "deg_a_known": 13,
+   "uni": {
+    "trapdoor_k2_sym": [
+     13,
+     [
+      13
+     ]
+    ]
+   },
+   "R2": 13,
+   "R2_status": "OK",
+   "R2_second_engine": 13,
+   "D1_generic_constants": 13,
+   "null_A": "REFUTED",
+   "null_count": 1,
+   "null_status": "OK"
+  },
+  "trapdoor_k3": {
+   "deg_K": 44,
+   "primary": "trapdoor_k3_sym",
+   "R1s": 44,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": null,
+   "R1_full_status": "WALL",
+   "R1_full_outcome": "INCONCLUSIVE",
+   "mult_primary": 44,
+   "orbits_primary": [
+    [
+     44
+    ],
+    [
+     1,
+     4,
+     39
+    ],
+    [
+     1,
+     2,
+     10,
+     31
+    ]
+   ],
+   "g": 1,
+   "R1a": 44,
+   "deg_a_known": null,
+   "R2": 132,
+   "R2_status": "OK",
+   "R2_second_engine": 132,
+   "D1_generic_constants": 48,
+   "null_A": "REFUTED",
+   "null_count": 704,
+   "null_status": "OK"
+  },
+  "dec_1-2_k1": {
+   "deg_K": 1,
+   "primary": "dec_1-2_k1_sym",
+   "R1s": 1,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 1,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "EQUAL",
+   "mult_primary": 1,
+   "orbits_primary": [
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "g": 4,
+   "R1a": 4,
+   "deg_a_known": 4,
+   "R2": 1,
+   "R2_status": "OK",
+   "R2_second_engine": 1,
+   "D1_generic_constants": 1,
+   "null_A": "N/A"
+  },
+  "dec_1-2_k2": {
+   "deg_K": 28,
+   "primary": "dec_1-2_k2_sym",
+   "R1s": 28,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": null,
+   "R1_full_status": "WALL",
+   "R1_full_outcome": "INCONCLUSIVE",
+   "mult_primary": 28,
+   "orbits_primary": [
+    [
+     1,
+     1,
+     1,
+     25
+    ],
+    [
+     2,
+     6,
+     7,
+     13
+    ],
+    [
+     3,
+     25
+    ]
+   ],
+   "g": 8,
+   "R1a": 224,
+   "deg_a_known": 224,
+   "R2": 48,
+   "R2_status": "OK",
+   "R2_second_engine": 48,
+   "D1_generic_constants": 28,
+   "null_A": "REFUTED",
+   "null_count": 20,
+   "null_status": "OK"
+  },
+  "dec_3-7_k1": {
+   "deg_K": 8,
+   "primary": "dec_3-7_k1_sym",
+   "R1s": 8,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 8,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "EQUAL",
+   "mult_primary": 8,
+   "orbits_primary": [
+    [
+     1,
+     1,
+     1,
+     1,
+     4
+    ],
+    [
+     8
+    ],
+    [
+     2,
+     6
+    ]
+   ],
+   "g": 49,
+   "R1a": 392,
+   "deg_a_known": null,
+   "R2": 10,
+   "R2_status": "OK",
+   "R2_second_engine": 10,
+   "D1_generic_constants": 8,
+   "null_A": "NOT REFUTED",
+   "null_count": 8,
+   "null_status": "OK"
+  },
+  "dec_1-10_k1": {
+   "deg_K": 9,
+   "primary": "dec_1-10_k1_sym",
+   "R1s": 9,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 18,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "DROP",
+   "mult_primary": 9,
+   "orbits_primary": [
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     1,
+     1,
+     2,
+     2,
+     2
+    ],
+    [
+     1,
+     1,
+     7
+    ]
+   ],
+   "g": 100,
+   "R1a": 900,
+   "deg_a_known": null,
+   "R2": 17,
+   "R2_status": "OK",
+   "R2_second_engine": 17,
+   "D1_generic_constants": 9,
+   "null_A": "NOT REFUTED",
+   "null_count": 9,
+   "null_status": "OK"
+  },
+  "dec_5-8_k1": {
+   "deg_K": 5,
+   "primary": "dec_5-8_k1_sym",
+   "R1s": 5,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 10,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "DROP",
+   "mult_primary": 5,
+   "orbits_primary": [
+    [
+     1,
+     4
+    ],
+    [
+     5
+    ],
+    [
+     5
+    ]
+   ],
+   "g": 64,
+   "R1a": 320,
+   "deg_a_known": 320,
+   "R2": 5,
+   "R2_status": "OK",
+   "R2_second_engine": 5,
+   "D1_generic_constants": 5,
+   "null_A": "REFUTED",
+   "null_count": 4,
+   "null_status": "OK"
+  },
+  "dec_2-9_k1": {
+   "deg_K": 14,
+   "primary": "dec_2-9_k1_sym",
+   "R1s": 14,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 14,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "EQUAL",
+   "mult_primary": 14,
+   "orbits_primary": [
+    [
+     1,
+     13
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     4
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     4
+    ]
+   ],
+   "g": 81,
+   "R1a": 1134,
+   "deg_a_known": null,
+   "R2": 24,
+   "R2_status": "OK",
+   "R2_second_engine": 24,
+   "D1_generic_constants": 14,
+   "null_A": "NOT REFUTED",
+   "null_count": 14,
+   "null_status": "OK"
+  },
+  "rllbec_1-2_k1": {
+   "deg_K": 1,
+   "primary": "rllbec_1-2_k1",
+   "R1s": 1,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 1,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "EQUAL",
+   "mult_primary": 1,
+   "orbits_primary": [
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "g": 4,
+   "R1a": 4,
+   "deg_a_known": 4,
+   "uni": {
+    "rllbec_1-2_k1": [
+     1,
+     [
+      1
+     ]
+    ]
+   },
+   "R2": 1,
+   "R2_status": "OK",
+   "R2_second_engine": 1,
+   "D1_generic_constants": 1,
+   "null_A": "N/A"
+  },
+  "rllbec_1-2_k2": {
+   "deg_K": 11,
+   "primary": "rllbec_1-2_k2",
+   "R1s": 11,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 11,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "EQUAL",
+   "mult_primary": 11,
+   "orbits_primary": [
+    [
+     3,
+     8
+    ],
+    [
+     1,
+     1,
+     4,
+     5
+    ],
+    [
+     1,
+     1,
+     2,
+     2,
+     5
+    ]
+   ],
+   "g": 8,
+   "R1a": 88,
+   "deg_a_known": 88,
+   "R2": 12,
+   "R2_status": "OK",
+   "R2_second_engine": 12,
+   "D1_generic_constants": 11,
+   "null_A": "REFUTED",
+   "null_count": 5,
+   "null_status": "OK"
+  },
+  "rllbec_1-2_k3": {
+   "deg_K": 59,
+   "primary": "rllbec_1-2_k3",
+   "R1s": 59,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 59,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "EQUAL",
+   "mult_primary": 59,
+   "orbits_primary": [
+    [
+     1,
+     1,
+     2,
+     7,
+     48
+    ],
+    [
+     1,
+     1,
+     5,
+     8,
+     44
+    ],
+    [
+     1,
+     1,
+     1,
+     2,
+     4,
+     50
+    ]
+   ],
+   "g": 16,
+   "R1a": 944,
+   "deg_a_known": 944,
+   "R2": 132,
+   "R2_status": "OK",
+   "R2_second_engine": 132,
+   "D1_generic_constants": 64,
+   "null_A": "REFUTED",
+   "null_count": 12,
+   "null_status": "OK"
+  },
+  "rllbec_1-4_k1": {
+   "deg_K": 3,
+   "primary": "rllbec_1-4_k1",
+   "R1s": 3,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 3,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "EQUAL",
+   "mult_primary": 3,
+   "orbits_primary": [
+    [
+     1,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "g": 16,
+   "R1a": 48,
+   "deg_a_known": 48,
+   "uni": {
+    "rllbec_1-4_k1": [
+     3,
+     [
+      3
+     ]
+    ]
+   },
+   "R2": 3,
+   "R2_status": "OK",
+   "R2_second_engine": 3,
+   "D1_generic_constants": 3,
+   "null_A": "N/A"
+  },
+  "rllbsc_1-4_k1": {
+   "deg_K": 5,
+   "primary": "rllbsc_1-4_k1",
+   "R1s": 5,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 5,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "EQUAL",
+   "mult_primary": 5,
+   "orbits_primary": [
+    [
+     1,
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ]
+   ],
+   "g": 8,
+   "R1a": 40,
+   "deg_a_known": 40,
+   "uni": {
+    "rllbsc_1-4_k1": [
+     5,
+     [
+      5
+     ]
+    ]
+   },
+   "R2": 5,
+   "R2_status": "OK",
+   "R2_second_engine": 5,
+   "D1_generic_constants": 5,
+   "null_A": "REFUTED",
+   "null_count": 1,
+   "null_status": "OK"
+  },
+  "rllbsc_1-4_k2": {
+   "deg_K": 48,
+   "primary": "rllbsc_1-4_k2",
+   "R1s": 48,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 48,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "EQUAL",
+   "mult_primary": 48,
+   "orbits_primary": [
+    [
+     1,
+     1,
+     9,
+     37
+    ],
+    [
+     6,
+     42
+    ],
+    [
+     2,
+     10,
+     11,
+     12,
+     13
+    ]
+   ],
+   "g": 16,
+   "R1a": 768,
+   "deg_a_known": null,
+   "R2": 90,
+   "R2_status": "OK",
+   "R2_second_engine": 90,
+   "D1_generic_constants": 54,
+   "null_A": "REFUTED",
+   "null_count": 51,
+   "null_status": "OK"
+  },
+  "rllbsc_1-5_k1": {
+   "deg_K": 13,
+   "primary": "rllbsc_1-5_k1",
+   "R1s": 13,
+   "R1s_status": "OK",
+   "R1s_outcome": "EQUAL",
+   "R1_full": 13,
+   "R1_full_status": "OK",
+   "R1_full_outcome": "EQUAL",
+   "mult_primary": 13,
+   "orbits_primary": [
+    [
+     1,
+     3,
+     4,
+     5
+    ],
+    [
+     13
+    ],
+    [
+     1,
+     2,
+     2,
+     8
+    ]
+   ],
+   "g": 5,
+   "R1a": 65,
+   "deg_a_known": null,
+   "uni": {
+    "rllbsc_1-5_k1": [
+     13,
+     [
+      13
+     ]
+    ]
+   },
+   "R2": 13,
+   "R2_status": "OK",
+   "R2_second_engine": 13,
+   "D1_generic_constants": 13,
+   "null_A": "REFUTED",
+   "null_count": 1,
+   "null_status": "OK"
+  }
+ },
+ "fresh": {
+  "dec_3-11_k1": {
+   "eps": "3/11",
+   "deg_K": 16,
+   "R3_pred": 16,
+   "null_B_value": 14,
+   "outcome": "HOLD",
+   "null_B": "REFUTED",
+   "R1s": 16,
+   "R1s_outcome": "EQUAL",
+   "U": "0.97367775248440875833276101604338063336",
+   "replay": true
+  },
+  "dec_4-9_k1": {
+   "eps": "4/9",
+   "deg_K": 10,
+   "R3_pred": 10,
+   "null_B_value": 13,
+   "outcome": "HOLD",
+   "null_B": "REFUTED",
+   "R1s": 10,
+   "R1s_outcome": "EQUAL",
+   "U": "0.77054081859426476358197257744463862337",
+   "replay": true
+  },
+  "dec_7-12_k1": {
+   "eps": "7/12",
+   "deg_K": 7,
+   "R3_pred": 7,
+   "null_B_value": 19,
+   "outcome": "HOLD",
+   "null_B": "REFUTED",
+   "R1s": 7,
+   "R1s_outcome": "EQUAL",
+   "U": "0.59577665519513927661731383627536791265",
+   "replay": true
+  },
+  "dec_2-5_k1": {
+   "eps": "2/5",
+   "deg_K": 6,
+   "R3_pred": 6,
+   "null_B_value": 7,
+   "outcome": "HOLD",
+   "null_B": "REFUTED",
+   "R1s": 6,
+   "R1s_outcome": "EQUAL",
+   "U": "0.82441219682120741576373853848734774905",
+   "replay": true
+  },
+  "dec_2-7_k1": {
+   "eps": "2/7",
+   "deg_K": 10,
+   "R3_pred": 10,
+   "null_B_value": 9,
+   "outcome": "HOLD",
+   "null_B": "REFUTED",
+   "R1s": 10,
+   "R1s_outcome": "EQUAL",
+   "U": "0.95877043717988379402234027158337916137",
+   "replay": true
+  },
+  "dec_5-6_k1": {
+   "eps": "5/6",
+   "deg_K": 5,
+   "R3_pred": 5,
+   "null_B_value": 11,
+   "outcome": "HOLD",
+   "null_B": "REFUTED",
+   "R1s": 5,
+   "R1s_outcome": "EQUAL",
+   "U": "0.25293447671298713036804507273491104341",
+   "replay": true
+  }
+ },
+ "controls_all": true,
+ "content": {
+  "P1": "HOLD",
+  "P1impl": "HOLD",
+  "P1full": "FAILED",
+  "P1x": "HOLD",
+  "P2a": "PASS",
+  "P2b": "FAILED",
+  "P3": "HOLD",
+  "NA": "FAIL",
+  "NB": "PASS",
+  "STOP": "CONTINUE"
+ },
+ "bar": "FAILED",
+ "expected_false": []
+}

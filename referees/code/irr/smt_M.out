@@ -1,0 +1,15 @@
+z3 5.4.1
+family c = (1, 1, -1, -2): sum sq 7, vectors 8 (by length: {4: 8})
+  f as vector (-2, -1, 1, 1); mirror with positive top (-1, -1, 1, 2)
+  k=(-2, -1, -1, 1) : UNSAT
+  k=(-2, -1, 1, 1) excluded cell p1=m,p2=n: UNSAT
+  k=(-2, 1, -1, 1) : UNSAT
+  k=(-2, 1, 1, 1) : UNSAT
+  k=(-1, -1, -1, 2) : UNSAT
+  k=(-1, -1, 1, 2) excluded cell p1=m,p2=n: UNSAT
+  k=(-1, 1, -1, 2) : UNSAT
+  k=(-1, 1, 1, 2) : UNSAT
+  vectors 8, vectors-with-solutions-off-f/-f* total models 0, sec 0.1
+RESULT: ONLY f AND MIRROR
+DONE
+memcap: exit 0, peak 0.03 GB of 8.00 GB cap

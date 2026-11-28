@@ -1,0 +1,53 @@
+{
+ "format": "d-count-1",
+ "system": "toy/toy1.json",
+ "system_sha256": "f1da8640b2d3de0ae4a09d4897b31bfc99d3eb0cbf2595217aa66b08ef639832",
+ "spec": "toy1",
+ "k": 0,
+ "mode": "actual",
+ "seed": 20261128,
+ "primes": [
+  536870909,
+  536870879,
+  536870869
+ ],
+ "per_prime": [
+  {
+   "p": 536870909,
+   "status": "OK",
+   "count": 2,
+   "count_mult": 2,
+   "orbit_degrees": [
+    1,
+    1
+   ],
+   "sec": 0.02
+  },
+  {
+   "p": 536870879,
+   "status": "OK",
+   "count": 2,
+   "count_mult": 2,
+   "orbit_degrees": [
+    1,
+    1
+   ],
+   "sec": 0.0
+  },
+  {
+   "p": 536870869,
+   "status": "OK",
+   "count": 2,
+   "count_mult": 2,
+   "orbit_degrees": [
+    1,
+    1
+   ],
+   "sec": 0.0
+  }
+ ],
+ "status": "OK",
+ "count": 2,
+ "count_mult": 2,
+ "instrument_sha256": "a439d23e3ce33d2194583d04eb5d08c06372d6a09af1fa5bf7e39bdbc277a805"
+}

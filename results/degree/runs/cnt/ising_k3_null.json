@@ -1,0 +1,61 @@
+{
+ "format": "d-count-2",
+ "system": "runs/null/ising_k3.json",
+ "system_sha256": "4dddcd9ae7467ab5f66f73fdee39a13109f5249fa513abbff57cdf975514b242",
+ "spec": "ising",
+ "k": 3,
+ "mode": "actual",
+ "seed": 20261128,
+ "primes": [
+  536870909,
+  536870879,
+  536870869
+ ],
+ "status": "OK",
+ "count": 24,
+ "count_mult": 24,
+ "per_prime": [
+  {
+   "p": 536870909,
+   "status": "OK",
+   "count": 24,
+   "count_mult": 24,
+   "orbit_degrees": [
+    1,
+    1,
+    1,
+    1,
+    10,
+    10
+   ],
+   "sec": 0.0
+  },
+  {
+   "p": 536870879,
+   "status": "OK",
+   "count": 24,
+   "count_mult": 24,
+   "orbit_degrees": [
+    1,
+    8,
+    15
+   ],
+   "sec": 0.0
+  },
+  {
+   "p": 536870869,
+   "status": "OK",
+   "count": 24,
+   "count_mult": 24,
+   "orbit_degrees": [
+    1,
+    2,
+    2,
+    4,
+    15
+   ],
+   "sec": 0.0
+  }
+ ],
+ "instrument_sha256": "13e7d1247a48ff6241504a65106fdf45ff88bac2518e90e06fc9773bdd928729"
+}

@@ -1,0 +1,54 @@
+{
+ "format": "d-system-2",
+ "spec": "ising",
+ "k": 2,
+ "pairs": [
+  "001>1",
+  "011>0",
+  "100>1",
+  "110>0"
+ ],
+ "J": 1,
+ "n_kernel": 0,
+ "n_pairs": 4,
+ "pruned_pairs": [],
+ "sym_requested": true,
+ "symmetry": {
+  "output_permutation": [
+   1,
+   0
+  ]
+ },
+ "n_T_entries": 8,
+ "n_contexts": 4,
+ "n_forms": 1,
+ "forms": [
+  [
+   1
+  ]
+ ],
+ "mass_form": [
+  4
+ ],
+ "mass_den": 1,
+ "equations": [],
+ "a_equation": {
+  "E": {},
+  "rhs": "64/27",
+  "s": 4
+ },
+ "g": 4,
+ "exponent_lattice_index": null,
+ "max_abs_exponent": 0,
+ "eq_degrees": [],
+ "primes": [
+  2,
+  3
+ ],
+ "model_pairs": 16,
+ "model_states": 8,
+ "null_dropped": [
+  "000>0",
+  "111>1"
+ ]
+}

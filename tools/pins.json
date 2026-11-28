@@ -795,6 +795,2421 @@
    "path": "lean/IcfA2Teeth.lean",
    "sha256": "c590ec6f673e895789f99a7fd99809389b987d4ff2b153bc8618f44bd556dcb4",
    "source": "sha256 of the lab file (ledger-recorded hash prefix c590ec6f673e8957 checked at build)"
+  },
+  {
+   "path": "bars/BAR-D.md",
+   "sha256": "9671c71671ab03b275ab6707091404c04329f6c303131535173b52e9f0643492",
+   "source": "sha256 of the lab file (recorded hash prefix 9671c71671ab checked at build)"
+  },
+  {
+   "path": "bars/verdict_d.py",
+   "sha256": "dfebeaf6ebe9b2c99addbadca059486ab69c5ebbc3d9a893c8ff554110cf8536",
+   "source": "sha256 of the lab file (recorded hash prefix dfebeaf6ebe9 checked at build)"
+  },
+  {
+   "path": "bars/BAR-D2.md",
+   "sha256": "a5f110e86987b16c064ad7591173dba7a398ef06e1302abcee675c835f6c6d0c",
+   "source": "sha256 of the lab file (recorded hash prefix a5f110e86987 checked at build)"
+  },
+  {
+   "path": "bars/verdict_d2.py",
+   "sha256": "56895a28ba42ce707fa6b73141d32be23f39edcedad3ed00336cff6eff5aa2db",
+   "source": "sha256 of the lab file (recorded hash prefix 56895a28ba42 checked at build)"
+  },
+  {
+   "path": "bars/BAR-D2-amend1.md",
+   "sha256": "8b68721e96a2ac11639f79f1d8056bca933ea4eb22bd5e05c7b59ffdcb1b6bf2",
+   "source": "sha256 of the lab file (recorded hash prefix 8b68721e96a2 checked at build)"
+  },
+  {
+   "path": "bars/REPORT-LANE-D.md",
+   "sha256": "343a7fbde232651c3db33626bbb6fd0701e3e22e365c59a310f12e3a99b99949",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "bars/run_d.sh",
+   "sha256": "573a84f2c7a489330c8f24e311b18a54ebde6dce4832666b991dedc69e1093b5",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "bars/run_d2.sh",
+   "sha256": "4bb4a7850da9860e206d1f51a8c776189995642b424fd525d3c5706b248853f2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "proofs/PROOF-D.md",
+   "sha256": "c16703830d19644302f1c0b62ee1ec9b6e34a35787410d221db6b0fb56d9b31c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "proofs/PROOF-IRR.md",
+   "sha256": "f76c98d0844101cad16333960277c930fdd8337624b5fd4e81b7a0d75073bfe9",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/REFEREE-D-1.md",
+   "sha256": "c6b26f3d5756f5309c8b2930e04fee83e5cf7c5c26f6a0214464ff1a9e5ec4de",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/BLIND-D-1.md",
+   "sha256": "fe256e175914dae91d0f77055fb7d0e7a77673364b922c3a679ba28a636f9723",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/REFEREE-IRR-1.md",
+   "sha256": "efb6322305650c81dbf5dd5580a0d2d0ea7bb78926622e515dcde08fec9dc2c4",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "certificates/dec_3-11_k1_cert.json",
+   "sha256": "964169d83f2afbc4219984ff1e5f76712228454348020114a4cabb4124f9cd89",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "certificates/dec_4-9_k1_cert.json",
+   "sha256": "90d311b9aa158cc9cc772a8d765ec6c2a11e977573e2a27b1fe30424bb372c65",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "certificates/dec_7-12_k1_cert.json",
+   "sha256": "c6cead3d231b52c1b456234d6e470178d8840a5ee380b89dcee3e37b2996e436",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "certificates/dec_2-5_k1_cert.json",
+   "sha256": "f9dc761bff6954d5051bde5a7bd115a70026361064ec732ebc519ad208a96e46",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "certificates/dec_2-7_k1_cert.json",
+   "sha256": "3e8f05cbd36ee37f7f2e43f499c8f8e14aaa5e07fb6fb7ad5e43f251e76bfab8",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "certificates/dec_5-6_k1_cert.json",
+   "sha256": "336fc636a66c9a966bd7e457c26c1c0c0adc954535b08af1b2dab8c3e4684ff3",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "certificates/referee-posthoc/dec_3-13_k1_cert.json",
+   "sha256": "5ca748f8d4498fca801a3a6c9d4d97b6d6ab641ce6bc89f841d87ecc09517146",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/referee-posthoc/dec_3-13_k1.json",
+   "sha256": "b726d88576c06a4b8d61bd460c88a41522af03b0fd7cbe86965c7886f04e2bbc",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/referee-posthoc/replay_dec_3-13_k1.json",
+   "sha256": "f56423c6b3a94fdb9a6e1bdbe3241b216f1db71fd86850ae1b9186d5698e8e9d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "certificates/referee-posthoc/dec_5-9_k1_cert.json",
+   "sha256": "90166e52394a073bcd209f49e38c43cf3c79df7a1498294c7534b2e37fe05e85",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/referee-posthoc/dec_5-9_k1.json",
+   "sha256": "14000f4279df42ece3be335d18bad30bd98c39740af0c346d87ba6e1ea4a718f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/referee-posthoc/replay_dec_5-9_k1.json",
+   "sha256": "adc9ac73b6d93db860a36e1e36908a7b738a7c38d87bb65cad45e747cbd0c0bf",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/build.json",
+   "sha256": "af3b841edc442e08dcec0e38c608f247de059f6c8cb340e9b73d89276be160e7",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/build_fresh.json",
+   "sha256": "1e031e8340cdc2c4f82a939f39ce338d1f9ee4cd4e791bfb7214a0dccccb0d48",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/build_hashes.json",
+   "sha256": "9a6e10cbe5dc69e120ec9b556f7dd78de6e7f103d6f4f742024975f2d94617d0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/build_hashes_fresh.json",
+   "sha256": "9a6e10cbe5dc69e120ec9b556f7dd78de6e7f103d6f4f742024975f2d94617d0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/degree/runs/fresh.log",
+   "sha256": "6060a9d5f61e27ad1f2de69b21d9b62df77409e57ee90dbf5aadeb5ff16ace83",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/degree/runs/main.log",
+   "sha256": "b3aa1a0c2633a21f22aadf4bc6eaf42b5683588fc67a8fe3e2c06c88d057c692",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/verdict_d.json",
+   "sha256": "f664a16a44eb21253917d66d19078d27f94fbc29febe0435cb022279664bb1d7",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/degree/runs/verdict_d.out",
+   "sha256": "9067f37c09c299f7394168a3674eaa51c50121f47635766f92f43ec1bcf26325",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-10_k1_actual.json",
+   "sha256": "0b027f0de1585dad7e51a5bb140e3c7bfcf1ccf4ac19c28eb67d919a34753f47",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-10_k1_null.json",
+   "sha256": "3b0a817d5a61ea483ad02d43fd78770ebb90fd398c074732ded9afbfc9307caa",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-10_k1_sym_actual.json",
+   "sha256": "f59b9c83d7fe1755abe0d6f131e16ab50d5ede6507f4954d4d7a6431f63f9902",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-10_k1_sym_actual_inv.json",
+   "sha256": "f59b9c83d7fe1755abe0d6f131e16ab50d5ede6507f4954d4d7a6431f63f9902",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-10_k1_sym_genconst.json",
+   "sha256": "af1b549558418ddb285d8d469f817a2a03d7e6412b0a2d05967d92c415cf6c04",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-10_k1_sym_genforms.json",
+   "sha256": "e4d9b61d5ea16d3196b8c724baef3093a5c4bba025d8b8e6d94967df56ca50bb",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-10_k1_sym_singular.json",
+   "sha256": "fe0233bfff0765f5343c94a15e2c0c454d8d89ac6d8fc0316e3fd1fecafb99e7",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-2_k1_actual.json",
+   "sha256": "9068bb9ace897738364b2ff82e6549c76fbc6cac293e3552ecb735d84628f616",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-2_k1_null.json",
+   "sha256": "69b4f097f36ff5a2f03061f513053f9a62c6722d28e7cfeaa538c2b8b8d963fc",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-2_k1_sym_actual.json",
+   "sha256": "09cdc1f2288174719c9a4ee2fd333d322fb9592639d6cc576486ce7d62d883f8",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-2_k1_sym_actual_inv.json",
+   "sha256": "09cdc1f2288174719c9a4ee2fd333d322fb9592639d6cc576486ce7d62d883f8",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-2_k1_sym_genconst.json",
+   "sha256": "611b0440d22f6accd0d9d2cf03e414393f417f82a8e355bceed2d9fdcaa1518a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-2_k1_sym_genforms.json",
+   "sha256": "dcbb26c6b2d4f439d7a552f91ee7a72a4171f64dd2646424cb0df2a5c29017e5",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-2_k1_sym_singular.json",
+   "sha256": "9c7438f217a9fe5a819ec37783eff3303d68be2cb1c38bd88b136c137d8033cd",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-2_k2_actual.json",
+   "sha256": "2d851deb85c21350057c86a7b4a721ee4e7ac836897e36f5f5810c9d5918f494",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-2_k2_null.json",
+   "sha256": "dc9f1f3d9ac522b4a5998d9686c206f019af479a37e453413a0c5b8f19e2aeb6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-2_k2_sym_actual.json",
+   "sha256": "558f0592175cedf0d597f1c67ea11aa67a26635807c861bf65d41c6c4fa5f04c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-2_k2_sym_actual_inv.json",
+   "sha256": "48d5f9484acfeff680383fa6ef3012366cf47155ded03e16f6f1c3fa93ab59fe",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-2_k2_sym_genconst.json",
+   "sha256": "b2a7831dcc35886f1312e82db62945b6bfeef3b790e7645e79aa0de01aacf901",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_1-2_k2_sym_genforms.json",
+   "sha256": "f78cc9d708f34b2d5fad28aa3c000179dbe0bdf41b669eda2d8b1c59a87a6d2d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_2-5_k1_actual.json",
+   "sha256": "cb6d13f4455766cf7d5e3a6de5f9a4287e87cd247e5b0074b8c4a8399f1f0671",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_2-5_k1_null.json",
+   "sha256": "4b2aa5d2abd1654602c7fdcd94859f4e94c822f737aac788b1807ed0ba2c2d5b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_2-5_k1_sym_actual.json",
+   "sha256": "953610eca24df9f504771d9ff24fd3112d04e627a260e7580c2c500a65c6c3b0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_2-5_k1_sym_singular.json",
+   "sha256": "c61f9d76ca0375c2b92474317965dd3d3c4847bd9e24d34185601c00633e5cbe",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_2-7_k1_actual.json",
+   "sha256": "52d4632cc0c625532b2442a92e8b588d1c4154aca2f5db1149a9b23db907a83c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_2-7_k1_null.json",
+   "sha256": "cf87f9ffb6801178be3d5e7749feda77ec8b94c9678a79da6cbb9c1531f28baf",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_2-7_k1_sym_actual.json",
+   "sha256": "71bc870323d453379aa30e01495deb8f31a8f46ed743f0881f123aaeb144030d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_2-7_k1_sym_singular.json",
+   "sha256": "4ae9d22b1e6b75b8ddcea5123fcbca59fd11c7494605e4aa6ce1673b289e81fd",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_2-9_k1_actual.json",
+   "sha256": "9172e4892f611db22fba3b2f4c0f90480adc962ec08ef4c923be0e72eafbc748",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_2-9_k1_null.json",
+   "sha256": "fcb6e78d0fb44cc7f8fec56b31bacd69a71810052f74d5f42a9e1bbdd77e12af",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_2-9_k1_sym_actual.json",
+   "sha256": "ff0d1de9399af88cf7b440ca9bbebabd27724ded9c3d598dbe3d65c59203c4c2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_2-9_k1_sym_actual_inv.json",
+   "sha256": "ff0d1de9399af88cf7b440ca9bbebabd27724ded9c3d598dbe3d65c59203c4c2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_2-9_k1_sym_genconst.json",
+   "sha256": "1e612ab936ebecbc60b56e314720c5873ef82b3659e50f0481274f8e86844101",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_2-9_k1_sym_genforms.json",
+   "sha256": "fa593f50cafa0f722ff27b026e94efd4798bb759d820d7324795dead805ab0ce",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_2-9_k1_sym_singular.json",
+   "sha256": "93725e19a6413eef0e7fc1da0469da23a15be42437c1483cf47044b674e2aa38",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_3-11_k1_actual.json",
+   "sha256": "57eb800cd2de749764a0b41b98250b3d3424f03383792b7bde86a850e9b997a6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_3-11_k1_null.json",
+   "sha256": "8070a6ea5a0cd77e1b4d8c2e35b6caefcecbeaff54d5af9bf5da5ae5943c54a7",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_3-11_k1_sym_actual.json",
+   "sha256": "32aee5f35d1538d8ae96b526ed774003715260284911334cf6f01b69cd825c80",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_3-11_k1_sym_singular.json",
+   "sha256": "e890e47ba7da296e2d6df10293459bcf48d9aebe9e24313555f2a5927fb2e16c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_3-7_k1_actual.json",
+   "sha256": "6f783c2e1b8c714b5b169dcff997b70c29701b89bb5bfad19c4e44df22f687fe",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_3-7_k1_null.json",
+   "sha256": "1789a8d8ba62e59cad05cb55a0fa7b7edb51160661c0aabeadcb9a59fb0cd524",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_3-7_k1_sym_actual.json",
+   "sha256": "8bf72618c9a40c42df2eb0102a9ec7829fb3353106e953cb3e813da75978d806",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_3-7_k1_sym_actual_inv.json",
+   "sha256": "8bf72618c9a40c42df2eb0102a9ec7829fb3353106e953cb3e813da75978d806",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_3-7_k1_sym_genconst.json",
+   "sha256": "03162de6c233b2aeab99dbb613f6cdf557fac3a73604350431795441207cdade",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_3-7_k1_sym_genforms.json",
+   "sha256": "109f3de79385fbb44939d578bfa1aba13e1e8ce7c9fdf4957064e0ab89c98ecb",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_3-7_k1_sym_singular.json",
+   "sha256": "21904039fb627b1025f6fdad659c341b9c9fba2e48e744799b702c3387f8303c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_4-9_k1_actual.json",
+   "sha256": "50ef79edd729fd2b98cc8f6175e626ea545916875b59c00d7722459f3775cd5f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_4-9_k1_null.json",
+   "sha256": "80f211223c6c55250dece767e424396d0d33898509747c78c5abe75e22d60a69",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_4-9_k1_sym_actual.json",
+   "sha256": "986828fea92bfa231356367b3f4604ab5a694eaf84a444298f433775b02e101d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_4-9_k1_sym_singular.json",
+   "sha256": "65de11901e8cc6a5a0e7fc1fb5da656a81f4c0454ccfa727e9a6a5758428ade5",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_5-6_k1_actual.json",
+   "sha256": "018effd0a1aa1a8e5c18b57b24c13c375353bdf14afd7ce952d842f6f0609f1a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_5-6_k1_null.json",
+   "sha256": "8fbcc231602cb9cc9c60ca0f4c7520d90450550095e1cec2fd19036f56d2b5b7",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_5-6_k1_sym_actual.json",
+   "sha256": "d2570798956c09879939c48f926273524254ce6526bcf8cdb79b40c3ed65e794",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_5-6_k1_sym_singular.json",
+   "sha256": "2a065a53250251962bff428ad949586b20cd0ebc3665d39ee804c58e83f934a8",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_5-8_k1_actual.json",
+   "sha256": "bacf2b0bbe0869975864cee5c882e110a748276a4ea56aaa4ccdfcd0ea951379",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_5-8_k1_null.json",
+   "sha256": "dbf58af546c25cd0e25fb9b257fe86036e90cfdfe8d2eaa11ce0f173d095a059",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_5-8_k1_sym_actual.json",
+   "sha256": "df0199507d784ed8b8f2857551dc0dd2cbcfe51ba33d054f77c7941d1e34d57a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_5-8_k1_sym_actual_inv.json",
+   "sha256": "df0199507d784ed8b8f2857551dc0dd2cbcfe51ba33d054f77c7941d1e34d57a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_5-8_k1_sym_genconst.json",
+   "sha256": "d62b83fe1af6adac9fc460515ba60987e6325010e64abb12919277168fced1ad",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_5-8_k1_sym_genforms.json",
+   "sha256": "28729c66a8da3f4e31db97326aa71d08d0c8acb46af488404c025bf9bee4f181",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_5-8_k1_sym_singular.json",
+   "sha256": "3976f7b05d51fb6b5082dbc1b8e282790170f71301247e1d459fc5f8a9749128",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_7-12_k1_actual.json",
+   "sha256": "227aff2d2238b4b53fcc59c4ae64cbfec18f8e94d4b329e4249815f1420aacd9",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_7-12_k1_null.json",
+   "sha256": "146d677abb670aedb124d805605fdb588cfaae538ea78f9130345bd1277ae269",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_7-12_k1_sym_actual.json",
+   "sha256": "9a8f0c215586de75f82991bda881beb6364f4531ec9f1a5b230392d3f3768eec",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/dec_7-12_k1_sym_singular.json",
+   "sha256": "1016a27153f3de39e953eb2c30f31842a2770bf95849faee589c3f0eda7517e6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k1_actual.json",
+   "sha256": "e111c745b0e665529c34bf139f7eecaf3f93220ae306789dd3899d65cb62ba97",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k1_null.json",
+   "sha256": "2452d7195d64c6fa21b146d0eb16b540f967671ddfecaf791df401799c3fd75e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k1_singular.json",
+   "sha256": "5d1685c0e6cfead9dbf18243a0b54607c2663e1dd6bb0ae225661d4878098c0f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k1_sym_actual.json",
+   "sha256": "0fe331e33e9db8af4c930d58b58947a21d243cb7187555e0b1a0d898e9a86fd2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k1_sym_actual_inv.json",
+   "sha256": "0fe331e33e9db8af4c930d58b58947a21d243cb7187555e0b1a0d898e9a86fd2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k1_sym_genconst.json",
+   "sha256": "9bc637596eaa77005e673444d46f8666264c8af55c5154052da9e83eab4ac8a6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k1_sym_genforms.json",
+   "sha256": "6f9287191e930c395e7a4a47944064d71691af1282760815287a95a622d79f05",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k1_sym_singular.json",
+   "sha256": "4a76094c1ea17671d1dbe1a05ab9cfc2f97de9c24e3d6fc33befc104812e2774",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k2_actual.json",
+   "sha256": "c368853cf575632ade26736351f1cb09485e358350de1f3d6a955427478a425c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k2_null.json",
+   "sha256": "5132e3eb1e5605dbc89bbd0907b6efd79548efc8a7e3b8a2ab3c7e148bb6c5a4",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k2_singular.json",
+   "sha256": "c0a7dd5473d1433f74dd9da62661a6e9901ed98ce90276d76595df005359e6d0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k2_sym_actual.json",
+   "sha256": "f776783108415e75d41cad6b212044aa15ad377015de9aa648f9591fd2bf743a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k2_sym_actual_inv.json",
+   "sha256": "f776783108415e75d41cad6b212044aa15ad377015de9aa648f9591fd2bf743a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k2_sym_genconst.json",
+   "sha256": "3a76efca526b637bce788bb508e8640e2690539a55ed873491d8861daa9ba82e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k2_sym_genforms.json",
+   "sha256": "ecf29b06d680102adb9f19f93b25ce10ec667494204df7c6ecf921adf2e10828",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k2_sym_singular.json",
+   "sha256": "275fdb63bb9af030b5769be043a2780c7aaebc710633e3a2e9d794d17d481e31",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k3_actual.json",
+   "sha256": "85bfb451d4b1f26a8b5d6cb8f269942793d26aabedfbd63b3d17947333e265fe",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k3_null.json",
+   "sha256": "585ba68b797eb32370eae1383fa61c37b38919de31f1530e61bb3e323d3c228f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k3_sym_actual.json",
+   "sha256": "178b348c71ef642fff1e25307ef08f25631ce1db2b221fb417471741b660406d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k3_sym_actual_inv.json",
+   "sha256": "49bd81bfa58430eb2a06db71b9fff2f0c550e2680358b37b06b87829c0169759",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k3_sym_genconst.json",
+   "sha256": "ef41ff3b184e89bfda1b3a92f29d030f69b90020676c824664b71a5a10f9ae23",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k3_sym_genforms.json",
+   "sha256": "63096e0c742dc7e3169d7e42f9c74e1ed905689774304e9044bc79fefcd9f6eb",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k4_actual.json",
+   "sha256": "60edb23795698fee9dce43954a65b7e9f69e7159486db7656093da6b10fa2966",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k4_null.json",
+   "sha256": "0f365828539b78e6c0651578a36f5eb6ad2f7bf40274328e0d1526d96d7c7552",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k4_sym_actual.json",
+   "sha256": "28bd9274bd37c704918dc75b824a709e7ab2c17e5766a882dc4877765a7e0e55",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k4_sym_actual_inv.json",
+   "sha256": "293336e8dde954fbdf0d1980c81f718716b28fe72b4cdcfb8ce59424b49a73ee",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k4_sym_genconst.json",
+   "sha256": "76256f975f0057034291efb3da939744c902e4112dd54c4e8a51bfa2a4b23519",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/ising_k4_sym_genforms.json",
+   "sha256": "ad1cba1d1765bd5332b26b963ecfd318265182679581178a5211ce70ea58c9e2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-2_k1_actual.json",
+   "sha256": "038dbe3b004a46d633f304ad80e34a26ff2fdd7716cec9b49ecd8667b789b06a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-2_k1_actual_inv.json",
+   "sha256": "038dbe3b004a46d633f304ad80e34a26ff2fdd7716cec9b49ecd8667b789b06a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-2_k1_genconst.json",
+   "sha256": "f0ed482bf1e353e9a78f2e7a6129b517f84d1ea43f6d3be49e6d6eeba012c241",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-2_k1_genforms.json",
+   "sha256": "c649e70baa009547886336fb65777f4133e5e719c29dca3265990b6555705491",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-2_k1_singular.json",
+   "sha256": "6b7d9c4291afb8b7ba55500d45d7f7832ab5b220a2f1b05aec12f521d093b943",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-2_k2_actual.json",
+   "sha256": "c02e627d3420924811be37b8fce25901a541a0b3dfef60601e182e268c209c62",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-2_k2_actual_inv.json",
+   "sha256": "c02e627d3420924811be37b8fce25901a541a0b3dfef60601e182e268c209c62",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-2_k2_genconst.json",
+   "sha256": "dc57127535fc5954254d1f0d38d59c1bb1fe41222ad6177ff6ac91d06a110e9b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-2_k2_genforms.json",
+   "sha256": "c35088fa69ea09e4a8d98b821a46fcdeeb08eb970c63a00ede0ac9db761df9a8",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-2_k2_null.json",
+   "sha256": "759a7c1a5152663854bccf350f284fdfbd293b234e4603055e34e75aed462e77",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-2_k2_singular.json",
+   "sha256": "3268aade9fbafc7f32e8d0ea5d3b4324b89a06a84b326df57732876d99e2770c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-2_k3_actual.json",
+   "sha256": "b438d8b4705a37a420e2d137e4358b4d21ccb4d4b931529077bea19db04f684e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-2_k3_actual_inv.json",
+   "sha256": "053015c788e7be2d6f7d38dd243d07a8789656e22b0eb7f88b6e731866b81989",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-2_k3_genconst.json",
+   "sha256": "558c5986ed2b620c642b61a77fcb764df2dea1b4e2ba5cd03201fc1cb047fb5c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-2_k3_genforms.json",
+   "sha256": "6f7a6f5b2306647ad6c5e0d1abae8649db7787c4542d46e713e0f6055b4cda9f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-2_k3_null.json",
+   "sha256": "3765056c5f6616e71007f908631ca41fcf877cd6b0b1d2bfa5d270e820a7b1bf",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-4_k1_actual.json",
+   "sha256": "d75168af3fb2fbf70773ef4a1af00724dc3b74ad64514f90324aaa80ce8e23e2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-4_k1_actual_inv.json",
+   "sha256": "d75168af3fb2fbf70773ef4a1af00724dc3b74ad64514f90324aaa80ce8e23e2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-4_k1_genconst.json",
+   "sha256": "eb0007c3a1886d7f0c2f916db5937dad9a7cb1f562d823a7b3a7ba1f6540690b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-4_k1_genforms.json",
+   "sha256": "6f5a294ebd218b41f533990f8d6975b3573e7c5f2f91b3f8f8eebb0e6ab13407",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbec_1-4_k1_singular.json",
+   "sha256": "8fda3e319b117607a038ba11d6e8ac4164d97592cbc59350b884643b44745b76",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-4_k1_actual.json",
+   "sha256": "46fe715a7510b4f7d2828b9e420624908210d7b7f4be6f899867c20af2249416",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-4_k1_actual_inv.json",
+   "sha256": "46fe715a7510b4f7d2828b9e420624908210d7b7f4be6f899867c20af2249416",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-4_k1_genconst.json",
+   "sha256": "2a97865558e61f2b55605ab4b2487dfb60b1f596cf16e297a6801091e5888db4",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-4_k1_genforms.json",
+   "sha256": "d1a8c1fa3efc34cea39c669d543003d9d393aa957174e1924e6dc7c2dbe96705",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-4_k1_null.json",
+   "sha256": "56e1bd91649d857984a93a0536072359a78b087e7ba650deba4f82eeacef9073",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-4_k1_singular.json",
+   "sha256": "1c76b693f5d46bde0b77c3b5b3f02c935194cb6d997272203c9f04190d7e4883",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-4_k2_actual.json",
+   "sha256": "84f1abcc4f7a7edc5251c3f040e0015d495b398df39b2c9595676ccd43d4ddd0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-4_k2_actual_inv.json",
+   "sha256": "adcce1ca96fa15d080e44d033a5acea013c1a643be8ac2765a0fe795076c71c0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-4_k2_genconst.json",
+   "sha256": "a486c9e6edd1112f18444b357840528f244db326d033b21f780cb1c824af9484",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-4_k2_genforms.json",
+   "sha256": "c6c99fb6dda5f2967a5fed3edcce6fa90d681aa71908359b3b71b84ed2bc38d5",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-4_k2_null.json",
+   "sha256": "d0bc4e66ce5d00207a5ff56181e34895f0fdff91f7afc99c4d2c8448313f5192",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-4_k2_singular.json",
+   "sha256": "399d2543cb31298df0072f73de9b311533d1ed911969affa40af2c4a99423ea8",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-5_k1_actual.json",
+   "sha256": "ddcd6b3565e0e300e7b2d0eb9fed595dfe0e640d97f5ac39f7601a14ebe1eb65",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-5_k1_actual_inv.json",
+   "sha256": "a3b78b87e28e73a94f73eed61e79fafc2a42511938bb9fd31d4111085fb1ab2e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-5_k1_genconst.json",
+   "sha256": "d79af79bc5e734b27a8147121bc35eb1bbf3676f4b828cad7fbdbab352116121",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-5_k1_genforms.json",
+   "sha256": "579d1cfbd716361b0284168368c3798b586ebe624a2e5e562378a295b5fa932b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-5_k1_null.json",
+   "sha256": "56470b8088ddc3d5d936d7b9ae9b40110fe0986bd002e90a25432d3893571c0d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/rllbsc_1-5_k1_singular.json",
+   "sha256": "994b8be7f571abec4997d2c8f0d5dc72d159225f980688a80041a72e3314a441",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k1_actual.json",
+   "sha256": "9053fc79b3546443b2310df8859907546905fbf8dfc60a8aa75f519aca308f12",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k1_null.json",
+   "sha256": "5a8c61dcd1244390fb851505724168e1bb215acbc31f4dae792203a794431605",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k1_singular.json",
+   "sha256": "94550bb3b125f9f2043b8c796b3993f04cda94e70be2058d6a9bee4d3ef888a7",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k1_sym_actual.json",
+   "sha256": "c4d046e9d8cb1d1b5f163bc97e57d035411a8f95639100f179d413303d0936b5",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k1_sym_actual_inv.json",
+   "sha256": "c4d046e9d8cb1d1b5f163bc97e57d035411a8f95639100f179d413303d0936b5",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k1_sym_genconst.json",
+   "sha256": "45d19aa66bf32a16373cc741be3435aa24666396e15ca573778a6850c8f3de81",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k1_sym_genforms.json",
+   "sha256": "82cd5146dc788295e1a64d84ca9f6987917a2186a6954fabe83c8eb53323522c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k1_sym_singular.json",
+   "sha256": "b802705b3ff9d0cb9e3537bd0eebb52b817168451600f281eea4156092ab24fa",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k2_actual.json",
+   "sha256": "6d00a28890e5c8c2c5b03ab1a397b0d1c5ccdfcb6e7f8130f80155990ee69d19",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k2_null.json",
+   "sha256": "ee24f4dbdf045f16a42d9afa9114ef26a7b83997d89b2145a623d18bf620933b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k2_singular.json",
+   "sha256": "018ea8ddbbcdd3056420abac6ab9f8026db8a1f3354baf95b3c0a495b157a789",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k2_sym_actual.json",
+   "sha256": "1ef421ac0702b42aca9bea89a70c28ea58a7dd49103e0f1882a3828db7b3804f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k2_sym_actual_inv.json",
+   "sha256": "95d397f679be3a490de39d8c6b31a3bc2989fd92e478f952e9713a032a61aa0a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k2_sym_genconst.json",
+   "sha256": "cd590e4e42c8e009ac92463ac8e010ab8ce844bbcac6580f4b208cf8b9bbc0be",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k2_sym_genforms.json",
+   "sha256": "5edd13f4c56afa13d2174c288fad19c8799d4b29f08d173c254fe1b13c4d0d43",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k2_sym_singular.json",
+   "sha256": "c0fef0a8c09ca237bc28237134cb860499e2f175c5814192498dcf8e87ccef0b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k3_actual.json",
+   "sha256": "ec8b499e083a7370084a9dd3c586cec63fa616f533379b98718b77f43b6ee22d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k3_null.json",
+   "sha256": "ba8ad0e63139ede2fe23a8160bd1f5c12058b644b6f86973d260f888a3936bf8",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k3_sym_actual.json",
+   "sha256": "6ef24f8cbf874dfcdf960faeeb20f5fbf7d324817de08d8f67e5d1381f1cfedb",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k3_sym_actual_inv.json",
+   "sha256": "cf251aba1a72ea5d6361fe3c573f1df58be2e99c40e1281ea7ca958148edc2d7",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k3_sym_genconst.json",
+   "sha256": "2d094e6ca7d648689992e900bd9952e3466953b8cfccef14dc2553f4a303d901",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/cnt/trapdoor_k3_sym_genforms.json",
+   "sha256": "12b9b9530f0563fbec20780fcbfec06839934e61575fed4227c0d780966147d9",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/dec/dec_2-5_k1.json",
+   "sha256": "8673df4e8db5916f024149a36231b0cb192e13814090ba097cfd06c608581fb3",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/dec/dec_2-7_k1.json",
+   "sha256": "fa1152d1e0f812fa0d0f51b29dbee917eff76d701d82c6e097d6613c40bc7ba7",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/dec/dec_3-11_k1.json",
+   "sha256": "2539c6611af6ec480eb9e3dcf22aece68c26488cc299ee2a918f7c7f2cb3f4c4",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/dec/dec_4-9_k1.json",
+   "sha256": "b4de1162648681a87c040ea28f45e79fa35fe53ed7742f9aaebee10bb87bec03",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/dec/dec_5-6_k1.json",
+   "sha256": "d85c9c919cf5202a76d2a4b90818b78c73317ff1587dc7b89ecf744d962a4744",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/dec/dec_7-12_k1.json",
+   "sha256": "691bdfeb6d2416e1fab7b03f9ec84e03a2ffe8787b6db273dcb40423ea71624a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/dec/replay_dec_2-5_k1.json",
+   "sha256": "ce7948ab1186463d82ec1df06b9466c9d1fc30ab9173b0adc595a2c09485124c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/dec/replay_dec_2-7_k1.json",
+   "sha256": "161b8e6c24770c2ca34222166b0da7fc145da1bdd1644d754f3cb01559064a9e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/dec/replay_dec_3-11_k1.json",
+   "sha256": "0565b129261339c6a8365a69a8c7f2f25de52375efbc11601b6b8f38f84e03a0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/dec/replay_dec_4-9_k1.json",
+   "sha256": "bcd4ba42cd043e714c3c4211b0ef3429e5dd190b0e77544d29a8af3b0d07b1f6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/dec/replay_dec_5-6_k1.json",
+   "sha256": "a29a0488d5e70463868fa0be64f2fbb332da5dec58bcd433d4601b328d3eeb9f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/dec/replay_dec_7-12_k1.json",
+   "sha256": "62d685e487a075a582959f90c3f65fc50a3a915fc0ef74d043d92c51ef6d857e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/dec_1-10_k1.json",
+   "sha256": "37496a96bda5bec85c27abc708b4b95695e4c1e3cd9cdc7b6f19e14cbf4956fc",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/dec_1-2_k1.json",
+   "sha256": "4b665a205856f785d5e54e05dc1339657ab986f64ee05123687421a487d2db2d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/dec_1-2_k2.json",
+   "sha256": "ff6d93ebb61262254a2ceac89a59cb49d94c3017809ab969cea6e970bf5a9727",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/dec_2-5_k1.json",
+   "sha256": "2d62a7a1adec7d945fd3d4ab87924f39ea790f12f2563ed5f974e58670eafc13",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/dec_2-7_k1.json",
+   "sha256": "fbee81b1a8ec77b65e055ee54e538373efbddf5483b63bf2bd1a1785c9d20158",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/dec_2-9_k1.json",
+   "sha256": "405ad4fd4064888b01fb5b45b9bf9080d56a9cd5ff6c9ee740ecb6752fe875b7",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/dec_3-11_k1.json",
+   "sha256": "a7953f9dfb32962e66c633aaa393b1e3973f971f088d20a655a394a100c32b20",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/dec_3-7_k1.json",
+   "sha256": "7d61f084d0710eb9472350c205d22330f0d3917367ef90279b7321705040ce99",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/dec_4-9_k1.json",
+   "sha256": "c277f8eb04a7d8594b1164faa802aa2360f93573aa8b47f47571e627be6d343d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/dec_5-6_k1.json",
+   "sha256": "127cedbf299ec96bec140f1ac92f2186a1ede18e528b11da7b8cab6bced49de2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/dec_5-8_k1.json",
+   "sha256": "5c1ceaa888a40d7399b0cba5c02464584de84a515d142bd7e5cf7165f3de0c52",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/dec_7-12_k1.json",
+   "sha256": "b165533a5f2f8052ee5a0ef5a6c29fe2c0deebbde388cfa118cecf2528bce2e6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/ising_k1.json",
+   "sha256": "57a608107f335818fef0e7b4e30df4e7e3a5995e335b6d8cfbeca71692f148a9",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/ising_k2.json",
+   "sha256": "178fbab3873081ad7ae89d7ac7c9a5214b33b60a985bba28e4b3bc14fbd6eba0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/ising_k3.json",
+   "sha256": "4dddcd9ae7467ab5f66f73fdee39a13109f5249fa513abbff57cdf975514b242",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/ising_k4.json",
+   "sha256": "e51ebbba0ef60cf003a58b41ec5bdb65821f8f91b89d696bca0bb95219673f9e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/rllbec_1-2_k2.json",
+   "sha256": "9b8efc6246cf5bcfd97564ea67d5b5351cd869c3588e4b9e5e7c61cfcf44973f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/rllbec_1-2_k3.json",
+   "sha256": "9f83193d68a723462c4899b89e684b2eeefbe1df575a55833294539fa0a3e21e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/rllbsc_1-4_k1.json",
+   "sha256": "2117ffb0fd21c845a8fe8cc68a6e42284177527489f140418cc471615dd4868b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/rllbsc_1-4_k2.json",
+   "sha256": "22b630a14ecf420d2e4059276ff0585e95583ce35945d47330732269faa73724",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/rllbsc_1-5_k1.json",
+   "sha256": "ebcb7137c77e27b9771246a73dfb9b9ad9476084b782f7b9d146136102603e91",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/trapdoor_k1.json",
+   "sha256": "458ceeed9352acefeb67f1926ffd8911d9036c8e26297ab6e7451c69a461fb0e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/trapdoor_k2.json",
+   "sha256": "fd55a53e96cc821ddd3f559c1db46ef9e62e420e962a63d3c0464ddbe64afa42",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/null/trapdoor_k3.json",
+   "sha256": "1c818f3658941b41e9348676b82cdade4fea8169d5723afb24e6b8ab04d1e821",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_1-10_k1.json",
+   "sha256": "4409411524ed1c6b9a5a057a259c03c9ee768a9697c62b06b9f867f4fed4b572",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_1-10_k1_sym.json",
+   "sha256": "0d552654ddb3565946a2a4c69776de8e7650052656a8aebc9a2423b81399a1a0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_1-2_k1.json",
+   "sha256": "7c5eaed6402ecb132a65eb30307bac8363737a171404db244d6508d1678f29dc",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_1-2_k1_sym.json",
+   "sha256": "6221eaf8cfd2feee85894c79525bd8542f80d269b3d5b6d039dc9aa2a7f0b786",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_1-2_k2.json",
+   "sha256": "2d4c422ef143ccbcaf6d7c0dbc4ad67505a82e31c8664a9c1721b4e6ea1b7c9e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_1-2_k2_sym.json",
+   "sha256": "36419dbcaaa9686a7be8c945f35571414151d7f44dfb5e35ae9294a79a237f01",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_2-5_k1.json",
+   "sha256": "c7e515a09437204a0fd0f17f4aa1f8895e155580fc8ffdd76df61bf256f0c797",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_2-5_k1_sym.json",
+   "sha256": "5bd7a071c25fba5ab4a136ffdfbf574cdbaf2c4f2c61ec19c584e0eca6ef32ea",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_2-7_k1.json",
+   "sha256": "f3cf0e4f47bbeffa4370114294d88329dcbef53d6e4b916077357eefc3359a9b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_2-7_k1_sym.json",
+   "sha256": "e3b9eeb54e26fea2b331b48bc2defd6fc2846cc39c59376065c7cc66c80f29d1",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_2-9_k1.json",
+   "sha256": "3f96e03949e1653aaed3c684a1bd84f5c0baf9bfef135fb78282a9ec06a08875",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_2-9_k1_sym.json",
+   "sha256": "64b3778cf98cf39f5c52009b993baf7d6cec8cfc82a3f9d76cee61a37c970719",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_3-11_k1.json",
+   "sha256": "ac98fc4915ec37c0d89d0ce2843bd2b38f374d107a89edb6fe79c710fc9f6957",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_3-11_k1_sym.json",
+   "sha256": "4200a8dda9fc34a320a0d2b3271eb5fafab9bcc67850aa807c6ce5b28ac1289b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_3-7_k1.json",
+   "sha256": "6dfeeb4f6d30b6282a0d7156d63b1011f8f6edd917af32e489bf99308875f633",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_3-7_k1_sym.json",
+   "sha256": "1f8d39ba6605cd22c3ffface4e93b1511e245063279b35263337ce33506470b2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_4-9_k1.json",
+   "sha256": "d594fa6bb2b4ed4bc97cb164ce4fb1d254de7e47473c840e641b5e369491332f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_4-9_k1_sym.json",
+   "sha256": "17a7dabc2e81c576a3427681c845031f6f4c28bc63b5cb2aa441da3af4502f92",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_5-6_k1.json",
+   "sha256": "365ce741724f8256914fc93f230cd429842ae8005850370801a3259006b0cc51",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_5-6_k1_sym.json",
+   "sha256": "159fa3ca6c645ff72f867a5908636e5ed2532311c4bed919a63b249dd26b0560",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_5-8_k1.json",
+   "sha256": "0180e2048cbae1f15b44ad8cb6bfeb3a62e30449ea5648896ec0cf40ed070f4b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_5-8_k1_sym.json",
+   "sha256": "fd6fd8e8cf5ed8d472d5a7a1b85dfaae19ba32cb94fdd13a972a769986973e2d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_7-12_k1.json",
+   "sha256": "f2f713aaf2cbaef8d253207f2bca3fb24693d19ddbecd8fa3511b351467b7d4a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/dec_7-12_k1_sym.json",
+   "sha256": "8d02d4994a54ad45b9c6b76152c450e69c891b68a33cdb82db3b3865aa7b3a2c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/ising_k1.json",
+   "sha256": "a398d8bff635d9ae29117f962859b3d98a52b18d207263d4796965a4c1bbe53d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/ising_k1_sym.json",
+   "sha256": "f0db4697a1f4c0bc974197e7f920f7f3f38fb72bd3745c494a07d41cceb38a64",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/ising_k2.json",
+   "sha256": "918c6c8e75ee4dcf8eee90cd8fc8a3489c71c577ba7df06a869386d40725daab",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/ising_k2_sym.json",
+   "sha256": "d1448accc221b9881e7e879cf83c5e2d22edd3ed408640879fab66d199879eef",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/ising_k3.json",
+   "sha256": "6da4634a3c0c967f5b7b845611ad6e15f2933bf46ace6102ae28cb450a11c284",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/ising_k3_sym.json",
+   "sha256": "484906524e0a43c9e87900b9d368d0f21938e3d6548531ba57d6d809fc3628a0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/ising_k4.json",
+   "sha256": "551cafedd2cd5b0662fecb878ca65544d3e06e3bebd9db46bde3dbc3ff5a2be6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/ising_k4_sym.json",
+   "sha256": "fde510e4d31ee2e7dedb829e24755df346ea13db065f56a480dc294528893ea1",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/rllbec_1-2_k1.json",
+   "sha256": "543b09a107e942db4cb90c525f7915b22fa8073ad6f5a75a638ae9d436fdd31f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/rllbec_1-2_k2.json",
+   "sha256": "3a7281f9d24fb64373722c29b0caca3adef7c061201098acbb2264845e1820b8",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/rllbec_1-2_k3.json",
+   "sha256": "3a8b0d196bb3f9294d8e80545efd6a2cd422875c6d58936d813d9765a1fd0532",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/rllbec_1-4_k1.json",
+   "sha256": "349eca85d658dd5e5778d0cf4a60365f13c0c95dc2c744d43bbff16127868137",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/rllbsc_1-4_k1.json",
+   "sha256": "7316396670c5776e8d0f6bb96bf9dd1a86da959fabc2575e367a8c1d5c93fff3",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/rllbsc_1-4_k2.json",
+   "sha256": "1dab7e7f10c0acb0c0bfa45a297d49e6c1115f75f951b98d6b4d94406d80a46d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/rllbsc_1-5_k1.json",
+   "sha256": "a478a99cf1c7fc2465451d68ccb15345d26ec95fe59aa9ed28bd64845153f310",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/trapdoor_k1.json",
+   "sha256": "87d3d2a356504479fdfdfaed3f33b795c4625955158a966c2b76dfc8135f12fd",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/trapdoor_k1_sym.json",
+   "sha256": "8a12f214aa036a9f3b80d187a99042c8f0b20550533dbefeac1f7113c5829c5e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/trapdoor_k2.json",
+   "sha256": "fd8e882dd683c4dbda0db4629c2616dbe59d11646aa5d4a85563118e91a563d5",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/trapdoor_k2_sym.json",
+   "sha256": "db641d39dabb06d28361918e287b185cf948b65ff2158ab044d562d49a0820b1",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/trapdoor_k3.json",
+   "sha256": "3022f539537786928877a8532f36ef060a99884b698e23d400df1f32e1fb2b39",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/r2/trapdoor_k3_sym.json",
+   "sha256": "177bbface86298312d748f5dcd309b8c0d91bb66c5bfee73e32aac9101ea7acb",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_1-10_k1.json",
+   "sha256": "177bc723907e9ab23d0ee271b8870e81b25e6958d6183828edadb5e2fbdceefa",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_1-10_k1_sym.json",
+   "sha256": "c52ce2961447608ebbc8b342fdd0c28b235dff3f57939145370dee5b7957e0bb",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_1-2_k1.json",
+   "sha256": "c4c4ec1f7741bd2576fa5d04969010e597fd389d7e34df8a06c66bf71fde1205",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_1-2_k1_sym.json",
+   "sha256": "c7e1004f6780788f6e9aaae99723e35bb5c7a6548195f56d81da29100d48e40d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_1-2_k2.json",
+   "sha256": "86bf53a9628db5668d05360f91abcd137bb344fd50677cbc3699f173b8a80133",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_1-2_k2_sym.json",
+   "sha256": "a8d9dee1d155b06e424669ee823ea85c056a2ddc7e47fdb158850277beb0caea",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_2-5_k1.json",
+   "sha256": "b67e1bdc2914a2566a2517401e5240bfec1e25ec85a6c25a9b786eacb0c89322",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_2-5_k1_sym.json",
+   "sha256": "02548fee840a031b0459b68da62981907bbf0404702b721ee87aa98fd8ae9f89",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_2-7_k1.json",
+   "sha256": "36b747544282c209299239663574537f7cff69c5d8c02c4bf2f41d7a8da748c3",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_2-7_k1_sym.json",
+   "sha256": "5028c38c790d71aa994cf66cf7539c3c3981f9630f9b7938a30382a60938cfc2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_2-9_k1.json",
+   "sha256": "970de344d41ac863ff5b423a7fb659c576d7410642328125f451e8fb3549076c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_2-9_k1_sym.json",
+   "sha256": "44c7880e0f1739d6719e48b78f5340f6f7ba7ebed796d7db5ca4a11a9876ddbd",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_3-11_k1.json",
+   "sha256": "be642c41944678285c98f552268ba21c75aa5a48e7fbf24c51ec837cba8d630c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_3-11_k1_sym.json",
+   "sha256": "c3f481b49a65546fe8dcd8dd192c19cdeea76a67b0960cd8beeaa374e0bc0bbb",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_3-7_k1.json",
+   "sha256": "f96369484df9fc2d62692f3932788634e447d25b23489feba0645ebe0a9bcb6f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_3-7_k1_sym.json",
+   "sha256": "6cc86be50c993ba8d61de7b075fc3e1880f62cc6a7a4abcbf54134850bee07dd",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_4-9_k1.json",
+   "sha256": "3332997ef9ccd1bb987e8470a1d79d70ba6d5057f9a0bcaf5b7caf1733c4add1",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_4-9_k1_sym.json",
+   "sha256": "fc8eef974fd23207c62ba020e6f020594e7973679e9bbb401a09f101d2dfd46b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_5-6_k1.json",
+   "sha256": "79d7906386ffa11b8515cb581676a56713cbe174c0df9e53c3dd881746b4ffd6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_5-6_k1_sym.json",
+   "sha256": "450bb1f0abb9b180e4cd3c2878b02f9b54988fd3ccb067a45a0a593716315e26",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_5-8_k1.json",
+   "sha256": "f527cec648338d82224e62c3f3d91119218f2ee2c2473a46a57d0ce60baa011f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_5-8_k1_sym.json",
+   "sha256": "f32821ff8cc83f33960a688f357c11935b2c793d86f1d2f70464b539dd768460",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_7-12_k1.json",
+   "sha256": "745e7cb8135cb36d8d5d5ca39ca29708044eec50dfb4c8e8f51018377e47e73f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/dec_7-12_k1_sym.json",
+   "sha256": "f343a9254d73939c64e995b5a07644a240fa5351a5f1c967b4f6c67fe37e8d34",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/ising_k1.json",
+   "sha256": "c80576d07522c780a0b95883a6982f2af736edb2185dd8718b5871483a0da5cb",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/ising_k1_sym.json",
+   "sha256": "a412a26e3cb06022df214c4093aa004eb05cc9065ff28a45a9ab4f8786ad396b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/ising_k2.json",
+   "sha256": "2fa4cd0043c2528dfcbe35c917c134d696cf32a5daa9c2511f378db57fb16cd5",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/ising_k2_sym.json",
+   "sha256": "bd71fa43ceb57430869d905845690260eecd7eb4713e553306a8c5f625a0d539",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/ising_k3.json",
+   "sha256": "3c208bacc69e2559a9d42a39abf498b6370ad259892b8b1a94bc6b0f3a8377f5",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/ising_k3_sym.json",
+   "sha256": "a033ca0882d8bf5c3866aa1bc3814d58a5e4a62baedc8214df38e620f17bdf43",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/ising_k4.json",
+   "sha256": "9f07f13e3fb6a8b71dd49fc57614a2da55cf11d9fda643aa17f7f9f2d548a6a8",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/ising_k4_sym.json",
+   "sha256": "50af7bcc797cc5f57d66ebcfde1321772af8ff0befd4db49a5a0cf80466ad09c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/rllbec_1-2_k1.json",
+   "sha256": "cc1c66c6d7528f41f298552136c0a722f2e6c2933318faa4239aead0597416f7",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/rllbec_1-2_k2.json",
+   "sha256": "fbd7d99894becaa3dcb4bdda10b8ca0ba98d10fd1a64e8c966e14e4fa2e8d18d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/rllbec_1-2_k3.json",
+   "sha256": "8ed7007e26723823e0156f212bf5f43d39b1928eb26a5217fcb15f9f9d562ae0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/rllbec_1-4_k1.json",
+   "sha256": "1d9fe25cdfa1594b4ca3446f776918b87a4940f9d1618ff5fd1614c5cab7c4a6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/rllbsc_1-4_k1.json",
+   "sha256": "38e1ca011f9d9d3a6a3f27ae0dcb40180764bf2e8f1a6b1a1140b21249c042b3",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/rllbsc_1-4_k2.json",
+   "sha256": "be105753bbb76282120a3d7e65c825be51d8b5b0a0ece7dc94df18b33cb78f4a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/rllbsc_1-5_k1.json",
+   "sha256": "c3a052078c32f60d0475f610e11d51c94e6a7f77fb48c8041d2908f1a7216d7a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/trapdoor_k1.json",
+   "sha256": "91433e5bf5a6f3330ef3ab8c5faf37394e5bd005aed9a403cefc924813a4ba68",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/trapdoor_k1_sym.json",
+   "sha256": "b1567eda62229137e676462da350b65ead9769bebb2a7fe1a556c726d253d652",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/trapdoor_k2.json",
+   "sha256": "2220b50f14cb10bd38f9a59df9f54310fc12104e56ade535b5f5836b4d1034d9",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/trapdoor_k2_sym.json",
+   "sha256": "2869d895b71faf1c2d801ec485bbf0f89b7a814dc6811e441945a76a423e9e7c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/trapdoor_k3.json",
+   "sha256": "6941d6aa2f6805a7cfb38a742593e9370c3c9c1177052eb974ea88e2c7531853",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/sys/trapdoor_k3_sym.json",
+   "sha256": "59b9ac1788e1e3c2c7961f4e5d25981594a6fb1ec4e0329525aab3554638adec",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/toy/toy1_inv.json",
+   "sha256": "07ea693bd39bec034e02f6f89b71ca8dc534e808386943648bf142ce819028c3",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/toy/toy1_one.json",
+   "sha256": "07ea693bd39bec034e02f6f89b71ca8dc534e808386943648bf142ce819028c3",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/toy/toy1_r2.json",
+   "sha256": "466c9d580e5f103fd76ee6893ed144730733e5b1c6123b224edf190a8dfa380f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/toy/toy1_uni.json",
+   "sha256": "a93ac36a8a0e4ca2e846c2fc886b74783f285ff7e39a123af8aebc224cb5dc57",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/toy/toy2_inv.json",
+   "sha256": "b83db9895648f0b9dffcdf63d4e02560019a0c375c2e07f0d731c473601993db",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/toy/toy2_one.json",
+   "sha256": "b83db9895648f0b9dffcdf63d4e02560019a0c375c2e07f0d731c473601993db",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/toy/toy2_r2.json",
+   "sha256": "a8c1178ace069823bf2719ba5dfc47f8e78a1ca40fed860b6057975b9a164893",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/toy/toy2_uni.json",
+   "sha256": "77b30424d8113ab3c8dc0cc254082cf4274c4393de02d047a4844a9c74a2345d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/toy/toy3_inv.json",
+   "sha256": "3e6d7c9002b50dbc18429a843801838481d55651dbbd7cfd08f269d761985c71",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/toy/toy3_one.json",
+   "sha256": "3e6d7c9002b50dbc18429a843801838481d55651dbbd7cfd08f269d761985c71",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/toy/toy3_r2.json",
+   "sha256": "9cfb6b3c81b408db47a19a948dc6d8277a1f0347b95b38a6380cd7b7f3b2735e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/toy/toy4_one.json",
+   "sha256": "c5022d36bcb556718bb689fc7f4e2155547cd4b9ddeefd99baff9945d8204f83",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/toy/toy5_one.json",
+   "sha256": "b18abebe2c652f922adf452221eabfb7d9022bce459e07c8261a69e0d6860ab2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/uni/ising_k1_sym.json",
+   "sha256": "cb51e87a6ad3f434d502eb0cf2574bfa64cabe9b20d0c53db74db8e5d4611bd0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/uni/ising_k2_sym.json",
+   "sha256": "221870d0621bfe5f0333e224482dd9d9fd5302bd958edf74d95dbe6c818f47cd",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/uni/rllbec_1-2_k1.json",
+   "sha256": "d3fb98191014f759364115e7974de8eadbd8dd411fe4eaad487777fff9aa248e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/uni/rllbec_1-4_k1.json",
+   "sha256": "f8a9f236df43eeb665c039d97693c3930bb4068070717089a090d5bc42ba14aa",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/uni/rllbsc_1-4_k1.json",
+   "sha256": "c335e3ee47b1a6e18f2a77398781dca16bbf7e595884d3c525298a54d5c51f65",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/uni/rllbsc_1-5_k1.json",
+   "sha256": "ca2f2129d4e90b079887f26d7058871a38d011ff2e1144cb28fd8e771e994f17",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/uni/trapdoor_k1_sym.json",
+   "sha256": "66eaa463fa363a3c164a16f7f75390a363646e1a9ac25b43c4123c004a20a59c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs/uni/trapdoor_k2_sym.json",
+   "sha256": "ba397046caeb87d05a404a9014abf2e52956584dcf8dd4f748d2b415da21475c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/degree/runs2/certify_A.log",
+   "sha256": "e61d8ab6ebe3c00f3889ec8a7782e93d7ef5ad31c9db811fe8cf24895086497a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/degree/runs2/certify_a1.log",
+   "sha256": "e782e75ca7a6efd1819194e63b6c24ebb94a96c8a35bc646a5e71055726c354e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/cnt_ising_k5_inv.json",
+   "sha256": "24de5a2987f21dc56d0c21419f82b82e48f53c3fc50ffdd9d987a23c516a3796",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/cnt_ising_k5_one.json",
+   "sha256": "4012a9f5315bb11a31968cf0b0e7d6df9b99284cb22609e40792264438665e33",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/cnt_ising_k5_sym_one.json",
+   "sha256": "47ef33309d02615f15a0b6a44ed9f9be0a21e8b536ba5d6511472dad3d97142e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/cnt_rllbsc_1-5_k2_inv.json",
+   "sha256": "576d3b192ab9afe7fcac525b80c9cdce8d3c4d5308ef77ad3611d2ffd1e21d3b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/cnt_rllbsc_1-5_k2_null_inv.json",
+   "sha256": "39eae282c3be367bb42e8b6d97ecde7ccf1edeb8800ed3ab889ffee5bd2b6cda",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/cnt_rllbsc_1-5_k2_null_one.json",
+   "sha256": "0647a47e0700df023c659906b5b46cff0710dcf8ff992069783a62ba584c485b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/cnt_rllbsc_1-5_k2_one.json",
+   "sha256": "723bbeb9267854bb4c71752998a51bbd587b865b9b26c20cdf67e5022ab41a9e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "transcripts/degree/runs2/count.log",
+   "sha256": "d4caa80c992cf5cdf5cd47105420a4852024d1f45f5a6fa4b701b5b9e63f6b73",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/replay_rllbsc_1-5_k2_a1.json",
+   "sha256": "9419dabb9355a378d6352b0be5366c13f7c0b0c75b3be2f25d9ab89a39b133b4",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/rllbsc_1-5_k2.json",
+   "sha256": "a00502e7729499bcf9e307ad4e62bb8987c6a673ad6eb8dce34c7a0bab8c7c56",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/rllbsc_1-5_k2_a1.json",
+   "sha256": "19124df0e05d1dc246cb8ea526ec384426fa80f2ccdb51a6a2f453fb6042d6d0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/struct_ising_k5.json",
+   "sha256": "7204f927ed0cd470b6d836713d7b351786f9a8144a6fcb6d617e172083242db7",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/struct_rllbsc_1-5_k2.json",
+   "sha256": "39c1762fd9cc0eaa71c1c2b1e942b5fd9dd4c905dd83bb2518589224c2dd6170",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/sys_ising_k5.json",
+   "sha256": "28c45b231657669e7452477cc799356c571bc25bbbd7cf06e2ded374cbde40b9",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/sys_ising_k5_null.json",
+   "sha256": "03f907027f73050bec0dfe2b8470f80db5aab7d36e689646842b7bc7ca0f5303",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/sys_ising_k5_sym.json",
+   "sha256": "4326c31e1770f50b6f68a5427dc147262ac70d633b9c1e1fe0acd4a6dd24694a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/sys_rllbsc_1-5_k2.json",
+   "sha256": "b79e1928384d7fcd5d34ee9b82b08b55016fb3c67eacf90fe709ba745ee2639b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/sys_rllbsc_1-5_k2_null.json",
+   "sha256": "37bb7e792c1a2df607716d2deda356acbe4e4adb092b74aeafc46e81f4f79b5e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/tight_ising_k5.json",
+   "sha256": "70b3c86b9038a9f29d672e837f9b7023dfc1e221589c63117a8b0a877e8727cb",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/tight_rllbsc_1-5_k2.json",
+   "sha256": "78cd9d97c7b809282b7932bb32a5bd9bd0d6c086b466ebaa0600c028fee2b2f5",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/tight_trapdoor_k4.json",
+   "sha256": "04beb5db53d8c871709167a52834dde3a490c5dffe0c8dc5adea6cac66629711",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2/verdict_d2.json",
+   "sha256": "96d9f78ccfd5d097f88da49a073524bfd499f3bba76800e9e4a5bf33cee83246",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2_a1/cnt_ising_k5_one.json",
+   "sha256": "4012a9f5315bb11a31968cf0b0e7d6df9b99284cb22609e40792264438665e33",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2_a1/cnt_rllbsc_1-5_k2_inv.json",
+   "sha256": "576d3b192ab9afe7fcac525b80c9cdce8d3c4d5308ef77ad3611d2ffd1e21d3b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2_a1/cnt_rllbsc_1-5_k2_null_inv.json",
+   "sha256": "39eae282c3be367bb42e8b6d97ecde7ccf1edeb8800ed3ab889ffee5bd2b6cda",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2_a1/cnt_rllbsc_1-5_k2_null_one.json",
+   "sha256": "0647a47e0700df023c659906b5b46cff0710dcf8ff992069783a62ba584c485b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2_a1/cnt_rllbsc_1-5_k2_one.json",
+   "sha256": "723bbeb9267854bb4c71752998a51bbd587b865b9b26c20cdf67e5022ab41a9e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2_a1/replay_rllbsc_1-5_k2.json",
+   "sha256": "9419dabb9355a378d6352b0be5366c13f7c0b0c75b3be2f25d9ab89a39b133b4",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2_a1/rllbsc_1-5_k2.json",
+   "sha256": "19124df0e05d1dc246cb8ea526ec384426fa80f2ccdb51a6a2f453fb6042d6d0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2_a1/struct_ising_k5.json",
+   "sha256": "7204f927ed0cd470b6d836713d7b351786f9a8144a6fcb6d617e172083242db7",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2_a1/struct_rllbsc_1-5_k2.json",
+   "sha256": "39c1762fd9cc0eaa71c1c2b1e942b5fd9dd4c905dd83bb2518589224c2dd6170",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2_a1/tight_ising_k5.json",
+   "sha256": "70b3c86b9038a9f29d672e837f9b7023dfc1e221589c63117a8b0a877e8727cb",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2_a1/tight_rllbsc_1-5_k2.json",
+   "sha256": "78cd9d97c7b809282b7932bb32a5bd9bd0d6c086b466ebaa0600c028fee2b2f5",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2_a1/tight_trapdoor_k4.json",
+   "sha256": "04beb5db53d8c871709167a52834dde3a490c5dffe0c8dc5adea6cac66629711",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/runs2_a1/verdict_d2_a1.json",
+   "sha256": "7fe271f0671e333e3e8d5145927c9bb3adadf8de81b7dd318bf86f604604f983",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/toy/toy1.json",
+   "sha256": "f1da8640b2d3de0ae4a09d4897b31bfc99d3eb0cbf2595217aa66b08ef639832",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/toy/toy1_count.json",
+   "sha256": "99ea5363eaa22a9797d4e5b8708f428143da03b4391572851f63d7a273bd757d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/toy/toy1_mcount.json",
+   "sha256": "c698c3d4dc4ddf71df044cc0e73f9aabb1d6f45719e3deb822e8473df3f344ad",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/toy/toy1_r2.json",
+   "sha256": "466c9d580e5f103fd76ee6893ed144730733e5b1c6123b224edf190a8dfa380f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/toy/toy1_uni.json",
+   "sha256": "6e05c42f79c58ec7970857da867ff4c5ab8d6d12688b00f832b745d841f3177a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/toy/toy2.json",
+   "sha256": "443c8cdbcbc2d03d0d6d40ec57653d476096ab7fa573e85a3bd12bd539b2c832",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/toy/toy2_count.json",
+   "sha256": "d850c33be3dd36c1813438a2050fe402a2e7c4120b0c53f2a4956fc8e4ea3a32",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/toy/toy2_mcount.json",
+   "sha256": "16a50ce1ad5bd4769a51a74f9d41df28fa2b44c2ae3ffeedac56e92ff9a63baf",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/toy/toy2_uni.json",
+   "sha256": "5793c0f3a3f6390e751d70841479415da5ab080d88a666b289dbec1ed3d25b1f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/toy/toy3.json",
+   "sha256": "2f9aa3433a5ea21f4e909987f0c8ec80616257a22d92a50944bef31cebe8a15a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/toy/toy3_count.json",
+   "sha256": "9a41ec7e9668d0cca2e84ed18d81c89d6d3cf5f86f1690cfe69c674db2be4080",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/toy/toy3_mcount.json",
+   "sha256": "6b65d1d7f98c6e7d2206b0ce69857c82a1685c599db23cf592f6c1f1b6781b81",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/toy/toy3_r2.json",
+   "sha256": "9cfb6b3c81b408db47a19a948dc6d8277a1f0347b95b38a6380cd7b7f3b2735e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/toy/toy4.json",
+   "sha256": "a2d062305bcdb70df6546a943386b0a7bc3282b3ec0de930dc96fc2e24c9fac9",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/toy/toy5.json",
+   "sha256": "fa54bef1a1bd3eb0a0211839e8591695f90884044b8922c9abd46762a62ea2b5",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_1-10_k1_sym.json",
+   "sha256": "635b5b7deb613c0d054d78e35d1bbc1dff02a8daaf2cb7645b07e1bd9a1ac4e2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_1-10_k1_sym.ms",
+   "sha256": "af7736bf1311f848e675bee683d37bed028d0b6b11e5320398d994723133336b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_1-2_k2_sym.json",
+   "sha256": "7ce50177d34b52eeb14ff6c6f9c7337ee8ea631dfd53b93342f9dfc5e7fa89d4",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_1-2_k2_sym.ms",
+   "sha256": "8141744e39ffcf6e6571637ade5f795bfc85b2d6c0de9ecf783e34c452a4c4bd",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_2-5_k1_sym.json",
+   "sha256": "04452be41f68ce943b556714029f2629e49f185f1ff0f8dd8d81a48a281e1a85",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_2-5_k1_sym.ms",
+   "sha256": "303ba31840236dfcafd0a61c631d3e480ebc82f639f1d30f4fdae3bdf0f7575d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_2-7_k1_sym.json",
+   "sha256": "60eb7f114de747347ba3d4909f9dffa1de6343fa1f3c7ff61b1abb749072f655",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_2-7_k1_sym.ms",
+   "sha256": "ec922f87d6e95bb46e6adb1d2e35df770cec263167023ec0063f29056b1c8b34",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_2-9_k1_sym.json",
+   "sha256": "0acecb37030391fc8947e20c20f655705b305a741af135b10ed4fc93a85fcbf6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_2-9_k1_sym.ms",
+   "sha256": "e5f53ff965c75872d92497d939563e098f8c9e9bdb4b9530209b58dac3f05770",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_3-11_k1_sym.json",
+   "sha256": "59c82dbc630642078600048f62b8d8dfd9d5e45339b1f0f43dbe5f94a542a3ec",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_3-11_k1_sym.ms",
+   "sha256": "28f8f27fa58564dd81fbaf348af76ead2d5f4d187467bc2023b232abeceae4c9",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_3-7_k1_sym.json",
+   "sha256": "71f045374249b468bb8ccd90dcfbe26c74e934b0431ec8cc1e7a5e616419025c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_3-7_k1_sym.ms",
+   "sha256": "2302b1a670b27f320c388789ee19c053f48f09602bc33f4fd93a5e31990851b5",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_4-9_k1_sym.json",
+   "sha256": "7ad35e99a50aa36bd9ce708ce4e6e31f1423acba0c88518f6ca955af35079b1b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_4-9_k1_sym.ms",
+   "sha256": "cb27da9a950341125da8c4fbad91fb18d0abad14efbc33e62794340e4f71a107",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_5-6_k1_sym.json",
+   "sha256": "d49234d718d4a593fd4a56af043385c417161993d65621debc23a8a4969b5a44",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_5-6_k1_sym.ms",
+   "sha256": "55045a877539005b6e4772d863e5ebac49ac38d0b6ac7a0fcc2430903be5ede6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_5-8_k1_sym.json",
+   "sha256": "51c8f47f81645540e26e7944b780aa6f3215762d0f64a965e3baeebded853277",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_5-8_k1_sym.ms",
+   "sha256": "623795605f0cc74fbc80d69ccfd8fa44a321bbc43684f9080d8eb5820c4f919f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_7-12_k1_sym.json",
+   "sha256": "52398bfbff3286a9c45b32781f39217037b70179ba4fb648e4c0c73fa88e3a3c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_dec_7-12_k1_sym.ms",
+   "sha256": "7e7384154d84f17a072cf9fd52f6fbbf08d970619f10ff41d2dfad521e93dce3",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_ising_k3_sym.json",
+   "sha256": "6cfad51e76f7f8a6d5af5d7ffd3849e587c6b60b791a136461f0f59f0fa8a32c",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_ising_k3_sym.ms",
+   "sha256": "4b0c94c805481d69848cc48ae899f4f18d2b9331e9b0c3f5e64b8aebfb0aed1f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_ising_k4_sym.json",
+   "sha256": "20c6e3fd3fd9cbd857bfd69e781a82c9bb663a5258fcbcd89f7439e471dc2b54",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_ising_k4_sym.ms",
+   "sha256": "0646898c47d62278deeb9a08f11b0c3c9289f21e23ce898c1ff6245861ec8b2b",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_rllbec_1-2_k2.json",
+   "sha256": "00dec97d23b1871d41c4b5c31865a4c5410e70e4e01c532030d7b50e33d5eecc",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_rllbec_1-2_k2.ms",
+   "sha256": "1f4ccc5ebbe8325c8c2dd1ed251bdf3b0a7cff568e90ba03b61855b4293343d6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_rllbec_1-2_k3.json",
+   "sha256": "d0f807cb89e28a044d30373f1b300a4120d28b190d0bf36f48294b9a64cc2b38",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_rllbec_1-2_k3.ms",
+   "sha256": "e7fb9894b5f0ccd71b5ecc521bd5b18692389f1813c96a794a5854bce0adc076",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_rllbsc_1-4_k2.json",
+   "sha256": "606be89dac6f03ca40bc0d7c97c8f269a8a1fa7f6d6bfdfa90b5ae2c2df01578",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_rllbsc_1-4_k2.ms",
+   "sha256": "63e63973fbec76994c86ee4e5749c320e2ec9490d52440164fea7c2763d28c43",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_rllbsc_1-5_k2.json",
+   "sha256": "bf68674b9647a5fc9cbd26d7283083c5c1f35c1fc99570b580106b5e27e06b8a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_rllbsc_1-5_k2.ms",
+   "sha256": "2d9fd00a7d45f2f17548086b3e0172a5831b05c30c1c95c258107908987620de",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_trapdoor_k3_sym.json",
+   "sha256": "b072a30138c8b6028ae4b35a28037a1369d2bfb39d48ce805497ec906a4c0e66",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/posthoc/q_trapdoor_k3_sym.ms",
+   "sha256": "3cc8e1e3b84d94285deb03c059306dae05099b4a5ee8ffba6906a350760cf3d3",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "results/degree/irr_scan_40.json",
+   "sha256": "530c178a24552117259dd902f72efb4005019a58c839316ec9d0e91f8ba4acc6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/degree/count_d.py",
+   "sha256": "a439d23e3ce33d2194583d04eb5d08c06372d6a09af1fa5bf7e39bdbc277a805",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/degree/mcount_d.py",
+   "sha256": "13e7d1247a48ff6241504a65106fdf45ff88bac2518e90e06fc9773bdd928729",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/degree/r2_d.py",
+   "sha256": "7e3fd3b1eea88b658b277f25103b30ceea6d1e5cac2eaf46eed21c5f17336d90",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/degree/uni_d.py",
+   "sha256": "85ac2ae3e278d4dfec86b282176759cc78772f32d8255208941cbae3a19d84ca",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/degree/build_d.py",
+   "sha256": "fc18ca700f2436aeb1ff3f69f3a8196dddef20ef72bdb37446132857d70e9867",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/degree/predict_d2.py",
+   "sha256": "e7a5a7409fffcf3b0283a2e3e2377107c598f2574ea8a4e310fa16cbbebbb85f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/degree/make_mock.py",
+   "sha256": "88a89430091f64ea6dab8f991f642f5119384118bcfe5ae131d95915c139a8df",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/degree/tight_float.py",
+   "sha256": "ccba28286f5f8a279702429ff170fdbe73c0424d21f09c7dc49df401d660b4d0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/degree/proof/dec_sym.py",
+   "sha256": "d2b70702c52159dab72d574a73eb76d9297a8b7d3eafa5ee31b281c0a4d25ec8",
+   "source": "sha256 of the lab file (recorded hash prefix d2b70702c52159da checked at build)"
+  },
+  {
+   "path": "code/degree/proof/dec_T.py",
+   "sha256": "025178988fba4dd309fbf8495078d3c971f5de5f9e30320e74a53318d9463092",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/degree/proof/irr_scan.py",
+   "sha256": "e14ff09d06fb072b5152d6337a7c5e0ff2a4a8042d79050d09a2479ceebf8393",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/degree/posthoc/field_q.py",
+   "sha256": "2bc58df1b3ed85788875130b2c8c08403f27400e9bc269f8a060c6a0715852e6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/irr/lj_enum.py",
+   "sha256": "1a5ab9566ff3e33df4d4a08d31dadd9af40864890627ffdeb23d07ab66e7ddfc",
+   "source": "sha256 of the lab file (recorded hash prefix 1a5ab9566ff3e33d checked at build)"
+  },
+  {
+   "path": "code/irr/enum_P.out",
+   "sha256": "c3aaf7ca7ece02bca10e59aa655d722043fa658010e17322203810cf740d98fe",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/irr/enum_P.json",
+   "sha256": "6c1c9dbc02f06e70d83781c595efd8f50564f6ba97dbdc3f741b0972a165e119",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/irr/tree_P.txt",
+   "sha256": "471ffba863c3e9086ecd96054cec141cf81b12b8e946725df37811ae9c505b43",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/irr/enum_M.out",
+   "sha256": "e322871ce05cc817aee5b18c3969609412ebce68f61b0e7a3444f4c2af474c4f",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/irr/enum_M.json",
+   "sha256": "e5fbf4603ef06e189e901b356bbd25a2cb8079399dfac4f1b8ddef451ddf1df2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/irr/tree_M.txt",
+   "sha256": "e667fe45eab0f39530cf3abb80196c063a133203f398d08efca5280020d53a44",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/irr/enum_P_n2m.out",
+   "sha256": "64c5ce21ffb80175e30d0815267f19a477feb6a75a4217194c3e9faaf7795752",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/irr/enum_M_n2m.out",
+   "sha256": "935d2dd0ae3648de2a666719d7376509eea3bdcaf07ba88d0d47d99710a82349",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/irr/enum_P_weak.out",
+   "sha256": "d54599b280c396ad1cbfaac51e9322fa733aaf802d5591fb591e14b3fd0f380e",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/irr/enum_M_weak.out",
+   "sha256": "a3133a9693e4eda250027a69a482261168167f6af765438ca12bf7d99385c8d6",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/irr/enum_teeth.out",
+   "sha256": "3f2617b84af1c589920a744be011b521dd260f38183b5dcd64205237008f5851",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "code/irr/irr_control_120_17.out",
+   "sha256": "fccd219a0bcfda9c7464456505388e445d86ced1a9fe31a17c8ca93a1adf63b1",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/irr/ref_brute.py",
+   "sha256": "d87c84223ce45513fe878aa1c6b0f13648f20eb709b1bec661d948061628bdfb",
+   "source": "sha256 of the lab file (recorded hash prefix d87c84223ce45513 checked at build)"
+  },
+  {
+   "path": "referees/code/irr/ref_factor.py",
+   "sha256": "966681b57a918ed6c62993ef2aa1dc253827ed0262b0e9337a9e3a7d943855ee",
+   "source": "sha256 of the lab file (recorded hash prefix 966681b57a918ed6 checked at build)"
+  },
+  {
+   "path": "referees/code/irr/smt_P.out",
+   "sha256": "fb642536d68088236e34e664d59f583f72928533879fe10dac5ee16c50790d4d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/irr/smt_M.out",
+   "sha256": "1be7386d70092f9c007acc1de3e7b83c1264a28393901edc3b21fc83cad5a544",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/irr/smt_P_noexcl.out",
+   "sha256": "648c1187e820793c82ee39c178978cc6279a005ca31b56048dccb6a670237e29",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/irr/smt_M_noexcl.out",
+   "sha256": "d6f148f1bc7aa2279bf277440ff7beeec160afe49b5243cf9764e8465ec29a60",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/irr/smt_teeth.out",
+   "sha256": "36860d8455fd090e25e906cae7116d441b4a014bdcdedbbfbcc4e07af883de7a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/irr/brute_30.out",
+   "sha256": "401b58c39b7d6d5116c3b225cfb12b694857f3ba82a6355e1d41b5008d71bed1",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/irr/factor_60.out",
+   "sha256": "0874acab913acb5f2d050d568c4db5e13a10f8568fc27592e6c7ef140d1e6300",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/irr/seat_enum_teeth7_1_-1_2_-1.out",
+   "sha256": "850e4a17f29b22dc6cb8ab001891a949fcefb2ac586f20dfff2120e3eeaaa5e0",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/irr/seat_enum_teeth7_1_1_2_-1.out",
+   "sha256": "d4f2458abb19ede54b89378f70fe373b963984080e68318fb98ac06e834fe0b3",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/irr/seat_enum_teeth7_1_1_2_1.out",
+   "sha256": "ae1917a95a8a0240a1f327a9cadab18b998f0e448598297e0ca80324f6d58862",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/irr/smt_teeth7_1_-1_2_-1.out",
+   "sha256": "b4f1dcea57add3c61b351783aeccfcd51d4005238252c42630794b84fdaf8a5d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/irr/smt_teeth7_1_1_2_-1.out",
+   "sha256": "41d477620c05272b2f7ad609a924f0958f02c6f1dde7fa03db4753ddd36dd7fa",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/irr/smt_teeth7_1_1_2_1.out",
+   "sha256": "fae1a6ada181a50065ba7f552021edbd80933be9fc71bac2c76f08a8d5715ec2",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/degree/ref_dec.py",
+   "sha256": "8cfb42d1e92c1ed707d6f8325323feed78b76eddb8aca5be6319a6a4f3bc9a7d",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/degree/ref_dec.out",
+   "sha256": "bd09d404880ea125f25a0e10e397280f529a3c309648fa817ba77a9cef7ba637",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/degree/realsol.py",
+   "sha256": "e633af79e7d1de0cf4986772b5650612892a469b9760c5e2ae1f54dddc9156bf",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/degree/realsol.out",
+   "sha256": "0fa49b49990a0829cd2e2b174b23b58095773490fb6d7f16f538de1cc9d19507",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "referees/code/degree/ref_irr_80.out",
+   "sha256": "016740606378287eab7838fc1b2162c83c5fcdaa1c3627f4183c84491b189b56",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "lean/ChanD.lean",
+   "sha256": "74a1c13e45ca810c76e682a1a574a2bdc3dd2149973e590ebb01f9806137c6a6",
+   "source": "sha256 of the lab file (recorded hash prefix 74a1c13e45ca checked at build)"
+  },
+  {
+   "path": "lean/ChanDTeeth.lean",
+   "sha256": "3d2f6a3ae57709c897db7d4124eea0879395c5e197ea9905a8f34628938c883a",
+   "source": "sha256 of the lab file"
+  },
+  {
+   "path": "lean/ChanIrr.lean",
+   "sha256": "f35b873ca748df8e4428f9c6b31ab1472579b80e8978303fc4140e900db27aec",
+   "source": "sha256 of the lab file (recorded hash prefix f35b873ca748df8e checked at build)"
+  },
+  {
+   "path": "lean/ChanIrrTeeth.lean",
+   "sha256": "576aecbfadde561c25086dfbd3b18a06818c7ebe49ef61a58795f6f437871be9",
+   "source": "sha256 of the lab file (recorded hash prefix 576aecbfadde561c checked at build)"
+  },
+  {
+   "path": "referees/REFEREE-IRR-2.md",
+   "sha256": "47b1486704d44a9c4efb136d09be35c2690fef7ec0ef8e16ba17d8eff9932543",
+   "source": "excerpt (lines 1-61) of release-exact/REFEREE-RELEASE-V11-1.md; the pin is the sha256 of the excerpt"
+  },
+  {
+   "path": "referees/code/irr2/r8_minfirst.py",
+   "sha256": "2b55289dcb65aebb94abce599e75a557b806df5b3c40e328930c9e016a3fc3a5",
+   "source": "seats/referee-8/r8_minfirst.py"
+  },
+  {
+   "path": "referees/code/irr2/r8_fast.py",
+   "sha256": "40a12979687d67f4b75d9a3b949ce89cba3e21da03cb91c5c1d7e189df239cd9",
+   "source": "seats/referee-8/r8_fast.py"
+  },
+  {
+   "path": "referees/code/irr2/r8_d2.py",
+   "sha256": "f3534c55159a4b7baf186d82c7343f42740b326d30402efb07a26b9a525455b3",
+   "source": "seats/referee-8/r8_d2.py"
+  },
+  {
+   "path": "referees/code/irr2/fast_P_lt.out",
+   "sha256": "b11b3d58620a0f9a81ee402d9031391830578a6cf21887133920d477dd7a5d69",
+   "source": "seats/referee-8/fast_P_lt.out"
+  },
+  {
+   "path": "referees/code/irr2/fast_P_gt.out",
+   "sha256": "2fe1969113645d29ad7fdbd59a0aeb208547cc4a717bf334f50f9308751cc196",
+   "source": "seats/referee-8/fast_P_gt.out"
+  },
+  {
+   "path": "referees/code/irr2/fast_P_n2m.out",
+   "sha256": "b9cad69a1075900ace0d8bbf8ef2dbc2c376e6b7dc5ecc7e0288ec392058d602",
+   "source": "seats/referee-8/fast_P_n2m.out"
+  },
+  {
+   "path": "referees/code/irr2/fast_M_n2m.out",
+   "sha256": "f262b7a2388f6c399fa952ac0d2a91882f1ff62e0753a4faacf76c862f6705e4",
+   "source": "seats/referee-8/fast_M_n2m.out"
+  },
+  {
+   "path": "referees/code/irr2/out_1_1_-1_-2.txt",
+   "sha256": "09355953e8a2aafddd1627f8468e99cdc4f06d2a6d72bdc362788638353e12b2",
+   "source": "seats/referee-8/out_1_1_-1_-2.txt"
+  },
+  {
+   "path": "referees/code/irr2/out_teeth_mills.txt",
+   "sha256": "fd14720e9258f96b90d0babacb6d379e6dd37b6528c123790c0261017f7c18f3",
+   "source": "seats/referee-8/out_teeth_mills.txt"
+  },
+  {
+   "path": "referees/code/irr2/fast_teeth7_gt.out",
+   "sha256": "a9a3e18f0b730e9249999b101d72e6380148fdffa52372783e6c188500797803",
+   "source": "seats/referee-8/fast_teeth7_gt.out"
   }
  ]
 }

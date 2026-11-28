@@ -1,0 +1,57 @@
+== fresh DEC order 1 03:50:13
+   (I) 5 circulations on 8 tight pairs; common mean reward: True;  a^121 = X_0 in K  t=1.0s
+   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=1.0s
+   => U_1(dec:3/11) = 0.97367775248440875833276101604338063336  certified_exact = True  a in Q(T): False  t=1.1s
+status: EXACT | certificate: dec_3-11_k1_cert.json
+  U_replay: [0.973677752484408758332761016043380633367473658055921298180579 +/- 3.56e-61]
+REPLAY PASS dec_3-11_k1_cert.json
+   (I) 5 circulations on 8 tight pairs; common mean reward: True;  a^81 = X_0 in K  t=0.1s
+   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=0.1s
+   => U_1(dec:4/9) = 0.77054081859426476358197257744463862337  certified_exact = True  a in Q(T): False  t=0.1s
+status: EXACT | certificate: dec_4-9_k1_cert.json
+  U_replay: [0.770540818594264763581972577444638623374038864480139542630131 +/- 2.11e-62]
+REPLAY PASS dec_4-9_k1_cert.json
+   (I) 5 circulations on 8 tight pairs; common mean reward: True;  a^144 = X_0 in K  t=0.1s
+   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=0.1s
+   => U_1(dec:7/12) = 0.59577665519513927661731383627536791265  certified_exact = True  a in Q(T): False  t=0.1s
+status: EXACT | certificate: dec_7-12_k1_cert.json
+  U_replay: [0.595776655195139276617313836275367912654392327081661474911053 +/- 5.01e-62]
+REPLAY PASS dec_7-12_k1_cert.json
+   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=0.1s
+   minimal polynomial of a = 2^-U: degree 150 (g(x^25) has 1 irreducible factors; exactly one vanishes at a)
+   => U_1(dec:2/5) = 0.82441219682120741576373853848734774905  certified_exact = True  a in Q(T): False  t=0.1s
+status: EXACT | certificate: dec_2-5_k1_cert.json
+  U_replay: [0.824412196821207415763738538487347749050233886862700305521035 +/- 2.82e-61]
+REPLAY PASS dec_2-5_k1_cert.json
+   (I) 5 circulations on 8 tight pairs; common mean reward: True;  a^49 = X_0 in K  t=0.1s
+   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=0.1s
+   => U_1(dec:2/7) = 0.95877043717988379402234027158337916137  certified_exact = True  a in Q(T): False  t=0.1s
+status: EXACT | certificate: dec_2-7_k1_cert.json
+  U_replay: [0.958770437179883794022340271583379161375744916805723356061060 +/- 2.61e-62]
+REPLAY PASS dec_2-7_k1_cert.json
+   (D) 0 pairs outside the tight set, all certified strictly below rho: True; largest None  t=0.1s
+   minimal polynomial of a = 2^-U: degree 180 (g(x^36) has 1 irreducible factors; exactly one vanishes at a)
+   => U_1(dec:5/6) = 0.25293447671298713036804507273491104341  certified_exact = True  a in Q(T): False  t=0.1s
+status: EXACT | certificate: dec_5-6_k1_cert.json
+  U_replay: [0.252934476712987130368045072734911043411258041471290949274035 +/- 7.28e-62]
+REPLAY PASS dec_5-6_k1_cert.json
+memcap: exit 0, peak 0.01 GB of 8.00 GB cap
+dec_3-11_k1      degK= 16 primary=dec_3-11_k1_sym      full J=4 eqdeg=[2, 2, 15] sym=(3, [2, 13]) H-S=True g=121 null=(['00>0', '11>1'], 2, [16])
+dec_4-9_k1       degK= 10 primary=dec_4-9_k1_sym       full J=4 eqdeg=[2, 2, 7] sym=(3, [2, 6]) H-S=True g=81 null=(['00>0', '11>1'], 2, [10])
+dec_7-12_k1      degK=  7 primary=dec_7-12_k1_sym      full J=4 eqdeg=[2, 2, 8] sym=(3, [2, 4]) H-S=True g=144 null=(['00>0', '11>1'], 2, [6])
+dec_2-5_k1       degK=  6 primary=dec_2-5_k1_sym       full J=4 eqdeg=[2, 2, 5] sym=(3, [2, 4]) H-S=True g=25 null=(['00>0', '11>1'], 2, [6])
+dec_2-7_k1       degK= 10 primary=dec_2-7_k1_sym       full J=4 eqdeg=[2, 2, 9] sym=(3, [2, 8]) H-S=True g=49 null=(['00>0', '11>1'], 2, [10])
+dec_5-6_k1       degK=  5 primary=dec_5-6_k1_sym       full J=4 eqdeg=[2, 2, 6] sym=(3, [2, 3]) H-S=True g=36 null=(['00>0', '11>1'], 2, [3])
+dec:3/11 k=1 mode=actual: status=OK count=16 mult=16 orbits=[[2, 14], [4, 12], [1, 2, 2, 11]] sec=[0.0, 0.0, 0.0]
+dec:3/11 k=1 mode=actual: status=OK count=16 mult=16 orbits=[[2, 14], [4, 12], [1, 2, 2, 11]] sec=[0.0, 0.0, 0.0]
+dec:4/9 k=1 mode=actual: status=OK count=10 mult=10 orbits=[[3, 3, 4], [1, 1, 8], [1, 1, 8]] sec=[0.0, 0.0, 0.0]
+dec:4/9 k=1 mode=actual: status=OK count=10 mult=10 orbits=[[3, 3, 4], [1, 1, 8], [1, 1, 8]] sec=[0.0, 0.0, 0.0]
+dec:7/12 k=1 mode=actual: status=OK count=14 mult=14 orbits=[[1, 1, 2, 2, 3, 5], [1, 1, 1, 5, 6], [2, 5, 7]] sec=[0.0, 0.0, 0.0]
+dec:7/12 k=1 mode=actual: status=OK count=7 mult=7 orbits=[[2, 5], [1, 6], [7]] sec=[0.0, 0.0, 0.0]
+dec:2/5 k=1 mode=actual: status=OK count=6 mult=6 orbits=[[1, 1, 4], [1, 5], [6]] sec=[0.0, 0.0, 0.0]
+dec:2/5 k=1 mode=actual: status=OK count=6 mult=6 orbits=[[1, 1, 4], [1, 5], [6]] sec=[0.0, 0.0, 0.0]
+dec:2/7 k=1 mode=actual: status=OK count=10 mult=10 orbits=[[1, 1, 3, 5], [1, 1, 2, 6], [10]] sec=[0.0, 0.0, 0.0]
+dec:2/7 k=1 mode=actual: status=OK count=10 mult=10 orbits=[[1, 1, 3, 5], [1, 1, 2, 6], [10]] sec=[0.0, 0.0, 0.0]
+dec:5/6 k=1 mode=actual: status=OK count=10 mult=10 orbits=[[1, 1, 1, 3, 4], [1, 1, 1, 3, 4], [1, 1, 2, 2, 4]] sec=[0.0, 0.0, 0.0]
+dec:5/6 k=1 mode=actual: status=OK count=5 mult=5 orbits=[[1, 4], [1, 4], [1, 4]] sec=[0.0, 0.0, 0.0]
+FRESH DONE 03:50:47

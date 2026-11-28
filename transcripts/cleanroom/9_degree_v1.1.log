@@ -1,0 +1,115 @@
+$ python lj_enum.py 1 1 -2 -1
+mode: n != 2m; cuts: Fourier-Motzkin
+f = 1 x^(m+n) + 1 x^n + -2 x^m + -1;  0 < m < n (real exponents)
+targets: N: -1, m: 3, n: -3, n-m: -2
+coefficient vectors k (constant term first, leading term last, leading > 0): 40
+  LEAF k=(-1, -2, 1, 1): GENERIC: positions p_1.. = (1)m+(0)n, (0)m+(1)n
+  LEAF k=(-1, -1, 2, 1): GENERIC: positions p_1.. = (1)m+(0)n, (0)m+(1)n
+search nodes 460, branches cut 1198, leaves listed 2, sec 0.5
+DONE
+exit code: 0
+$ python lj_enum.py 1 1 -1 -2
+mode: n != 2m; cuts: Fourier-Motzkin
+f = 1 x^(m+n) + 1 x^n + -1 x^m + -2;  0 < m < n (real exponents)
+targets: N: -2, m: 3, n: -3, n-m: -1
+coefficient vectors k (constant term first, leading term last, leading > 0): 8
+  LEAF k=(-2, -1, 1, 1): GENERIC: positions p_1.. = (1)m+(0)n, (0)m+(1)n
+  LEAF k=(-1, -1, 1, 2): GENERIC: positions p_1.. = (1)m+(0)n, (0)m+(1)n
+search nodes 26, branches cut 4, leaves listed 2, sec 0.0
+DONE
+exit code: 0
+$ python lj_enum.py 1 1 2 -1
+mode: n != 2m; cuts: Fourier-Motzkin
+f = 1 x^(m+n) + 1 x^n + 2 x^m + -1;  0 < m < n (real exponents)
+targets: N: -1, m: -1, n: 1, n-m: 2
+coefficient vectors k (constant term first, leading term last, leading > 0): 40
+  LEAF k=(-1, -1, -2, 1): GENERIC: positions p_1.. = (1)m+(0)n, (0)m+(1)n
+  LEAF k=(-1, 2, 1, 1): GENERIC: positions p_1.. = (1)m+(0)n, (0)m+(1)n
+  LEAF k=(-1, -1, 1, -1, -1, -1, 1): RATIO: m/n = 1/4
+  LEAF k=(-1, 1, 1, 1, -1, 1, 1): RATIO: m/n = 1/4
+search nodes 1446, branches cut 9020, leaves listed 4, sec 3.5
+DONE
+exit code: 0
+$ bash run_all.sh
+exit code: 0
+enum_P.json: identical to the shipped file
+tree_P.txt: identical to the shipped file
+  LEAF k=(-1, -2, 1, 1): GENERIC: positions p_1.. = (1)m+(0)n, (2)m+(0)n
+  LEAF k=(-1, -1, 2, 1): GENERIC: positions p_1.. = (1)m+(0)n, (2)m+(0)n
+search nodes 216, branches cut 816, leaves listed 2, sec 0.3
+  LEAF k=(-2, -1, 1, 1): GENERIC: positions p_1.. = (1)m+(0)n, (2)m+(0)n
+  LEAF k=(-1, -1, 1, 2): GENERIC: positions p_1.. = (1)m+(0)n, (2)m+(0)n
+search nodes 12, branches cut 8, leaves listed 2, sec 0.0
+  LEAF k=(1, 1, 2, 1): GENERIC: positions p_1.. = (1)m+(0)n, (0)m+(1)n
+  LEAF k=(1, 2, 1, 1): GENERIC: positions p_1.. = (1)m+(0)n, (0)m+(1)n
+  LEAF k=(1, -1, 1, 1, 1, 1, 1): RATIO: m/n = 3/5
+  LEAF k=(1, 1, 1, 1, 1, -1, 1): RATIO: m/n = 3/5
+search nodes 344, branches cut 848, leaves listed 4, sec 0.4
+$ python irr_control.py 120 17
+(A) NMAX=120: tested {'P': 7080, 'M': 7080, 'G+': 4384, 'G-': 4384}; reducible {'P': [], 'M': [], 'G+': [], 'G-': []}; sec=61.1
+    n = 2m cases (m, n, P irreducible, M irreducible), first 12: [(1, 2, True, True), (2, 4, True, True), (3, 6, True, True), (4, 8, True, True), (5, 10, True, True), (6, 12, True, True), (7, 14, True, True), (8, 16, True, True), (9, 18, True, True), (10, 20, True, True), (11, 22, True, True), (12, 24, True, True)]
+    n = 2m: P reducible for m in [] ; M reducible for m in []
+(B) NB=17: 118 polynomials; each must have exactly 2 solutions k with k_N > 0 (f or -f*, up to sign) and no other: violations []; sec=12.0
+(C) teeth x^8+x^7+x-1: solutions 4, not +-f/+-f*: [{0: -1, 8: 1, 2: 1, 4: 1}, {0: -1, 8: 1, 4: -1, 6: -1}]; factorisation (1, [(x^2 + 1, 1), (x^3 + x^2 + (-1), 1), (x^3 + (-1)*x + 1, 1)])
+DONE
+exit code: 0
+rank(ties) = 2  rank(claim) = 2  rank(all four) = 2
+ties = C [t1; t2] with C = [{c0: 0, c1: 2 - 2*e, c2: -2*e**2 + 4*e - 2, c3: 2 - 2*e}]  det C = -4*(e - 1)**3
+SYMBOLIC CHECK PASS
+exit code: 0
+$ python replay_x3.py ../certificates/rllbsc_1-5_k2_a1_cert.json
+  field_degree: 80
+  U_replay: [0.228285681380926055563673007131060282181814446687714221604000 +/- 4.69e-61]
+REPLAY PASS rllbsc_1-5_k2_a1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/dec_3-11_k1_cert.json
+  field_degree: 16
+REPLAY PASS dec_3-11_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/dec_4-9_k1_cert.json
+  field_degree: 10
+REPLAY PASS dec_4-9_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/dec_7-12_k1_cert.json
+  field_degree: 7
+REPLAY PASS dec_7-12_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/dec_2-5_k1_cert.json
+  field_degree: 6
+REPLAY PASS dec_2-5_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/dec_2-7_k1_cert.json
+  field_degree: 10
+REPLAY PASS dec_2-7_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/dec_5-6_k1_cert.json
+  field_degree: 5
+REPLAY PASS dec_5-6_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/referee-posthoc/dec_3-13_k1_cert.json
+  field_degree: 20
+REPLAY PASS dec_3-13_k1_cert.json
+exit code: 0
+$ python replay_x3.py ../certificates/referee-posthoc/dec_5-9_k1_cert.json
+  field_degree: 10
+REPLAY PASS dec_5-9_k1_cert.json
+exit code: 0
+$ python uni_d.py ../../results/degree/runs/sys/ising_k2_sym.json ../../runs/uni_ising_k2.json
+ising k=2: exact-Q count=7 orbits=[7]
+exit code: 0
+$ python r2_d.py ../../results/degree/runs/sys/ising_k2_sym.json ../../runs/r2_ising_k2.json
+ising k=2: R2 status=OK R2=7 subsets=3
+exit code: 0
+  shape (1, 1, 2, -1): 1 pairs; first (m, n, max #terms of an OTHER k): [(2, 8, 7)]
+  shape (1, 1, 2, 1): 2 pairs; first (m, n, max #terms of an OTHER k): [(3, 5, 7), (6, 10, 7)]
+  shape (1, 2, 1, -1): 5 pairs; first (m, n, max #terms of an OTHER k): [(1, 4, 4), (2, 4, 7), (2, 8, 4), (3, 12, 4), (4, 8, 7)]
+  shape (1, 2, 1, 1): 2 pairs; first (m, n, max #terms of an OTHER k): [(3, 5, 7), (6, 10, 7)]
+DONE
+exit code: 0
+    import z3
+ModuleNotFoundError: No module named 'z3'
+memcap: exit 1, peak 0.01 GB of 8.00 GB cap
+exit code: 1
+$ python tools/fill_table.py --check
+fill_table: 30 rows, 8 exact forms re-derived, 9 release-built cells cross-checked to 1e-50; 0 file(s) would change
+exit code: 0

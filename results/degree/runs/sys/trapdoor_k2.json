@@ -1,0 +1,102 @@
+{
+ "format": "d-system-2",
+ "spec": "trapdoor",
+ "k": 2,
+ "pairs": [
+  "000>0",
+  "000>1",
+  "001>1",
+  "011>1",
+  "100>0",
+  "110>0",
+  "111>0",
+  "111>1"
+ ],
+ "J": 3,
+ "n_kernel": 0,
+ "n_pairs": 8,
+ "pruned_pairs": [],
+ "sym_requested": false,
+ "symmetry": null,
+ "n_T_entries": 8,
+ "n_contexts": 4,
+ "n_forms": 5,
+ "forms": [
+  [
+   4,
+   3,
+   0
+  ],
+  [
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   3,
+   4
+  ],
+  [
+   1,
+   2,
+   0
+  ],
+  [
+   0,
+   2,
+   1
+  ]
+ ],
+ "mass_form": [
+  1,
+  8,
+  1
+ ],
+ "mass_den": 1,
+ "equations": [
+  {
+   "E": {
+    "0": -1,
+    "2": 1,
+    "3": 1,
+    "4": -1
+   },
+   "rhs": "1/1",
+   "s": 0
+  },
+  {
+   "E": {
+    "0": -13,
+    "1": 10,
+    "2": -13,
+    "3": 8,
+    "4": 8
+   },
+   "rhs": "1/69522857666015625",
+   "s": 0
+  }
+ ],
+ "a_equation": {
+  "E": {
+   "0": 1,
+   "3": -1
+  },
+  "rhs": "4/1",
+  "s": 1
+ },
+ "g": 1,
+ "exponent_lattice_index": 1,
+ "max_abs_exponent": 13,
+ "eq_degrees": [
+  2,
+  26
+ ],
+ "primes": [
+  2,
+  3,
+  5
+ ],
+ "model_pairs": 16,
+ "model_states": 8
+}

@@ -1,0 +1,28 @@
+{
+ "spec": "ising",
+ "k": 5,
+ "tag": "ising_k5",
+ "primary": "ising_k5_sym",
+ "J": 9,
+ "eq_degrees": [
+  2,
+  5,
+  7,
+  10,
+  13,
+  16,
+  14,
+  29
+ ],
+ "g": 1,
+ "n_forms": 30,
+ "full_J": 17,
+ "null": {
+  "dropped": [
+   "000000>0",
+   "111111>1"
+  ],
+  "J_null": 8
+ },
+ "n_tight": 54
+}
