@@ -4,7 +4,7 @@ Moki & Julio (AI-assisted) · 2026 · version 1.1
 
 ## In plain words
 
-For a channel with memory one usually cannot compute the capacity C, so one proves ceilings. A standard ceiling uses a table that predicts each output from the previous k outputs; the best such table gives a number $`U_k \ge C`$. In the literature most of them appear as decimals from an optimiser; a few low-order ones have published closed expressions (Section 4). We give a proof draft that, for five classic channels with rational parameters (the trapdoor channel through its collapsed chain), each is minus the base-2 logarithm of an algebraic number (refereed by our own referee seat, not peer reviewed), and we compute twenty of them exactly with certificates that a small independent program re-checks. Along the way: a certified window for the Ising channel's capacity that lies below a lower bound quoted in the literature; one exact plateau ($`U_3 = U_4`$ for the Ising channel) with its mechanism; and a closed form for a published ceiling curve of the dicode erasure channel.
+For a channel with memory one usually cannot compute the capacity C, so one proves ceilings. A standard ceiling uses a table that predicts each output from the previous k outputs; the best such table gives a number $`U_k \ge C`$. In the literature most of them appear as decimals from an optimiser; a few low-order ones have published closed expressions (Section 4). We give a proof draft that, for five classic channels with rational parameters (the trapdoor channel through its collapsed chain), each is minus the base-2 logarithm of an algebraic number (refereed by our own referee seat, not peer reviewed), and we compute twenty-nine of them exactly (twenty in version 1.0) with certificates that a small independent program re-checks. Along the way: a certified window for the Ising channel's capacity that lies below a lower bound quoted in the literature; one exact plateau ($`U_3 = U_4`$ for the Ising channel) with its mechanism; and a closed form for a published ceiling curve of the dicode erasure channel.
 
 Not claimed: any capacity; a closed form for the Ising capacity; peer review; tightness of the ceilings.
 
@@ -234,7 +234,7 @@ Method: the duality bound with Markov output models is from arXiv:1911.02113 and
 - Exactness of each cell rests on the checker and on python-flint's exact and ball arithmetic. The release-built certificates are outside any seal.
 - The trapdoor values are optima of the collapsed relaxation.
 - The Ising floor assumes correctly rounded binary64 arithmetic.
-- The counting law is not proved. The DEC closed form and degree formula rest on Theorem D2 and the irreducibility proof, each with one internal referee round.
+- The counting law is not proved. The DEC closed form and degree formula rest on Theorem D2 (a proof draft, two internal referees) and the irreducibility proof (computer-assisted, refereed twice internally).
 - Equality of solution count and field degree is modular evidence on seven independent cells, not a theorem.
 - Plateau statements other than Ising 3 = 4 are floating-point observations at the stated orders.
 - The Lean build was run by the lab lead only; the referee seats checked the Lean statements by exact arithmetic but did not rebuild them.

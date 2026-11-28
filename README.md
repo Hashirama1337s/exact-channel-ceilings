@@ -30,7 +30,7 @@ Width 0.0002599 (rounded up). Floor: `transcripts/ising-floor/P1_N24.log`. Ceili
 
 4. **Two structural finds.** For the Ising channel the order-4 ceiling equals the order-3 ceiling exactly (a plateau), and we show the mechanism. For the dicode erasure channel the whole order-1 ceiling curve, already plotted in the literature, has a closed form.
 
-5. **Added in version 1.1: what sets the degrees.** A rule (the degree is the size of the optimum's Galois orbit among the solutions of the tie equations), tested by one sealed prediction (degree 80 predicted, 80 certified), and a degree theorem for the dicode erasure channel at every rational erasure rate. See the two sections added below the dicode closed form.
+5. **Added in version 1.1: what sets the degrees.** A rule (the degree is the size of the optimum's Galois orbit among the solutions of the tie equations), tested by one sealed prediction (degree 80 predicted, 80 certified; inconclusive as first sealed, held under a sealed amendment), and a degree theorem for the dicode erasure channel at every rational erasure rate. See the two sections added below the dicode closed form.
 
 ![Number line: our certified window for the Ising capacity lies below the lower bound 0.5451 quoted in the literature; the 0.545 axis tick of the plotted bound, a three-decimal label, is shown beside it](figures/ising_window.svg)
 
