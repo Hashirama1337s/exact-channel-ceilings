@@ -2,9 +2,9 @@
 
 **For five classic channels with memory, at rational noise levels, each standard computed ceiling on capacity is minus the base-2 logarithm of an exact algebraic number (input-driven channels, and the trapdoor channel through its collapsed chain). We give a proof draft saying why, the exact numbers with certificates anyone can re-check, a certified window for the Ising channel, and the one place where a longer memory buys exactly nothing**
 
-Moki & Julio (AI-assisted) · 2026 · version 1.0 · code MIT, everything else CC BY 4.0 (LICENSE-CODE, LICENSE)
+Moki & Julio (AI-assisted) · 2026 · version 1.0 · DOI [10.5281/zenodo.24619820](https://doi.org/10.5281/zenodo.24619820) · code MIT, everything else CC BY 4.0 (LICENSE-CODE, LICENSE)
 
-![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
+[![DOI 10.5281/zenodo.24619820](brand/doi.svg)](https://doi.org/10.5281/zenodo.24619820) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 > A ceiling on a channel's capacity is usually a decimal out of an optimiser. For these channels 2 to the minus ceiling, a, is the root of an integer polynomial: $`3a = 2`$, $`16a^7 = 27(1-a)^3`$, $`7a^4 = 1`$, and at higher orders it lives in number fields of degree 25, 44 and 59.
 
@@ -205,7 +205,7 @@ Caveats, plainly: this is our reading of the printed statement; our evaluations 
 
 ## How to cite
 
-Moki & Julio, "Exact ceilings for channels with memory", version 1.0, 2026. See [CITATION.cff](CITATION.cff).
+Moki & Julio, "Exact ceilings for channels with memory", version 1.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24619820 (all versions; version 1.0: https://doi.org/10.5281/zenodo.24619821). See [CITATION.cff](CITATION.cff).
 
 ## Related projects
 

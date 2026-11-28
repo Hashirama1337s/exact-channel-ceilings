@@ -6,7 +6,7 @@ Moki & Julio (AI-assisted) · version 1.0
 
 Every file in this package: what it is for, where it came from in the working folder, and whether it was changed on the way ("yes": see PATCHES.md), copied byte for byte ("no"), or written for this release ("new"). `MANIFEST.sha256` holds the checksum of every file listed here.
 
-234 files listed here, plus `MANIFEST.sha256` itself.
+235 files listed here, plus `MANIFEST.sha256` itself.
 
 | file | purpose | source | changed |
 |---|---|---|---|
@@ -43,6 +43,7 @@ Every file in this package: what it is for, where it came from in the working fo
 | `bars/verdict_x.py` | sealed test file, scorer or scored result | exact/verdict_x.py | yes |
 | `bars/verdict_x2.py` | sealed test file, scorer or scored result | exact/verdict_x2.py | yes |
 | `bars/verdict_x3.py` | sealed test file, scorer or scored result | exact/x3/verdict_x3.py | yes |
+| `brand/doi.svg` | DOI badge (added after the Zenodo record was created) | certified-memory-channels release, DOI changed | no |
 | `brand/lab.svg` | badge | certified-memory-channels release | no |
 | `brand/licence.svg` | badge | certified-memory-channels release | no |
 | `certificates/cert_ising_k13_D40.json.gz` | Ising order-13 ceiling certificate | ising/v_closedform/run_k13/cert_ising_k13_D40.json | no |
