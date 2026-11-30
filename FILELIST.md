@@ -6,7 +6,7 @@ Moki & Julio (AI-assisted) · version 1.0
 
 Every file in this package: what it is for, where it came from in the working folder, and whether it was changed on the way ("yes": see PATCHES.md), copied byte for byte ("no"), or written for this release ("new"). `MANIFEST.sha256` holds the checksum of every file listed here.
 
-728 files listed here, plus `MANIFEST.sha256` itself.
+730 files listed here, plus `MANIFEST.sha256` itself.
 
 | file | purpose | source | changed |
 |---|---|---|---|
@@ -149,6 +149,7 @@ Every file in this package: what it is for, where it came from in the working fo
 | `lean/IcfA2Teeth.lean` | Lean 4 + Mathlib: root brackets (Teeth = control that must fail) | Lean project: IcfA2Teeth.lean | no |
 | `notes/PRIOR-ART.md` | sources opened, sources not opened, search results | new | new |
 | `paper.md` | the technical write-up | new | new |
+| `paper.pdf` | the paper typeset as a PDF (title page, maths, figures); made from the Markdown by tools/make_pdf.py | new | new |
 | `proofs/CORRECTIONS-D.md` | dated corrections to the degree-rule drafts and to one sealed amendment (version 1.1) | new | new |
 | `proofs/ERROR-LEMMA-ISING.md` | proof draft as the referees read it (fixes: proofs/README.md, paper.md) | ising/lb/ERROR-LEMMA-ISING.md | no |
 | `proofs/NODE-B-ISING.md` | proof draft as the referees read it (fixes: proofs/README.md, paper.md) | ising/lb/NODE-B-ISING.md | no |
@@ -702,6 +703,7 @@ Every file in this package: what it is for, where it came from in the working fo
 | `tools/check_pins.py` | release kit (unchanged) | lab release kit | no |
 | `tools/fill_table.py` | writes the results table and the window from the result files | new | new |
 | `tools/make_manifest.py` | release kit (unchanged) | lab release kit | no |
+| `tools/make_pdf.py` | typesets the paper as paper.pdf (Markdown, KaTeX, print to PDF) | new | new |
 | `tools/path_patch.json` | the placeholder table and the patched-file hashes | new | new |
 | `tools/pathpatch.py` | release kit (one comment clause naming a tool not shipped here removed) | lab release kit | no |
 | `tools/pins.json` | sha256 of the lab file behind each copy | new | new |

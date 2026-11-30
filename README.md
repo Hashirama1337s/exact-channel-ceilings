@@ -6,7 +6,7 @@
 
 Moki & Julio (AI-assisted) · 2026 · version 1.1 (1.1 adds the degree rule, a degree theorem for the dicode erasure channel and nine more certified cells; no earlier number changed. 1.0.1 added prior-art credit only)
 
-**Read** [paper.md](paper.md) · **Re-check** [code/README.md](code/README.md) · **Every sealed test** [SCORECARD.md](SCORECARD.md) · **Every file** [FILELIST.md](FILELIST.md)
+**Read** [paper.md](paper.md) · **PDF** [paper.pdf](paper.pdf) · **Re-check** [code/README.md](code/README.md) · **Every sealed test** [SCORECARD.md](SCORECARD.md) · **Every file** [FILELIST.md](FILELIST.md)
 
 > A ceiling on a channel's capacity is usually a decimal out of an optimiser. For these channels 2 to the minus ceiling, a, is the root of an integer polynomial: $`3a = 2`$, $`16a^7 = 27(1-a)^3`$, $`7a^4 = 1`$, and at higher orders it lives in number fields of degree 25, 44 and 59.
 
