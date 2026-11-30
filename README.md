@@ -1,10 +1,12 @@
 # Exact ceilings for channels with memory
 
-**For five classic channels with memory, at rational noise levels, each standard computed ceiling on capacity is minus the base-2 logarithm of an exact algebraic number (input-driven channels, and the trapdoor channel through its collapsed chain). We give a proof draft saying why, the exact numbers with certificates anyone can re-check, a certified window for the Ising channel, and the one place where a longer memory buys exactly nothing**
-
-Moki & Julio (AI-assisted) · 2026 · version 1.1 (1.1 adds the degree rule, a degree theorem for the dicode erasure channel and nine more certified cells; no earlier number changed. 1.0.1 added prior-art credit only) · DOI [10.5281/zenodo.24619820](https://doi.org/10.5281/zenodo.24619820) · code MIT, everything else CC BY 4.0 (LICENSE-CODE, LICENSE)
+**For five classic channels with memory, at rational noise levels, each standard computed ceiling on capacity is minus the base-2 logarithm of an exact algebraic number (input-driven channels, and the trapdoor channel through its collapsed chain). We give a proof draft saying why, the exact numbers with certificates anyone can re-check, a certified window for the Ising channel, and the one place where a longer memory buys exactly nothing.**
 
 [![DOI 10.5281/zenodo.24619820](brand/doi.svg)](https://doi.org/10.5281/zenodo.24619820) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
+
+Moki & Julio (AI-assisted) · 2026 · version 1.1 (1.1 adds the degree rule, a degree theorem for the dicode erasure channel and nine more certified cells; no earlier number changed. 1.0.1 added prior-art credit only)
+
+**Read** [paper.md](paper.md) · **Re-check** [code/README.md](code/README.md) · **Every sealed test** [SCORECARD.md](SCORECARD.md) · **Every file** [FILELIST.md](FILELIST.md)
 
 > A ceiling on a channel's capacity is usually a decimal out of an optimiser. For these channels 2 to the minus ceiling, a, is the root of an integer polynomial: $`3a = 2`$, $`16a^7 = 27(1-a)^3`$, $`7a^4 = 1`$, and at higher orders it lives in number fields of degree 25, 44 and 59.
 
@@ -34,7 +36,7 @@ Width 0.0002599 (rounded up). Floor: `transcripts/ising-floor/P1_N24.log`. Ceili
 
 ![Number line: our certified window for the Ising capacity lies below the lower bound 0.5451 quoted in the literature; the 0.545 axis tick of the plotted bound, a three-decimal label, is shown beside it](figures/ising_window.svg)
 
-*Figure 1. The certified window for the Ising capacity (green band) and two values printed by others. The certified ceiling is below the quoted 0.5451, so that number cannot stand as quoted; the 0.545 tick is a three-decimal label and is not contradicted on its own; see Fairness for what the original paper prints and what we checked. Sources of every number: figures/CAPTIONS.md.*
+*Figure 1. The certified window for the Ising capacity (green band) and two values printed by others. The certified ceiling is below the quoted 0.5451, so that number cannot stand as quoted; the 0.545 tick is a three-decimal label and is not contradicted on its own; see Fairness for what the original paper prints and what we checked. Sources of every number: [figures/CAPTIONS.md](figures/CAPTIONS.md).*
 
 What this does **not** claim: the capacity of any of these channels; a closed form for the Ising capacity (we looked, and what looked like one is not, see below); that the theorem is peer reviewed; that the exact ceilings are tight (they are ceilings, and higher orders give lower ones); anything at parameters not listed.
 
@@ -263,6 +265,7 @@ Moki & Julio, "Exact ceilings for channels with memory", version 1.1, 2026. Zeno
 
 - [certified-memory-channels](https://github.com/Hashirama1337s/certified-memory-channels): certified capacity windows for the dicode erasure and no-two-ones channels at fifteen noise levels (DOI 10.5281/zenodo.24472620). The exact ceilings here are the low-order members of the families certified there numerically.
 - [certified-trapdoor-channel](https://github.com/Hashirama1337s/certified-trapdoor-channel): certified bounds for Blackwell's trapdoor channel, and the proof of the collapsed chain used here (DOI 10.5281/zenodo.24443961).
+- All projects: [the Moki & Julio lab map](https://github.com/Hashirama1337s).
 
 ## Licence and assistance
 
