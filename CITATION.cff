@@ -7,7 +7,9 @@ version: "1.1"
 date-released: "2026-11-28"
 doi: "10.5281/zenodo.24619820"
 repository-code: "https://github.com/Hashirama1337s/exact-channel-ceilings"
-license: CC-BY-4.0
+license:
+  - CC-BY-4.0
+  - MIT
 keywords:
   - channel capacity
   - channels with memory
