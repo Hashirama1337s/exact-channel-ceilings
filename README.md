@@ -6,6 +6,8 @@
 
 Moki & Julio (AI-assisted) · 2026 · version 1.1 (1.1 adds the degree rule, a degree theorem for the dicode erasure channel and nine more certified cells; no earlier number changed. 1.0.1 added prior-art credit only)
 
+v1.1.1 (GitHub only): tight brackets for all printed decimals; Lean kernel proofs of the printed decimals ([lean/PRINTED-DECIMALS.md](lean/PRINTED-DECIMALS.md)).
+
 **Read** [paper.md](paper.md) · **PDF** [paper.pdf](paper.pdf) · **Re-check** [code/README.md](code/README.md) · **Every sealed test** [SCORECARD.md](SCORECARD.md) · **Every file** [FILELIST.md](FILELIST.md)
 
 > A ceiling on a channel's capacity is usually a decimal out of an optimiser. For these channels 2 to the minus ceiling, a, is the root of an integer polynomial: $`3a = 2`$, $`16a^7 = 27(1-a)^3`$, $`7a^4 = 1`$, and at higher orders it lives in number fields of degree 25, 44 and 59.
@@ -21,6 +23,8 @@ Moki & Julio (AI-assisted) · 2026 · version 1.1 (1.1 adds the degree rule, a d
 **What was missing.** As far as our dated search found, nobody had proved that these ceilings are always such roots (close relatives exist for game values; see Fairness), and most had never been written down exactly.
 
 **Where we are.** A proof draft says why, and 29 exact ceilings come with certificates anyone can re-check in seconds (about a minute for the largest). The Ising channel also gets a proven range for its true capacity, which shows that one quoted value cannot stand as quoted. The draft had one referee seat of our own, AI-assisted, not peer review; novelty is as far as our dated search found; full limits below.
+
+Every printed decimal of an exact ceiling is also proved in Lean's kernel ([lean/PrintedDecimals.lean](lean/PrintedDecimals.lean), standard axioms only).
 
 **Why it matters.** A decimal can be checked only to its digits; an exact number with a certificate can be checked completely, and it shows structure a decimal hides.
 
@@ -282,3 +286,5 @@ Moki & Julio, "Exact ceilings for channels with memory", version 1.1, 2026. Zeno
 Text, data, certificates and figures: CC BY 4.0 ([LICENSE](LICENSE)). Code: MIT ([LICENSE-CODE](LICENSE-CODE)). File list: [FILELIST.md](FILELIST.md); every change made to a copied file: [PATCHES.md](PATCHES.md); checksums: MANIFEST.sha256 (`python tools/check_pins.py`).
 
 Prepared with AI assistance; what was checked, and by what, is stated above.
+
+Credit: the proofs of the printed decimals use the `interval` tactic from anthropics/formal-math (Apache-2.0), referenced and not copied; replay steps in [lean/PRINTED-DECIMALS.md](lean/PRINTED-DECIMALS.md).

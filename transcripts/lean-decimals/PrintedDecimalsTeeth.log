@@ -1,0 +1,162 @@
+# lake env lean lean/PrintedDecimalsTeeth.lean, project formal-math/lattices at 487d55985d80 (Lean v4.34.1); exit 1, 32 errors expected (one per false statement)
+lean/PrintedDecimalsTeeth.lean:13:85: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 26173081) 39062500)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 5777005213) 10000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:16:72: error: Tactic `decide` proved that the proposition
+  ((QL.Interval.Ball.ofRat (mkRat (Int.ofNat 7) 1)).log2.div (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 4) 1))).lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 350919365257) 500000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:19:80: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 2) 3)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 5849625007211) 10000000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:22:82: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 66666666666666667) 100000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 584962500721) 1000000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:25:82: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 67003087368138721) 100000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 115540104257) 200000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:28:82: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 427481716779849) 625000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 27399673597) 50000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:31:82: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 427481716779849) 625000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 27399673597) 50000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:34:85: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 66666666666666667) 100000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 584962500721) 1000000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:37:85: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 66755507953215489) 100000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 583041217353) 1000000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:40:85: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 33479768323589951) 50000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 578638550259) 1000000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:43:84: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 61478815295126437) 100000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 350919365257) 500000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:46:84: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 31188325347189687) 50000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 340461002703) 500000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:49:84: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 14459710863506651) 25000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 789889390451) 1000000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:52:85: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 5572520481696193) 12500000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 3642269299) 3125000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:55:84: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 34357318133872639) 50000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 270655334007) 500000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:58:84: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 1529297963198459) 3125000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 257746666477) 250000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:61:87: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 15196713713031851) 20000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 19812031259) 50000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:64:87: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 2379080821380949) 3125000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 393451906399) 1000000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:67:87: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 38071360825234249) 50000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 196610978139) 500000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:70:87: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 8518959638239983) 12500000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 553178934957) 1000000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:73:87: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 22332643592204261) 25000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 8138702841) 50000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:76:87: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 22353362655876099) 25000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 80718109993) 500000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:79:87: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 5326658551823139) 6250000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 230625385199) 1000000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:82:90: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 2667652058724511) 3125000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 11414284069) 50000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:85:85: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 25460316301483671) 50000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 243419438121) 250000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:88:84: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 14654942183067041) 25000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 385270409297) 500000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:91:85: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 33084407425568267) 50000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 119155331039) 200000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:94:84: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 7058902982117089) 12500000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 824412196821) 1000000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:97:84: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 51449521433494461) 100000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 958770437179) 1000000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:100:84: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 83918774986744231) 100000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 31616809589) 125000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:103:85: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 9853025381277851) 20000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 1021361321343) 1000000000000)) =
+    true
+is false
+lean/PrintedDecimalsTeeth.lean:106:84: error: Tactic `decide` proved that the proposition
+  (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 64548420911546029) 100000000000000000)).log2.neg.lt
+      (QL.Interval.Ball.ofRat (mkRat (Int.ofNat 25261851699) 40000000000)) =
+    true
+is false
+# errors: 32

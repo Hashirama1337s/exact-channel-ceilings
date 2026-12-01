@@ -6,7 +6,7 @@ Moki & Julio (AI-assisted) · version 1.0
 
 Every file in this package: what it is for, where it came from in the working folder, and whether it was changed on the way ("yes": see PATCHES.md), copied byte for byte ("no"), or written for this release ("new"). `MANIFEST.sha256` holds the checksum of every file listed here.
 
-730 files listed here, plus `MANIFEST.sha256` itself.
+738 files listed here, plus `MANIFEST.sha256` itself.
 
 | file | purpose | source | changed |
 |---|---|---|---|
@@ -83,6 +83,7 @@ Every file in this package: what it is for, where it came from in the working fo
 | `certificates/rllbec_1-2_k3_cert.json.gz` | exact certificate (sealed run 3b1161c2a9) | exact/x3/runs/rllbec_1-2_k3_cert.json | no |
 | `certificates/rllbsc_1-4_k2_cert.json.gz` | exact certificate (sealed run 3b1161c2a9) | exact/x3/runs/rllbsc_1-4_k2_cert.json | no |
 | `certificates/rllbsc_1-5_k2_a1_cert.json.gz` | exact certificate, degree 80 (run under amendment 944607f831) | degree/runs2/rllbsc_1-5_k2_a1_cert.json | no |
+| `certificates/tight_brackets.json` | version 1.1.1: brackets for a = 2^-U tight enough for every printed decimal, with their polynomials and checks | new (version 1.1.1) | new |
 | `certificates/trapdoor_k2_cert.json` | exact certificate (sealed run 3b1161c2a9) | exact/x3/runs/trapdoor_k2_cert.json | no |
 | `certificates/trapdoor_k3_cert.json.gz` | exact certificate (sealed run 3b1161c2a9) | exact/x3/runs/trapdoor_k3_cert.json | no |
 | `code/README.md` | every command and its expected output | new | new |
@@ -147,6 +148,9 @@ Every file in this package: what it is for, where it came from in the working fo
 | `lean/ChanXTeeth.lean` | Lean 4 + Mathlib: root brackets (Teeth = control that must fail) | Lean project: ChanXTeeth.lean | no |
 | `lean/IcfA2.lean` | Lean 4 + Mathlib: root brackets (Teeth = control that must fail) | Lean project: IcfA2.lean | yes |
 | `lean/IcfA2Teeth.lean` | Lean 4 + Mathlib: root brackets (Teeth = control that must fail) | Lean project: IcfA2Teeth.lean | no |
+| `lean/PRINTED-DECIMALS.md` | version 1.1.1: audit of the printed decimals, what the Lean proofs cover, how to replay them | new (version 1.1.1) | new |
+| `lean/PrintedDecimals.lean` | version 1.1.1: Lean proofs of every printed decimal (`interval` tactic of anthropics/formal-math, referenced) | new (version 1.1.1) | new |
+| `lean/PrintedDecimalsTeeth.lean` | version 1.1.1: 32 false decimal statements that must fail | new (version 1.1.1) | new |
 | `notes/PRIOR-ART.md` | sources opened, sources not opened, search results | new | new |
 | `paper.md` | the technical write-up | new | new |
 | `paper.pdf` | the paper typeset as a PDF (title page, maths, figures); made from the Markdown by tools/make_pdf.py | new | new |
@@ -701,9 +705,11 @@ Every file in this package: what it is for, where it came from in the working fo
 | `results/x3/verdict_x3.json` | sealed run 3b1161c2a9: result, replay or control output | exact/x3/runs/verdict_x3.json | no |
 | `tools/canon.py` | release kit (unchanged) | lab release kit | no |
 | `tools/check_pins.py` | release kit (unchanged) | lab release kit | no |
+| `tools/check_tight_brackets.py` | version 1.1.1: integer re-check of certificates/tight_brackets.json | new (version 1.1.1) | new |
 | `tools/fill_table.py` | writes the results table and the window from the result files | new | new |
 | `tools/make_manifest.py` | release kit (unchanged) | lab release kit | no |
 | `tools/make_pdf.py` | typesets the paper as paper.pdf (Markdown, KaTeX, print to PDF) | new | new |
+| `tools/make_tight_brackets.py` | version 1.1.1: builds certificates/tight_brackets.json from the certificates | new (version 1.1.1) | new |
 | `tools/path_patch.json` | the placeholder table and the patched-file hashes | new | new |
 | `tools/pathpatch.py` | release kit (one comment clause naming a tool not shipped here removed) | lab release kit | no |
 | `tools/pins.json` | sha256 of the lab file behind each copy | new | new |
@@ -737,6 +743,8 @@ Every file in this package: what it is for, where it came from in the working fo
 | `transcripts/ising-floor/K3_selftest.log` | sealed floor run 4e8845b468 | ising/lb/run_islb1/K3_selftest.log | no |
 | `transcripts/ising-floor/K4_null.log` | sealed floor run 4e8845b468 | ising/lb/run_islb1/K4_null.log | no |
 | `transcripts/ising-floor/P1_N24.log` | sealed floor run 4e8845b468 | ising/lb/run_islb1/P1_N24.log | no |
+| `transcripts/lean-decimals/PrintedDecimals.log` | version 1.1.1: Lean check of PrintedDecimals.lean (PASS, 57 theorems) | new (version 1.1.1) | new |
+| `transcripts/lean-decimals/PrintedDecimalsTeeth.log` | version 1.1.1: Lean run of the teeth file (32 errors, as required) | new (version 1.1.1) | new |
 | `transcripts/posthoc/posthoc_batch.log` | POST HOC batch log | exact/posthoc_batch.log | no |
 | `transcripts/x3/runs_controls.log` | sealed run 3b1161c2a9, controls | exact/x3/runs_controls.log | yes |
 | `transcripts/x3/runs_main.log` | sealed run 3b1161c2a9, main | exact/x3/runs_main.log | yes |
