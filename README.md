@@ -42,7 +42,7 @@ them, re-checks in seconds (about a minute for the largest). Every printed decim
 in Lean, a proof-checking program. The Ising channel gets a certified window for its true capacity, about 0.00026
 wide, which shows that one quoted value, 0.5451, cannot stand as quoted. We sealed nine tests before running them.
 Four held, one of them only under an amendment. Three `FAILED`: one found no certificate within its sealed size limit
-(trapdoor, order 3), and two each failed one item through a rule or control of our own that was set wrong (the rest of
+(trapdoor, order 3), and two each failed one item of our own making, one through a positivity rule we set too strict, the other through a control that could not change what it checked (the rest of
 their items held). Two were `VOID`: a control constant we rounded, and a crash that stopped two controls from running.
 One wrong explanation in our log is corrected in the open.
 
