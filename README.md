@@ -14,21 +14,49 @@ v1.1.1 (GitHub only): tight brackets for all printed decimals; Lean kernel proof
 
 ## In plain words
 
-**The big question.** A channel, like a crackly phone line, hands the receiver a damaged copy of what you send. Its capacity is the most information per symbol that gets through. For channels with memory, where each output depends on earlier inputs, it is usually unknown, so people prove ceilings. What kind of number is such a ceiling?
+**The question.** A channel, like a crackly phone line, hands the receiver a damaged copy of what you send. Its
+capacity is the most information per symbol that gets through. For channels with memory, where each output depends on
+earlier inputs, the capacity is usually unknown, so people prove ceilings on it. What kind of number is such a ceiling?
 
-**The picture.** A toll road. A ceiling comes from a table that guesses each output symbol from the last few. Every round trip the sender can drive through recent inputs pays an average toll set by the table, and the ceiling is the dearest trip. The best table keeps lowering the dearest toll until several trips tie, and "these trips cost the same" is a polynomial equation. So, for the five channel families here, the ceiling is not just a decimal: 2 to the power minus the ceiling is a root of a polynomial with whole-number coefficients. **Where the picture breaks.** That needs noise levels that are fractions; with a noise level like √2/2, even the simplest channel gives a number that is a root of no such polynomial.
+**The analogy.** A toll road with loops. A ceiling comes from a table that guesses each output symbol from the last
+few, and that table sets the tolls. Every round trip the sender can drive through recent inputs pays an average toll,
+and the ceiling is the dearest trip. The best table keeps lowering the dearest toll until several trips tie, and "these
+trips cost the same" is an equation with whole-number coefficients. Where the picture breaks: that needs noise levels
+that are fractions; with a noise level like √2/2, even the simplest channel gives a number that solves no such equation.
 
-**The surprise.** The ceilings come out exact. For the Ising channel, with a = 2 to the power minus the ceiling, the first solves $`3a = 2`$, the second $`16a^7 = 27(1-a)^3`$, and the third a polynomial of degree 25, while other channels' best tables live in larger number systems (degree up to 80); and a table that looks back 4 outputs does exactly no better than one that looks back 3. This kind of ceiling and the toll-road reading are from arXiv:1911.02113 and arXiv:1609.00189.
+**The surprise.** The ceilings come out exact. Call a = 2 to the power minus the ceiling. For the Ising channel (one of the five classic channels here) the
+first ceiling solves $`3a = 2`$, the second $`16a^7 = 27(1-a)^3`$, and the third an equation of degree 25, while other
+channels' best tables need equations of degree up to 80. And for the Ising channel a table that looks back 4 outputs
+does exactly no better than one that looks back 3. This kind of ceiling, and the toll-road reading, are from
+arXiv:1911.02113 and arXiv:1609.00189.
 
-**What was missing.** As far as our dated search found, nobody had proved that these ceilings are always such roots (close relatives exist for game values; see Fairness), and most had never been written down exactly.
+**What nobody knew.** As far as our dated search found (27 and 28 November 2026, a floor on what exists, not a proof
+of absence), nobody had proved that these ceilings are always such roots, and most had never been written down
+exactly. Close relatives exist for the values of games (see Fairness); what is new is the statement for these channel
+ceilings, not the method.
 
-**Where we are.** A proof draft says why, and 29 exact ceilings come with certificates anyone can re-check in seconds (about a minute for the largest). The Ising channel also gets a proven range for its true capacity, which shows that one quoted value cannot stand as quoted. The draft had one referee seat of our own, AI-assisted, not peer review; novelty is as far as our dated search found; full limits below.
+**Where we are.** A proof draft (Theorem A) says why, checked by one hostile referee of our own; it is not peer reviewed.
+Twenty-nine exact ceilings come with certificates (files holding the exact number and everything needed to check it)
+that a separate checker, sharing no code with the program that found
+them, re-checks in seconds (about a minute for the largest). Every printed decimal of an exact ceiling is also proved
+in Lean, a proof-checking program. The Ising channel gets a certified window for its true capacity, about 0.00026
+wide, which shows that one quoted value, 0.5451, cannot stand as quoted. We sealed nine tests before running them.
+Four held, one of them only under an amendment. Three `FAILED`: one found no certificate within its sealed size limit
+(trapdoor, order 3), and two each failed one item through a rule or control of our own that was set wrong (the rest of
+their items held). Two were `VOID`: a control constant we rounded, and a crash that stopped two controls from running.
+One wrong explanation in our log is corrected in the open.
 
-Every printed decimal of an exact ceiling is also proved in Lean's kernel ([lean/PrintedDecimals.lean](lean/PrintedDecimals.lean), standard axioms only).
+**Why it matters.** A decimal can be checked only to its digits; an exact number with a certificate can be checked
+completely, and it shows structure a decimal hides.
 
-**Why it matters.** A decimal can be checked only to its digits; an exact number with a certificate can be checked completely, and it shows structure a decimal hides.
+**Magic-trick line.** A number that comes out of an optimiser as a decimal turns out to solve
+$`16a^7 = 27(1-a)^3`$ exactly.
 
-**If you want to build on this.** Re-check one exact ceiling in seconds: `cd code`, then `python replay_x3.py ../certificates/ising_k2_cert.json` prints `REPLAY PASS`.
+**Ceiling line.** These are ceilings, not capacities: no channel's capacity is found here, higher orders give lower
+ceilings, only fraction noise levels are covered, and the Ising capacity is pinned to a window, not a point.
+
+If you want to build on this, re-check one exact ceiling in seconds: `cd code`, then
+`python replay_x3.py ../certificates/ising_k2_cert.json` prints `REPLAY PASS`.
 
 This package contains five things.
 
