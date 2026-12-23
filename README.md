@@ -2,6 +2,8 @@
 
 **For five classic channels with memory, at rational noise levels, each standard computed ceiling on capacity is minus the base-2 logarithm of an exact algebraic number (input-driven channels, and the trapdoor channel through its collapsed chain). We give a proof draft saying why, the exact numbers with certificates anyone can re-check, a certified window for the Ising channel, and the one place where a longer memory buys exactly nothing.**
 
+![Exact ceilings: Computed limits for channels with memory turn out to hide exact numbers. 29 ceilings, written exactly, with certificates.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.24619820](brand/doi.svg)](https://doi.org/10.5281/zenodo.24619820) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio (AI-assisted) · 2026 · version 1.1 (1.1 adds the degree rule, a degree theorem for the dicode erasure channel and nine more certified cells; no earlier number changed. 1.0.1 added prior-art credit only)
