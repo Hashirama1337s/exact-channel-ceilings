@@ -1,6 +1,6 @@
 # Exact ceilings for channels with memory
 
-**For five classic channels with memory, at rational noise levels, each standard computed ceiling on capacity is minus the base-2 logarithm of an exact algebraic number (input-driven channels, and the trapdoor channel through its collapsed chain). We give a proof draft saying why, the exact numbers with certificates anyone can re-check, a certified window for the Ising channel, and the one place where a longer memory buys exactly nothing.**
+**How much can you say through a channel that remembers? For five classic ones, the standard computed limits turn out to hide exact numbers. We give 29 of them exactly, with certificates anyone can re-check, and a proof draft saying why.**
 
 ![Exact ceilings: Computed limits for channels with memory turn out to hide exact numbers. 29 ceilings, written exactly, with certificates.](brand/header.svg)
 
@@ -14,7 +14,36 @@ v1.1.1 (GitHub only): tight brackets for all printed decimals; Lean kernel proof
 
 > A ceiling on a channel's capacity is usually a decimal out of an optimiser. For these channels 2 to the minus ceiling, a, is the root of an integer polynomial: $`3a = 2`$, $`16a^7 = 27(1-a)^3`$, $`7a^4 = 1`$, and at higher orders it lives in number fields of degree 25, 44 and 59.
 
+## At a glance
+
+| | |
+|---|---|
+| **What we found** | 29 computed limits written as exact numbers, and a certified window for the Ising channel, 0.00026 wide. |
+| **How sure we are** | The exact numbers carry certificates that a separate program re-checks. The general theorem is a proof draft, checked by one internal referee. Not yet reviewed by a human expert. |
+| **Still open** | The true capacity of these channels. These are ceilings, not capacities. |
+
 ## In plain words
+
+**The question.** A channel is like a crackly phone line: the receiver gets a damaged copy of what you send. When each output also depends on what you sent before, the most you can get through is usually unknown, so people prove ceilings on it. What kind of number is such a ceiling?
+
+**The analogy.** Picture a toll road with loops. Every round trip the sender can drive pays an average toll, and the ceiling is the dearest trip. The best design keeps lowering the dearest toll until several trips tie. A tie is an equation with whole-number coefficients, and that pins down an exact number.
+
+**The surprise.** The ceilings come out exact. One of them comes from solving 16a⁷ = 27(1 − a)³. And for the Ising channel, looking back 4 outputs does exactly no better than looking back 3.
+
+**What nobody knew.** As far as our dated search found, nobody had proved that these ceilings are always exact numbers of this kind, and most had never been written down exactly.
+
+**Where we are.** Of nine sealed tests, four held (one of them under an amendment), three failed and two were void. The Ising window also shows that one published value, 0.5451, cannot stand as quoted.
+
+**Why it matters.** A decimal can only be checked to its last digit. An exact number can be checked completely.
+
+**Magic-trick line.** A decimal that falls out of a computer search turns out to solve a short equation exactly.
+
+**Ceiling line.** Only noise levels that are fractions are covered, and no channel's capacity is found here.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
+**The claim in full.** For five classic channels with memory, at rational noise levels, each standard computed ceiling on capacity is minus the base-2 logarithm of an exact algebraic number (input-driven channels, and the trapdoor channel through its collapsed chain). We give a proof draft saying why, the exact numbers with certificates anyone can re-check, a certified window for the Ising channel, and the one place where a longer memory buys exactly nothing.
 
 **The question.** A channel, like a crackly phone line, hands the receiver a damaged copy of what you send. Its
 capacity is the most information per symbol that gets through. For channels with memory, where each output depends on
@@ -56,6 +85,8 @@ $`16a^7 = 27(1-a)^3`$ exactly.
 
 **Ceiling line.** These are ceilings, not capacities: no channel's capacity is found here, higher orders give lower
 ceilings, only fraction noise levels are covered, and the Ising capacity is pinned to a window, not a point.
+
+</details>
 
 If you want to build on this, re-check one exact ceiling in seconds: `cd code`, then
 `python replay_x3.py ../certificates/ising_k2_cert.json` prints `REPLAY PASS`.
